@@ -1,6 +1,6 @@
 # LineHound survival dashboard
 
-Generated 2026-11-28 16:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-11-28 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
@@ -151,9 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-11-28 (8:30 am PT run): no brief today; MLB is off-season and the next NFL games are Sunday 11-29.
-- DEN@PIT 11-27 graded complete (PIT 27, DEN 5); the brief passed on all three markets. Public sample repointed to it.
-- Production up: /health 200, billing ok, memory peak 805.4 MB of 850. Unexplained restart at 8:28 am PT (37 total).
-- deploy-prod 6:05, 7:08 and 8:04 am PT runs succeeded. CI green. Daily-loop 2:10 am PT run failed (no MLB price capture to slate, plus the arsenals shrink refusal; runs from another branch).
+- 2026-11-28 (1:30 pm PT run): no brief today; MLB is off-season and the next NFL games are Sunday 11-29.
+- DEN@PIT 11-27 graded complete (PIT 27, DEN 5); the live public sample now serves it.
+- Production up: /health 200, billing ok, memory peak 810.0 MB of 850. No new unexplained restart since 8:28 am PT (37 total).
+- deploy-prod 9:04 am, 11:11 am and 1:03 pm PT runs succeeded. CI green. Daily-loop 9:50 am PT run failed (no MLB price capture to slate; runs from another branch).
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 

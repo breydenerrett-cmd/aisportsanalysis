@@ -131,10 +131,10 @@
     "Thin content: MLB has had no counted pick since 2026-09-26 (fills only, 2 to 4 postseason games a day); NFL has published 11 picks on 4 dates, 1 since 2026-09-21; UFC is ungraded. After the World Series (about Nov 1) only NFL remains. Gates are not being loosened to fill the card; what is sold is the nightly card with labelled fills, the price view and the public record."
   ],
   "today": [
-    "2026-11-28 (8:30 am PT run): no brief today; MLB is off-season and the next NFL games are Sunday 11-29.",
-    "DEN@PIT 11-27 graded complete (PIT 27, DEN 5); the brief passed on all three markets. Public sample repointed to it.",
-    "Production up: /health 200, billing ok, memory peak 805.4 MB of 850. Unexplained restart at 8:28 am PT (37 total).",
-    "deploy-prod 6:05, 7:08 and 8:04 am PT runs succeeded. CI green. Daily-loop 2:10 am PT run failed (no MLB price capture to slate, plus the arsenals shrink refusal; runs from another branch).",
+    "2026-11-28 (1:30 pm PT run): no brief today; MLB is off-season and the next NFL games are Sunday 11-29.",
+    "DEN@PIT 11-27 graded complete (PIT 27, DEN 5); the live public sample now serves it.",
+    "Production up: /health 200, billing ok, memory peak 810.0 MB of 850. No new unexplained restart since 8:28 am PT (37 total).",
+    "deploy-prod 9:04 am, 11:11 am and 1:03 pm PT runs succeeded. CI green. Daily-loop 9:50 am PT run failed (no MLB price capture to slate; runs from another branch).",
     "Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at."
   ],
   "next_customer_action": "Batch 1 goes out in five small groups, best fit first; group 1 is written and waiting. Log sends and replies with scripts/outreach_batch.py (exact words stay in a private local file). Grant tester spots only to people who bet these sports, will use it and will give feedback (docs/sales/DISCOVERY_GUIDE.md). After five real conversations: stop and synthesise before changing the product.",
