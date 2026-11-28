@@ -8832,3 +8832,6 @@
 {"fetched_utc": "2026-11-28T19:35:57.487435+00:00", "game_date": "2026-11-28", "poll": true}
 {"fetched_utc": "2026-11-28T19:53:14.737092+00:00", "game_date": "2026-11-28", "poll": true}
 {"fetched_utc": "2026-11-28T20:19:55.064421+00:00", "game_date": "2026-11-28", "poll": true}
+{"fetched_utc": "2026-11-28T21:01:37.670574+00:00", "game_date": "2026-11-28", "poll": true}
+{"category": "signed", "date": "2026-11-28", "first_seen_utc": "2026-11-28T21:01:37.670574+00:00", "player": "Kona Takahashi", "player_id": 678537, "team": "ARI", "transaction_id": 951340}
+{"category": "signed", "date": "2026-11-28", "first_seen_utc": "2026-11-28T21:01:37.670574+00:00", "player": "Mauricio Dub\u00f3n", "player_id": 643289, "team": "ATL", "transaction_id": 951341}
