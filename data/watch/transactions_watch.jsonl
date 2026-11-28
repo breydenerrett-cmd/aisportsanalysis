@@ -8826,3 +8826,6 @@
 {"fetched_utc": "2026-11-28T17:37:07.428082+00:00", "game_date": "2026-11-28", "poll": true}
 {"fetched_utc": "2026-11-28T17:54:07.188294+00:00", "game_date": "2026-11-28", "poll": true}
 {"fetched_utc": "2026-11-28T18:40:55.758498+00:00", "game_date": "2026-11-28", "poll": true}
+{"fetched_utc": "2026-11-28T19:09:30.530050+00:00", "game_date": "2026-11-28", "poll": true}
+{"category": "signed", "date": "2026-11-28", "first_seen_utc": "2026-11-28T19:09:30.530050+00:00", "player": "Tyler Mahle", "player_id": 641816, "team": "ATL", "transaction_id": 951338}
+{"category": "signed", "date": "2026-11-28", "first_seen_utc": "2026-11-28T19:09:30.530050+00:00", "player": "Luis Robert Jr.", "player_id": 673357, "team": "BAL", "transaction_id": 951339}
