@@ -2,22 +2,22 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 140641,
-   "newest": "2026-11-28T15:07:10Z",
-   "records": 239,
-   "sha256": "b110738db017e5c4393929eabd2a1564372d31cfd6ca169ffde47a5d3c4dd36b"
+   "bytes": 143619,
+   "newest": "2026-11-28T18:44:17Z",
+   "records": 244,
+   "sha256": "3683781b869fbab055cdbd29f0699bdf2639b17a52ab51bae10dc2c327bdb38d"
   },
   "standings_2026.jsonl": {
-   "bytes": 66015,
-   "newest": "2026-11-28T00:24:02Z",
-   "records": 151,
-   "sha256": "d0f801ae3f2e4d4abfe1d4aa5c85d4da87d5bd1e7438ab808788973e086278c4"
+   "bytes": 70782,
+   "newest": "2026-11-28T18:44:20Z",
+   "records": 162,
+   "sha256": "73fda4f2553a6733e8ba7b4ce61f0effe555abf93705b93ee0f38a677699b72c"
   },
   "team_games_2026.jsonl": {
-   "bytes": 68736,
-   "newest": "2026-11-28T00:24:01Z",
-   "records": 80,
-   "sha256": "307ccd6cc1ff6e365f24efbec3e8928b5f8ffbcfa48d277c6f93a1c2658173c2"
+   "bytes": 75611,
+   "newest": "2026-11-28T18:44:20Z",
+   "records": 88,
+   "sha256": "b55603848dae75128917f07713ce734170d0fdb8663818d9906a66ebd6301ae9"
   },
   "teams.jsonl": {
    "bytes": 6240,
@@ -26,8 +26,8 @@
    "sha256": "36e121c2bf9112cd7479db3b823207256c0f36f95e2440b85afe3511f67dbc5d"
   }
  },
- "generated_utc": "2026-11-28T15:07:11Z",
+ "generated_utc": "2026-11-28T18:44:20Z",
  "league": "bundesliga",
- "refreshed_utc": "2026-11-28T15:07:11Z",
+ "refreshed_utc": "2026-11-28T18:44:20Z",
  "title": "Bundesliga"
 }
