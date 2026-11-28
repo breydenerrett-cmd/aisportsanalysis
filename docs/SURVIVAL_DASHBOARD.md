@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-11-27 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-11-28 16:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-27** |
+| Days until 2026-10-31 | **-28** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,9 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-11-27 (1:30 pm PT run): no new brief; the only game today (DEN@PIT, 12:00 pm PT) was briefed this morning and is not final yet. No MLB (off-season).
-- Public sample still points at KC@BUF 11-26 (graded); DEN@PIT grades on the next run.
-- Production up: /health 200, billing ok, memory peak 758.6 MB of 850. No new unexplained restart since 8:19 am PT (36 total); the 1:26 pm PT restart was a deploy.
-- deploy-prod: 10:14 am, 11:11 am and 1:10 pm PT runs succeeded. CI green. Daily-loop 11:13 am PT run failed (no MLB price capture to slate, plus the arsenals shrink refusal; runs from another branch).
+- 2026-11-28 (8:30 am PT run): no brief today; MLB is off-season and the next NFL games are Sunday 11-29.
+- DEN@PIT 11-27 graded complete (PIT 27, DEN 5); the brief passed on all three markets. Public sample repointed to it.
+- Production up: /health 200, billing ok, memory peak 805.4 MB of 850. Unexplained restart at 8:28 am PT (37 total).
+- deploy-prod 6:05, 7:08 and 8:04 am PT runs succeeded. CI green. Daily-loop 2:10 am PT run failed (no MLB price capture to slate, plus the arsenals shrink refusal; runs from another branch).
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
