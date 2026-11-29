@@ -1,0 +1,132 @@
+{
+  "summary": "Minnesota is the better side on the season numbers, with seven wins in ten games against three for Atlanta, and Atlanta has lost three straight while scoring 10 points per game over that stretch. The books agree and make Minnesota a heavy favourite, with the best moneyline at -300, which is a price we will not take. Atlanta at the best price of +265 has to beat a fair probability of 0.2711, and nothing in the data gives a clear reason to. Minnesota lost its last game, and the quarterback picture is murky: Cousins is the projected starter while Kyler Murray appears on the injury list with a hamstring. The spread sits at 6.5, half a point off the key numbers 6 and 7, and it has come in from 7.0, so the market has already moved toward Atlanta. I pass there. The total of 41.5 has come down from 42.5 in a dome. Minnesota allows 16.1 points per game but Atlanta allows 25.8, so the scoring facts pull both ways. I pass on all three markets and the data holds no player props.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "MIN",
+      "verdict": "PASS",
+      "price": -300,
+      "book": "circasports",
+      "fair_estimate": 0.72,
+      "confidence": "medium",
+      "reasons": [
+        {
+          "claim": "Minnesota is the stronger team on the season, but the books already price that: the fair probability for Minnesota is 0.7289 and the best price is -300, which is too short to take.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.7289},
+            {"path": "markets.moneyline.options[0].best.price", "value": -300},
+            {"path": "sections.home.values.record.season.wins", "value": 7},
+            {"path": "sections.away.values.record.season.wins", "value": 3}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Atlanta has lost three straight and scored 10 points per game over that run, which fits the market treating it as a clear underdog.",
+          "evidence": [
+            {"path": "sections.away.values.form.last_3.points_for_per_game", "value": 10},
+            {"path": "sections.away.values.streak.length", "value": 3},
+            {"path": "sections.away.values.form.last_3.games", "value": 3}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The underdog side pays +265 at the best book against a fair probability of 0.2711. Minnesota's own last three games (a margin of -7.3333 per game) and a murky quarterback list give no clear reason to depart from that, so Atlanta is not worth taking either.",
+          "evidence": [
+            {"path": "markets.moneyline.options[1].best.price", "value": 265},
+            {"path": "markets.moneyline.options[1].fair_probability", "value": 0.2711},
+            {"path": "sections.home.values.form.last_3.margin_per_game", "value": -7.3333}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "Minnesota's projected quarterback being ruled out on the injury report would make us look again at Atlanta as the other side.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "MIN -6.5",
+      "verdict": "PASS",
+      "price": -105,
+      "book": "circasports",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The number is close to a coin flip by design: the fair probability is 0.5039 for Minnesota at -6.5, and the data gives no clear reason the number is wrong in points.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5039},
+            {"path": "markets.spread.options[1].fair_probability", "value": 0.4961}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Minnesota is better on the season, with a margin of 2.5 points per game against -5.7 for Atlanta, but Minnesota's last three games show a margin of -7.3333 and its last game was a loss, so the form points both ways.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.margin_per_game", "value": 2.5},
+            {"path": "sections.away.values.form.season_to_date.margin_per_game", "value": -5.7},
+            {"path": "sections.home.values.form.last_3.margin_per_game", "value": -7.3333}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The number sits half a point off the key numbers 6 and 7, and it has come in from 7.0 when first captured, so the market has already moved toward Atlanta. Atlanta is also coming off a bye with 14 days of rest, and its listed starting quarterback is the same as last game.",
+          "evidence": [
+            {"path": "sections.reference.values.key_numbers", "value": "3,6,7,10,14"},
+            {"path": "markets.spread.context.away_number_first_captured", "value": 7.0},
+            {"path": "sections.away.values.rest.days_since_last_game", "value": 14}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed change at quarterback for either team, or the number moving onto 6 or 7, would make us look at the spread again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Under 41.5",
+      "verdict": "PASS",
+      "price": -110,
+      "book": "mybookieag",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The total has come down from 42.5 to 41.5 and the fair probability for the Under is 0.5048, so the books see this as an even call and the data does not show where the number is wrong.",
+          "evidence": [
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5048},
+            {"path": "markets.total.context.number_first_captured", "value": 42.5},
+            {"path": "markets.total.options[0].line", "value": 41.5}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Minnesota's scoring facts favour low scoring, with 18.6 points scored and 16.1 allowed per game and 4.7029 net yards per play, but Atlanta allows 25.8 points per game and gains 5.4933 yards per play, so the facts pull both ways.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 18.6},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 16.1},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 25.8},
+            {"path": "sections.away.values.form.season_to_date.yards_per_play", "value": 5.4933}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The game is in a dome, so weather is not a factor, but the quarterback situation on the Minnesota injury list could move the total and is a reason for care.",
+          "evidence": [
+            {"path": "sections.schedule.values.venue.roof", "value": "dome"},
+            {"path": "sections.home.values.injuries.skill_players_listed[0].name", "value": "Kyler Murray"}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed quarterback change for Minnesota, or the total moving off 41.5, would make us look at the total again.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

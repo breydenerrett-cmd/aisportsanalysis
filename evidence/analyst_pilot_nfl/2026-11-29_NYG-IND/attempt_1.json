@@ -1,0 +1,125 @@
+{
+  "summary": "New York is the better team on the numbers we have: its season margin per game is 1.2 against Indianapolis at -7.8182, and the market agrees, pricing the Giants at -216 at best. That is a price we will not back, and the Colts side at 210 is not obviously wrong either: Anthony Richardson is projected at quarterback, a change from last game, but nothing in the data shows the price missing that. On the spread, the number has crept from 4.0 points to 4.5, the books' own fair split is almost exactly even, and the Giants' yards per play are barely above what they allow, so I pass. On the total of 42, the Colts score 19.1818 and allow 27 while the Giants score 22.6 and allow 21.4, which points toward a game that can clear the number, yet the Colts' last five games average 13.4 points scored, so the data pulls both ways and I pass. Weather and the roof are missing for this game, and the Colts' report lists 5 players out without telling us how much they matter.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "NYG",
+      "verdict": "PASS",
+      "price": -216,
+      "book": "circasports",
+      "fair_estimate": 0.68,
+      "confidence": "medium",
+      "reasons": [
+        {
+          "claim": "The Giants are the clear favourite and the books' own fair number already reflects it. We see no gap in the data that the price misses.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.6779},
+            {"path": "markets.moneyline.options[0].best.price", "value": -216}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Giants hold a better season margin per game than the Colts, which supports the favourite but is already in the price.",
+          "evidence": [
+            {"path": "sections.away.values.form.season_to_date.margin_per_game", "value": 1.2},
+            {"path": "sections.home.values.form.season_to_date.margin_per_game", "value": -7.8182}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Colts are listed with a different quarterback than last game, which is a reason for care on the underdog side rather than a reason to back it.",
+          "evidence": [
+            {"path": "sections.home.values.qb.listed_for_this_game.changed_since_last_game", "value": true},
+            {"path": "sections.home.values.qb.listed_for_this_game.name", "value": "Anthony Richardson"}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed quarterback change for the Colts or a large new injury to a Giants starter would make us re-weigh the underdog, though a Giants price this high stays a pass whatever we think.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "NYG -4.5",
+      "verdict": "PASS",
+      "price": -102,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books' fair probability for the Giants at this number is almost exactly even, and we have no clear reason in points that the number is wrong.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5014},
+            {"path": "markets.spread.options[1].fair_probability", "value": 0.4986}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Giants' own yards per play this season are close to what they allow, so their edge over a weak Colts side is thinner than the Colts' record suggests.",
+          "evidence": [
+            {"path": "sections.away.values.form.season_to_date.yards_per_play.value", "value": 5.0335},
+            {"path": "sections.away.values.form.season_to_date.yards_per_play_allowed.value", "value": 5.0488}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Colts have been poor lately and a quarterback change adds uncertainty, so a Colts cover is not safe either. Both sides carry doubt.",
+          "evidence": [
+            {"path": "sections.home.values.form.last_5.margin_per_game", "value": -13.2},
+            {"path": "sections.home.values.qb.listed_for_this_game.changed_since_last_game", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A Colts quarterback ruled out, or the number moving to three points, a key number, would make us look at this market again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Under 42",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The Colts score little but allow a lot, and the Giants are near the middle on both, so season scoring points toward a game that could clear 42 while recent Colts scoring points the other way.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 19.1818},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 27},
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 22.6},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 21.4}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Colts' recent offence has been very thin, which supports the Under, so the signals disagree and the price probably already holds them.",
+          "evidence": [
+            {"path": "sections.home.values.form.last_5.points_for_per_game", "value": 13.4},
+            {"path": "sections.home.values.form.last_5.yards_per_play.value", "value": 4.1519}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Weather is missing for an outdoor-unknown game and the quarterback is a projection, so the total could be moved by information we cannot see.",
+          "evidence": [
+            {"path": "missing[2].item", "value": "weather"},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A weather forecast showing strong wind, or the Colts' quarterback being ruled out, would give us a specific reason to lean one way on 42.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

@@ -1,0 +1,132 @@
+{
+  "summary": "Houston is the better team on the numbers we have. Its last-five margin per game is 7.8 against Baltimore's -15.2, and Baltimore is on a six-game losing streak with a projected quarterback who has one start for the team. But the market already knows that. Houston's moneyline sits at -290, which is beyond any price I will take, and Baltimore's best quote of 255 is about what the books' own de-vigged number of 0.2781 implies, so I pass on the moneyline. The spread is 6.5, up from 6.0 when first captured, and the books split it almost exactly even, so I pass there too. The total is 47, up from 44.5 at first capture. Both teams' scoring and allowing figures lean toward points, but the price has already moved that way, and weather and the roof are missing from what we have, so I pass on the total as well. Nothing here clears the bar, and the market looks mostly right.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "HOU",
+      "verdict": "PASS",
+      "price": -290,
+      "book": "fanduel",
+      "fair_estimate": 0.72,
+      "confidence": "medium",
+      "reasons": [
+        {
+          "claim": "Houston has the clearly better recent form, with a last-five margin per game of 7.8 against Baltimore's -15.2.",
+          "evidence": [
+            {"path": "sections.home.values.form.last_5.margin_per_game", "value": 7.8},
+            {"path": "sections.away.values.form.last_5.margin_per_game", "value": -15.2}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The books already price Houston as a strong favourite: their de-vigged number for Houston is 0.7219, so the form edge is in the price.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.7219},
+            {"path": "markets.moneyline.options[0].best.price", "value": -290}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Houston at -290 is beyond the -200 limit, so it cannot be taken. Baltimore's best quote of 255 sits close to the books' own number of 0.2781, and Baltimore has lost six straight, so there is no reason to take the underdog either.",
+          "evidence": [
+            {"path": "markets.moneyline.options[1].best.price", "value": 255},
+            {"path": "markets.moneyline.options[1].fair_probability", "value": 0.2781},
+            {"path": "sections.away.values.streak.length", "value": 6}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A change to Houston's projected quarterback or a sharp move in Baltimore's price well above the current best quote would make the underdog worth another look.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "HOU -6.5",
+      "verdict": "PASS",
+      "price": -102,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "medium",
+      "reasons": [
+        {
+          "claim": "The books split the spread almost exactly even at 6.5, so the number already looks fairly set.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5001},
+            {"path": "markets.spread.options[1].fair_probability", "value": 0.4999}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Houston's edge is wide over the last five games but smaller over the season: the season-to-date margin difference is 8.4273, while the last-five difference is 23.0. The 6.5 number sits between those pictures, so the data does not show it is wrong in points.",
+          "evidence": [
+            {"path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.diff", "value": 8.4273},
+            {"path": "sections.matchup.values.differentials.form_last_5_margin_per_game.diff", "value": 23.0}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Baltimore side of the number was first captured at 6.0 and now stands at 6.5, so the market has moved toward Houston. The number also sits half a point from the scoring-built margins of 6 and 7.",
+          "evidence": [
+            {"path": "markets.spread.context.away_number_first_captured", "value": 6.0},
+            {"path": "markets.spread.options[0].line", "value": -6.5},
+            {"path": "sections.reference.values.key_numbers[1]", "value": 6},
+            {"path": "sections.reference.values.key_numbers[2]", "value": 7}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": 100,
+      "what_would_change_it": "A quarterback change for either team or the spread moving onto a key number such as 7 would change how I read this.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Over 47",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The total has already moved up from 44.5 at first capture to 47, and the books' de-vigged numbers are essentially even, so the price holds the lean toward points.",
+          "evidence": [
+            {"path": "markets.total.context.number_first_captured", "value": 44.5},
+            {"path": "markets.total.options[0].line", "value": 47.0},
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5007}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Season scoring points to a fairly high-scoring game: Houston scores 25.9 and allows 22.2 per game, Baltimore scores 22 and allows 26.7273. Yards per play are close at 5.6026 for Houston and 5.5952 for Baltimore, and turnover margins are 0.4 and -0.6364, so nothing here separates the number from the data.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 25.9},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 22.2},
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 22},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 26.7273},
+            {"path": "sections.home.values.form.season_to_date.yards_per_play.value", "value": 5.6026},
+            {"path": "sections.away.values.form.season_to_date.yards_per_play.value", "value": 5.5952}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Weather and the roof are missing from the data and both quarterbacks are only projected, so the total could be moved by facts we cannot see.",
+          "evidence": [
+            {"path": "sections.schedule.values.venue.roof", "value": null},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true},
+            {"path": "sections.away.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": 100,
+      "what_would_change_it": "A forecast showing wind or cold at an open stadium, or a quarterback change on the injury report, would move the total.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

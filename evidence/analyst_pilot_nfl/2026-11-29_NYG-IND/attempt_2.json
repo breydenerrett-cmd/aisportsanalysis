@@ -1,0 +1,125 @@
+{
+  "summary": "The Giants are the better team on the numbers we have. Over the last five games they scored 23.4 points a game and allowed 21.6, while the Colts scored 13.4 and allowed 26.6, and Indianapolis sits at 3 wins and 8 losses on the season. The books agree: the Giants are priced at -216 at best, and the market's own de-vigged number gives them 0.6779. That price is too heavy for me to lay, and the data gives me no strong reason to back the Colts at 210, so I pass on the moneyline. The spread sits at 4.5, first captured at 4.0 and moved toward the Giants, and each side is priced at close to a coin flip, 0.5014 against 0.4986, so I pass. The total of 42 is also priced about even. The Colts list Anthony Richardson as a projected quarterback change, and weather and roof are missing, which is reason for care on every market, so I pass on the total too. A confirmed quarterback change or a player ruled out would be what moves me.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "NYG",
+      "verdict": "PASS",
+      "price": -216,
+      "book": "circasports",
+      "fair_estimate": 0.68,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books already make the Giants the clear favorite: the de-vigged probability is 0.6779 and the best price is -216, so the market has this right on the numbers we have and the price is too heavy to lay.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.6779},
+            {"path": "markets.moneyline.options[0].best.price", "value": -216}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Recent form supports the Giants over the last five games: they scored 23.4 points a game against 13.4 for the Colts, but that is already what the price reflects.",
+          "evidence": [
+            {"path": "sections.away.values.form.last_5.points_for_per_game", "value": 23.4},
+            {"path": "sections.home.values.form.last_5.points_for_per_game", "value": 13.4}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Colts list a different quarterback than last game, and that is only a projection, which is a reason for care in either direction.",
+          "evidence": [
+            {"path": "sections.home.values.qb.listed_for_this_game.changed_since_last_game", "value": true},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed quarterback change for either team or a key player ruled out on the injury report would make me revisit this market.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "NYG -4.5",
+      "verdict": "PASS",
+      "price": -102,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books split this number almost evenly, 0.5014 for the Giants and 0.4986 for the Colts, and nothing in the data shows the number is wrong in points.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5014},
+            {"path": "markets.spread.options[1].fair_probability", "value": 0.4986}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The number was first captured at 4.0 and now sits at 4.5, a move toward the Giants, so the books have already priced in some of their better form.",
+          "evidence": [
+            {"path": "markets.spread.context.away_number_first_captured", "value": -4.0},
+            {"path": "markets.spread.options[0].line", "value": -4.5}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Colts have a projected quarterback change and weather is missing for an outdoor-unknown venue, so a call on the number would rest on inputs we cannot see.",
+          "evidence": [
+            {"path": "sections.home.values.qb.listed_for_this_game.name", "value": "Anthony Richardson"},
+            {"path": "missing[2].item", "value": "weather"}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "The quarterback being confirmed or changed, or the number moving to a key number of 3 or 6 from the current 4.5, would make me look again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Under 42",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The total is priced as an even proposition: 0.5014 for the Under and 0.4986 for the Over at 42.",
+          "evidence": [
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5014},
+            {"path": "markets.total.options[1].fair_probability", "value": 0.4986}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The scoring numbers point in different directions: the Giants score 22.6 and allow 21.4 per game, the Colts score 19.1818 and allow 27, so the price already holds both teams' output.",
+          "evidence": [
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 22.6},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 21.4},
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 19.1818},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 27}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Weather is missing and the Colts have a projected quarterback change, either of which could move a total, so I stay out.",
+          "evidence": [
+            {"path": "missing[2].item", "value": "weather"},
+            {"path": "sections.home.values.qb.listed_for_this_game.changed_since_last_game", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A weather forecast showing strong wind or cold, or a confirmed quarterback change, would make me look at this total again.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

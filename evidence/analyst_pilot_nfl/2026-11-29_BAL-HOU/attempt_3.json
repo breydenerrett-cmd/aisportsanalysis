@@ -1,0 +1,119 @@
+{
+  "summary": "Houston is the better team on recent form. Baltimore has lost 6 in a row, and Houston's recent scoring margin is strongly positive, so the books making Houston the clear favourite at -290 looks reasonable. That price is past the -200 line I will not bet at, so I pass on the moneyline, and the +255 on Baltimore is not enough on its own to take the other side against a team in this form. The spread sits at 6.5, which has moved up from 6.0 when it was first captured, and the books' own number is a coin flip at 0.5001 on Houston. The form edge is real, but the move shows the market has already reacted, so I pass. The total is 47 after opening at 44.5, a two and a half point climb, and the books split it almost exactly in half at 0.5007 on the Over. I cannot see weather or the roof type, both missing from what we have, and both quarterbacks are only projections, so I pass there too. This is a game where I think the market is mostly right.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "HOU",
+      "verdict": "PASS",
+      "price": -290,
+      "book": "fanduel",
+      "fair_estimate": 0.72,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "Houston at -290 is the best price on offer, which is past the -200 line where I never bet. The books' own de-vigged number gives Houston 0.7219, and Houston's recent form supports a clear favourite, so there is little reason to think the price is wrong.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].best.price", "value": -290},
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.7219},
+            {"path": "sections.home.values.form.last_3.margin_per_game", "value": 14}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Baltimore comes in on a losing streak of 6 games, with a last-5 margin per game of -15.2. That is the reason the books make them the underdog, and nothing in the data suggests the price on Baltimore at +255 is too generous.",
+          "evidence": [
+            {"path": "sections.away.values.streak.length", "value": 6},
+            {"path": "sections.away.values.form.last_5.margin_per_game", "value": -15.2},
+            {"path": "markets.moneyline.options[1].best.price", "value": 255}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A change at quarterback for Houston or a player ruled out on the final injury report would make me look again at the Baltimore side.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "HOU -6.5",
+      "verdict": "PASS",
+      "price": -102,
+      "book": "lowvig",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books' de-vigged number on Houston at -6.5 is 0.5001, a coin flip. Houston is better on form, but a TAKE needs a reason the number is wrong in points, and the form gap is what the number already reflects.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5001},
+            {"path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.diff", "value": 8.4273}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The number has already moved toward Houston, from Baltimore getting 6.0 when first captured to 6.5 now, so the market has priced in at least part of the form gap.",
+          "evidence": [
+            {"path": "markets.spread.context.away_number_first_captured", "value": 6.0},
+            {"path": "markets.spread.options[1].line", "value": 6.5}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Houston has 4 players out on the report and Baltimore has 3, with the data not saying how much any of them matter. Both quarterbacks are projections, not confirmed, so there is a missing piece that could move the number.",
+          "evidence": [
+            {"path": "sections.home.values.injuries.totals.out", "value": 4},
+            {"path": "sections.away.values.injuries.totals.out", "value": 3},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed quarterback change for either team, or the number moving to a different line than 6.5, would make me take another look.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Over 47",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books split the total almost evenly, with the Over at 0.5007 de-vigged, so the price shows no lean for me to disagree with.",
+          "evidence": [
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5007},
+            {"path": "markets.total.options[1].fair_probability", "value": 0.4993}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The total opened at 44.5 and is now 47, so the market has already moved up toward more scoring. Houston scores 25.9 points per game this season and Baltimore allows 26.7273, which already looks like what the number holds.",
+          "evidence": [
+            {"path": "markets.total.context.number_first_captured", "value": 44.5},
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 25.9},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 26.7273}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Houston's defence has allowed 17.3333 points per game over its last 3, while Baltimore has allowed 30.3333, so the two recent trends pull in opposite directions and I cannot argue a side. Weather and the roof type are not in what we have, which matters for an outdoor total.",
+          "evidence": [
+            {"path": "sections.home.values.form.last_3.points_against_per_game", "value": 17.3333},
+            {"path": "sections.away.values.form.last_3.points_against_per_game", "value": 30.3333}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A weather forecast showing wind or cold, or a quarterback change, or the number moving off 47, would make me look at this total again.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}
