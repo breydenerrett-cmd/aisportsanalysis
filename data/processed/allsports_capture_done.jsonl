@@ -43020,3 +43020,4 @@
 {"call_kind": "pregame", "credits": 2, "events": 12, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T06:40:58.064277Z", "regions": ["us"], "rows": 103, "sport_key": "soccer_germany_bundesliga2", "stored": 39}
 {"commence_utc": "2026-11-29T12:30:00Z", "event_id": "486c62f05441137eaa277f934391ce81", "kind": "phase", "observed_utc": "2026-11-29T06:40:58.064277Z", "phase": "t6h", "rows": 7, "sport_key": "soccer_germany_liga3"}
 {"call_kind": "pregame", "credits": 2, "events": 13, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T06:40:58.064277Z", "regions": ["us"], "rows": 27, "sport_key": "soccer_germany_liga3", "stored": 21}
+{"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T06:55:47.000908Z", "regions": ["us"], "rows": 30, "sport_key": "soccer_korea_kleague1", "stored": 11}
