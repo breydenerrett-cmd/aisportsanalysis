@@ -43097,3 +43097,4 @@
 {"commence_utc": "2026-11-29T14:30:00Z", "event_id": "e2b0b0ebedd72877f857244207a6cd06", "kind": "phase", "observed_utc": "2026-11-29T08:39:48.600207Z", "phase": "t6h", "rows": 8, "sport_key": "soccer_russia_premier_league"}
 {"call_kind": "pregame", "credits": 2, "events": 6, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T08:39:48.600207Z", "regions": ["eu"], "rows": 47, "sport_key": "soccer_russia_premier_league", "stored": 40}
 {"call_kind": "inplay", "credits": 1, "events": 11, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T08:39:48.600207Z", "regions": ["us"], "rows": 32, "sport_key": "soccer_japan_j_league", "stored": 2}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-11-29T14:51:59.964096Z", "observed_utc": "2026-11-29T08:51:59.964096Z", "sport_key": "icehockey_sweden_hockey_league"}
