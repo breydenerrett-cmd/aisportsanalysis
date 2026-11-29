@@ -43134,3 +43134,9 @@
 {"commence_utc": "2026-11-29T15:30:00Z", "event_id": "0fcea858b2dc351bac5e3271b4a0a84d", "kind": "phase", "observed_utc": "2026-11-29T09:30:51.410564Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_switzerland_superleague"}
 {"commence_utc": "2026-11-29T15:30:00Z", "event_id": "6d52fa06ccd32f411f59714171bc1f48", "kind": "phase", "observed_utc": "2026-11-29T09:30:51.410564Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_switzerland_superleague"}
 {"call_kind": "pregame", "credits": 2, "events": 5, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T09:30:51.410564Z", "regions": ["us"], "rows": 49, "sport_key": "soccer_switzerland_superleague", "stored": 45}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-11-29T15:46:00.229159Z", "observed_utc": "2026-11-29T09:46:00.229159Z", "sport_key": "rugbyleague_nrl"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-11-29T15:46:00.229159Z", "observed_utc": "2026-11-29T09:46:00.229159Z", "sport_key": "soccer_fa_cup"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-11-29T15:46:00.229159Z", "observed_utc": "2026-11-29T09:46:00.229159Z", "sport_key": "soccer_korea_kleague1"}
+{"commence_utc": "2026-11-29T15:45:00Z", "event_id": "523fa336e1cf685100957e5e6359fc4c", "kind": "phase", "observed_utc": "2026-11-29T09:46:00.229159Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_netherlands_eredivisie"}
+{"call_kind": "pregame", "credits": 2, "events": 14, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T09:46:00.229159Z", "regions": ["us"], "rows": 118, "sport_key": "soccer_netherlands_eredivisie", "stored": 75}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T09:46:00.229159Z", "regions": ["us"], "rows": 2, "sport_key": "cricket_international_t20", "stored": 2}
