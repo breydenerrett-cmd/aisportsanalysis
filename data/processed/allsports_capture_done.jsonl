@@ -43005,3 +43005,8 @@
 {"events": 1, "kind": "peek", "next_check_utc": "2026-11-29T12:13:52.133136Z", "observed_utc": "2026-11-29T06:13:52.133136Z", "sport_key": "soccer_usa_mls"}
 {"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 4, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T06:13:52.133136Z", "regions": ["us"], "rows": 47, "sport_key": "soccer_japan_j_league", "stored": 32}
 {"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T06:13:52.133136Z", "regions": ["us"], "rows": 30, "sport_key": "soccer_korea_kleague1", "stored": 11}
+{"commence_utc": "2026-11-29T08:15:00Z", "event_id": "c6ad5040eb7d5db1032da7fda936b0e7", "kind": "phase", "observed_utc": "2026-11-29T06:28:45.018148Z", "phase": "t2h", "rows": 3, "sport_key": "cricket_international_t20"}
+{"call_kind": "pregame", "credits": 1, "events": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T06:28:45.018148Z", "regions": ["us"], "rows": 3, "sport_key": "cricket_international_t20", "stored": 3}
+{"commence_utc": "2026-11-29T12:15:00Z", "event_id": "cc0961b2a6e4c20eb31599f2bd345207", "kind": "phase", "observed_utc": "2026-11-29T06:28:45.018148Z", "phase": "t6h", "rows": 8, "sport_key": "soccer_russia_premier_league"}
+{"call_kind": "pregame", "credits": 2, "events": 6, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T06:28:45.018148Z", "regions": ["eu"], "rows": 46, "sport_key": "soccer_russia_premier_league", "stored": 40}
+{"call_kind": "inplay", "credits": 1, "events": 13, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T06:28:45.018148Z", "regions": ["us"], "rows": 78, "sport_key": "americanfootball_ncaaf", "stored": 12}
