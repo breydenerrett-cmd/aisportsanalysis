@@ -43201,3 +43201,4 @@
 {"call_kind": "pregame", "credits": 3, "events": 45, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-11-29T11:02:09.963201Z", "regions": ["us"], "rows": 1221, "sport_key": "basketball_ncaab", "stored": 1221}
 {"commence_utc": "2026-11-29T17:00:00Z", "event_id": "8a69387c946c63418a130afe0ebf7e7f", "kind": "phase", "observed_utc": "2026-11-29T11:02:09.963201Z", "phase": "t6h", "rows": 13, "sport_key": "soccer_greece_super_league"}
 {"call_kind": "pregame", "credits": 2, "events": 8, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T11:02:09.963201Z", "regions": ["us"], "rows": 64, "sport_key": "soccer_greece_super_league", "stored": 52}
+{"events": 31, "kind": "peek", "next_check_utc": "2026-11-29T17:17:03.252723Z", "observed_utc": "2026-11-29T11:17:03.252723Z", "sport_key": "boxing_boxing"}
