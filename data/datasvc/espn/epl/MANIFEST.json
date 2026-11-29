@@ -2,16 +2,16 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 221974,
-   "newest": "2026-11-29T10:51:54Z",
-   "records": 377,
-   "sha256": "581cb2a5e35fda23f924b504f6de007ac22b45ffed772720e9b0fb228374d856"
+   "bytes": 224331,
+   "newest": "2026-11-29T14:03:50Z",
+   "records": 381,
+   "sha256": "0cf075af73972fce3ccb656020c61c0828afc02c86b77eb287de287801402b4e"
   },
   "player_games_2026.jsonl": {
-   "bytes": 2612824,
-   "newest": "2026-11-28T21:51:44Z",
-   "records": 4562,
-   "sha256": "7e905428fa2ab98b7716c55a9548f39588f00e6ebe84b58d59072b9d9232813f"
+   "bytes": 2635768,
+   "newest": "2026-11-29T14:03:51Z",
+   "records": 4602,
+   "sha256": "444e3cc94709987608990c88e6f3898b0093e3eb134982b37ea8340f59e3b49b"
   },
   "players.jsonl": {
    "bytes": 175305,
@@ -20,16 +20,16 @@
    "sha256": "81b0ab676e1a22058488a744dc53740d1575c27efd0835259fe8ba11c8d29f55"
   },
   "standings_2026.jsonl": {
-   "bytes": 84655,
-   "newest": "2026-11-28T21:51:45Z",
-   "records": 197,
-   "sha256": "bfe0015ad638cd8a3b2f927ed81fa05f3af000ad5e15fb5df523433b5b1b2558"
+   "bytes": 85939,
+   "newest": "2026-11-29T14:03:52Z",
+   "records": 200,
+   "sha256": "ee9f789ddd1d7b0050acddc289e2e822db34c5b3efb5efd5b7e3436fe2627b12"
   },
   "team_games_2026.jsonl": {
-   "bytes": 197439,
-   "newest": "2026-11-28T21:51:44Z",
-   "records": 232,
-   "sha256": "9138813421a2f589c4efa1c773925ec66bde0d94d92d22a9c200969cfff2e7a5"
+   "bytes": 199143,
+   "newest": "2026-11-29T14:03:51Z",
+   "records": 234,
+   "sha256": "a5897887f43581bfd7274a6c1cb1727a0b4e7d1fdaade769b558662190c2077a"
   },
   "teams.jsonl": {
    "bytes": 7044,
@@ -38,8 +38,8 @@
    "sha256": "31a822285c09938918e5febc59a007bab97be4672232d2910da1b694ee3a9cc4"
   }
  },
- "generated_utc": "2026-11-29T10:51:55Z",
+ "generated_utc": "2026-11-29T14:03:52Z",
  "league": "epl",
- "refreshed_utc": "2026-11-29T10:51:55Z",
+ "refreshed_utc": "2026-11-29T14:03:52Z",
  "title": "English Premier League"
 }
