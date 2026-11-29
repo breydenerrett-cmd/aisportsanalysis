@@ -8913,3 +8913,5 @@
 {"fetched_utc": "2026-11-29T17:15:03.386384+00:00", "game_date": "2026-11-29", "poll": true}
 {"fetched_utc": "2026-11-29T17:44:42.920148+00:00", "game_date": "2026-11-29", "poll": true}
 {"fetched_utc": "2026-11-29T18:14:40.134872+00:00", "game_date": "2026-11-29", "poll": true}
+{"fetched_utc": "2026-11-29T19:13:25.227588+00:00", "game_date": "2026-11-29", "poll": true}
+{"category": "signed", "date": "2026-11-29", "first_seen_utc": "2026-11-29T19:13:25.227588+00:00", "player": "Jazz Chisholm Jr.", "player_id": 665862, "team": "TOR", "transaction_id": 951396}
