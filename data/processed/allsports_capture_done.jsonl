@@ -42925,3 +42925,7 @@
 {"call_kind": "inplay", "credits": 1, "events": 21, "events_live": 10, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T03:16:08.847689Z", "regions": ["us"], "rows": 123, "sport_key": "americanfootball_ncaaf", "stored": 70}
 {"call_kind": "inplay", "credits": 1, "events": 17, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T03:16:08.847689Z", "regions": ["us"], "rows": 125, "sport_key": "basketball_nba", "stored": 105}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T03:16:08.847689Z", "regions": ["au"], "rows": 5, "sport_key": "cricket_test_match", "stored": 4}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-11-29T09:30:56.650228Z", "observed_utc": "2026-11-29T03:30:56.650228Z", "sport_key": "rugbyleague_nrl"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-11-29T09:30:56.650228Z", "observed_utc": "2026-11-29T03:30:56.650228Z", "sport_key": "soccer_fa_cup"}
+{"commence_utc": "2026-11-29T04:00:00Z", "event_id": "bf095bfbd7595f50c6a6062add4655f6", "kind": "phase", "observed_utc": "2026-11-29T03:30:56.650228Z", "phase": "t30m", "rows": 36, "sport_key": "americanfootball_ncaaf"}
+{"call_kind": "pregame", "credits": 3, "events": 21, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-11-29T03:30:56.650228Z", "regions": ["us"], "rows": 412, "sport_key": "americanfootball_ncaaf", "stored": 221}
