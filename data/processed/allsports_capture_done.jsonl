@@ -43002,3 +43002,6 @@
 {"call_kind": "pregame", "credits": 2, "events": 13, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T06:04:09.381935Z", "regions": ["us"], "rows": 84, "sport_key": "soccer_efl_champ", "stored": 15}
 {"commence_utc": "2026-11-29T12:00:00Z", "event_id": "f45e9062c2f755b977c98d496c22697b", "kind": "phase", "observed_utc": "2026-11-29T06:04:09.381935Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_epl"}
 {"call_kind": "pregame", "credits": 2, "events": 16, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T06:04:09.381935Z", "regions": ["us"], "rows": 276, "sport_key": "soccer_epl", "stored": 108}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-11-29T12:13:52.133136Z", "observed_utc": "2026-11-29T06:13:52.133136Z", "sport_key": "soccer_usa_mls"}
+{"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 4, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T06:13:52.133136Z", "regions": ["us"], "rows": 47, "sport_key": "soccer_japan_j_league", "stored": 32}
+{"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T06:13:52.133136Z", "regions": ["us"], "rows": 30, "sport_key": "soccer_korea_kleague1", "stored": 11}
