@@ -43038,3 +43038,8 @@
 {"commence_utc": "2026-11-29T13:00:00Z", "event_id": "c93dfa2135f55e761dc577ae61eca31f", "kind": "phase", "observed_utc": "2026-11-29T07:08:05.356861Z", "phase": "t6h", "rows": 13, "sport_key": "soccer_turkey_super_league"}
 {"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T07:08:05.356861Z", "regions": ["us"], "rows": 78, "sport_key": "soccer_turkey_super_league", "stored": 65}
 {"call_kind": "inplay", "credits": 1, "events": 11, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T07:08:05.356861Z", "regions": ["us"], "rows": 73, "sport_key": "americanfootball_ncaaf", "stored": 7}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-11-29T13:20:59.627924Z", "observed_utc": "2026-11-29T07:20:59.627924Z", "sport_key": "cricket_odi"}
+{"events": 17, "kind": "peek", "next_check_utc": "2026-11-29T13:20:59.627924Z", "observed_utc": "2026-11-29T07:20:59.627924Z", "sport_key": "soccer_uefa_europa_conference_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-11-29T13:20:59.627924Z", "observed_utc": "2026-11-29T07:20:59.627924Z", "sport_key": "soccer_uefa_europa_league"}
+{"events": 8, "kind": "peek", "next_check_utc": "2026-11-29T13:20:59.627924Z", "observed_utc": "2026-11-29T07:20:59.627924Z", "sport_key": "soccer_uefa_nations_league"}
+{"call_kind": "inplay", "credits": 1, "events": 11, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T07:20:59.627924Z", "regions": ["us"], "rows": 41, "sport_key": "soccer_japan_j_league", "stored": 15}
