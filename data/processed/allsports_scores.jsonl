@@ -22807,3 +22807,16 @@
 {"credits": 2, "days_from": 3, "events": 18, "kind": "poll", "observed_utc": "2026-11-29T12:28:04.801153+00:00", "sport_key": "soccer_netherlands_eredivisie"}
 {"away_score": 0.0, "away_team": "Fiorentina", "commence_time": "2026-11-29T11:30:00Z", "completed": false, "event_id": "d3d47b94324eb7cde85bd93993437d1c", "home_score": 1.0, "home_team": "Udinese", "kind": "score", "last_update": "2026-11-29T12:40:27Z", "observed_utc": "2026-11-29T12:40:32.465870+00:00", "outcome": "home", "scores": [{"name": "Udinese", "score": "1"}, {"name": "Fiorentina", "score": "0"}], "sport_key": "soccer_italy_serie_a"}
 {"credits": 2, "days_from": 3, "events": 20, "kind": "poll", "observed_utc": "2026-11-29T12:40:32.465870+00:00", "sport_key": "soccer_italy_serie_a"}
+{"credits": 2, "days_from": 3, "events": 9, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "icehockey_ahl"}
+{"away_score": null, "away_team": "Brian Mendoza", "commence_time": "2026-12-06T03:15:00Z", "completed": false, "event_id": "781ec0e603384a14d54ccaa6f5851015", "home_score": null, "home_team": "Vergil Ortiz Jr", "kind": "score", "last_update": null, "observed_utc": "2026-11-29T12:56:05.055385+00:00", "outcome": null, "scores": null, "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 32, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "soccer_korea_kleague1"}
+{"credits": 2, "days_from": 3, "events": 11, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "soccer_france_coupe_de_france"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "cricket_test_match"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "soccer_sweden_superettan"}
+{"away_score": null, "away_team": "England", "commence_time": "2026-12-02T08:15:00Z", "completed": false, "event_id": "1c17267f77d11a1f1d72fe83ae1fd092", "home_score": null, "home_team": "Australia", "kind": "score", "last_update": null, "observed_utc": "2026-11-29T12:56:05.055385+00:00", "outcome": null, "scores": null, "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "soccer_brazil_serie_b"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-11-29T12:56:05.055385+00:00", "sport_key": "aussierules_aflw"}
