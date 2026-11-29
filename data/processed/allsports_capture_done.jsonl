@@ -44076,3 +44076,13 @@
 {"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 7, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T21:40:18.149753Z", "regions": ["us"], "rows": 6, "sport_key": "icehockey_ahl", "stored": 6}
 {"call_kind": "inplay", "credits": 1, "events": 13, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T21:40:18.149753Z", "regions": ["us"], "rows": 94, "sport_key": "soccer_italy_serie_a", "stored": 23}
 {"call_kind": "inplay", "credits": 1, "events": 14, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T21:40:18.149753Z", "regions": ["us"], "rows": 94, "sport_key": "soccer_spain_la_liga", "stored": 14}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-11-30T04:02:35.212317Z", "observed_utc": "2026-11-29T22:02:35.212317Z", "sport_key": "rugbyleague_nrl"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-11-30T04:02:35.212317Z", "observed_utc": "2026-11-29T22:02:35.212317Z", "sport_key": "soccer_fa_cup"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-11-30T04:02:35.212317Z", "observed_utc": "2026-11-29T22:02:35.212317Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-11-30T04:02:35.212317Z", "observed_utc": "2026-11-29T22:02:35.212317Z", "sport_key": "soccer_korea_kleague1"}
+{"commence_utc": "2026-11-29T22:30:00Z", "event_id": "33df35f47bd149098cd898b120c91ea5", "kind": "phase", "observed_utc": "2026-11-29T22:02:35.212317Z", "phase": "t30m", "rows": 23, "sport_key": "basketball_ncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 35, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-11-29T22:02:35.212317Z", "regions": ["us"], "rows": 583, "sport_key": "basketball_ncaab", "stored": 577}
+{"commence_utc": "2026-11-29T22:30:00Z", "event_id": "c171096dbd17cc792253463f8cf09a6b", "kind": "phase", "observed_utc": "2026-11-29T22:02:35.212317Z", "phase": "t30m", "rows": 17, "sport_key": "soccer_brazil_campeonato"}
+{"call_kind": "pregame", "credits": 2, "events": 12, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-29T22:02:35.212317Z", "regions": ["us"], "rows": 56, "sport_key": "soccer_brazil_campeonato", "stored": 36}
+{"call_kind": "inplay", "credits": 1, "events": 11, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T22:02:35.212317Z", "regions": ["us"], "rows": 43, "sport_key": "soccer_portugal_primeira_liga", "stored": 23}
+{"call_kind": "inplay", "credits": 1, "events": 11, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-29T22:02:35.212317Z", "regions": ["us"], "rows": 31, "sport_key": "soccer_spain_segunda_division", "stored": 11}
