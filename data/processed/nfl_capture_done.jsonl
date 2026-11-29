@@ -920,3 +920,4 @@
 {"game_id": "2026_12_TEN_JAX", "observed_utc": "2026-11-29T12:14:22.067205Z", "phase": "t6h"}
 {"game_id": "2026_12_NYJ_MIA", "observed_utc": "2026-11-29T12:14:22.067205Z", "phase": "t6h"}
 {"game_id": "2026_12_ATL_MIN", "observed_utc": "2026-11-29T12:14:22.067205Z", "phase": "t6h"}
+{"game_id": "_gameday_refresh", "observed_utc": "2026-11-29T12:40:19.739986Z", "phase": "refresh"}
