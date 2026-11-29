@@ -954,3 +954,4 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-11-29T21:40:12.887857Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-11-29T22:12:21.794644Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-11-29T22:49:52.323983Z", "phase": "refresh"}
+{"game_id": "2026_12_LV_CLE", "observed_utc": "2026-11-29T23:26:41.473737Z", "phase": "t2h"}
