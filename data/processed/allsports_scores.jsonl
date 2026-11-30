@@ -23445,3 +23445,17 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T15:03:00.849841+00:00", "sport_key": "soccer_sweden_superettan"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T15:03:00.849841+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 14, "kind": "poll", "observed_utc": "2026-11-30T15:03:00.849841+00:00", "sport_key": "soccer_france_coupe_de_france"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "icehockey_ahl"}
+{"away_score": null, "away_team": "Martin Bakole", "commence_time": "2026-12-12T00:00:00Z", "completed": false, "event_id": "c53310998e1048dc50950853f6ec3e78", "home_score": null, "home_team": "Deontay Wilder", "kind": "score", "last_update": null, "observed_utc": "2026-11-30T17:11:22.598449+00:00", "outcome": null, "scores": null, "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 21, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "soccer_korea_kleague1"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "cricket_test_match"}
+{"away_score": null, "away_team": "Ketter\u00e4", "commence_time": "2026-12-03T16:30:00Z", "completed": false, "event_id": "39799deea3150b2f971d512a306a4f17", "home_score": null, "home_team": "JoKP", "kind": "score", "last_update": null, "observed_utc": "2026-11-30T17:11:22.598449+00:00", "outcome": null, "scores": null, "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "soccer_sweden_superettan"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 14, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "soccer_france_coupe_de_france"}
+{"away_score": 1.0, "away_team": "Trabzonspor", "commence_time": "2026-11-30T16:00:00Z", "completed": false, "event_id": "61e4741f21230122441a7a07f53f4341", "home_score": 0.0, "home_team": "Goztepe", "kind": "score", "last_update": "2026-11-30T17:11:12Z", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "outcome": "away", "scores": [{"name": "Goztepe", "score": "0"}, {"name": "Trabzonspor", "score": "1"}], "sport_key": "soccer_turkey_super_league"}
+{"away_score": null, "away_team": "Goztepe", "commence_time": "2026-12-07T17:00:00Z", "completed": false, "event_id": "151b28716c53b3d5493e572e3825abb9", "home_score": null, "home_team": "Kasimpasa SK", "kind": "score", "last_update": null, "observed_utc": "2026-11-30T17:11:22.598449+00:00", "outcome": null, "scores": null, "sport_key": "soccer_turkey_super_league"}
+{"credits": 2, "days_from": 3, "events": 16, "kind": "poll", "observed_utc": "2026-11-30T17:11:22.598449+00:00", "sport_key": "soccer_turkey_super_league"}
