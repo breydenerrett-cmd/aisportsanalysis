@@ -1,6 +1,6 @@
 # LineHound survival dashboard
 
-Generated 2026-11-30 16:46Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-11-30 21:44Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
@@ -151,10 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-11-30 (8:30 am PT run): no brief due. MLB offseason; Monday night CAR@TB is outside the 4-hour window.
-- Graded 11-29 NFL briefs ATL@MIN and NYG@IND (all calls were PASS). NFL ledger verifies ok, 90 rows.
-- Sample brief now points at ATL@MIN 11-29 (goes live with the next deploy).
-- Production: unexplained restart 8:44 am PT right after a memory peak of 835.7 MB of 850; 38 unexplained in total. /health 503 briefly, back to 200.
-- deploy-prod 6:10, 7:03 and 8:09 am PT runs succeeded. CI green. Daily-loop 2:10 am PT run failed (runs from another branch).
+- 2026-11-30 (1:30 pm PT run): Monday night CAR@TB brief published (kickoff 5:15 pm PT); all three markets PASS, clean on attempt 2.
+- NFL 11-29 briefs already graded; nfl update pulled the latest scores and injury report.
+- Sample brief is live on ATL@MIN 11-29 (graded).
+- Production: /health 200, memory peak 770.8 MB of 850, restart 1:15 pm PT was a deploy; 38 unexplained in total.
+- deploy-prod runs at 9:11 am, 12:09 pm and 1:13 pm PT succeeded. CI green. Daily-loop still red (runs from another branch).
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 

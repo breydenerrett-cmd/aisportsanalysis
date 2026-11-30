@@ -1,0 +1,119 @@
+{
+  "summary": "Tampa Bay holds the better season margin per game in the data and has won 9 of the 11 meetings the data store holds, but its own record is 3 wins and 7 losses, so the best moneyline of -176 already charges a fair amount for the home side. I pass on the moneyline. On the spread, the number has moved from 3.0 to 3.5 toward Tampa Bay and now sits half a point past the key number 3; the season margin gap in the data is 2.9 points per game for the home side, which is about what the number says, so I pass there too. The total of 43.5 has not moved since it was first captured, and the books' own fair probability for the Under is 0.5001, a coin flip. Both teams score and allow points at rates that do not point one way, so I pass on the total as well. What matters and is missing: weather for an outdoor game, any measure of how important the listed injured players are, and a confirmed quarterback, since both starters are only the schedule's projection.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "TB",
+      "verdict": "PASS",
+      "price": -176,
+      "book": "fanduel",
+      "fair_estimate": 0.62,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books' own number gives Tampa Bay 0.6272 to win once the bookmaker margin is taken out, and my own view of 0.62 is close to it, so the market is probably about right.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.6272},
+            {"path": "markets.moneyline.options[0].best.price", "value": -176}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Tampa Bay's season record is only 3 wins and 7 losses, while Carolina is level at 5 wins and 5 losses, so the home side's case rests on its margin and the meeting history, not on its record.",
+          "evidence": [
+            {"path": "sections.home.values.record.season.wins", "value": 3},
+            {"path": "sections.home.values.record.season.losses", "value": 7},
+            {"path": "sections.away.values.record.season.wins", "value": 5},
+            {"path": "sections.away.values.record.season.losses", "value": 5}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "In the meetings the data store holds, Tampa Bay has won 9 of 11, which supports the home side but is a small and old-leaning sample that the price already knows about.",
+          "evidence": [
+            {"path": "sections.matchup.values.head_to_head.home_team_wins", "value": 9},
+            {"path": "sections.matchup.values.head_to_head.meetings", "value": 11}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": -163,
+      "what_would_change_it": "A confirmed quarterback change for Carolina or a player ruled out on Tampa Bay's injury report would change the view, and Tampa Bay at -163 or better would be worth taking.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "CAR +3.5",
+      "verdict": "PASS",
+      "price": -110,
+      "book": "lowvig",
+      "fair_estimate": 0.51,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The line was first captured at 3.0 and is now 3.5, so it has moved half a point toward Tampa Bay; the books' fair probability for Carolina at this number is 0.5135, close to a coin flip.",
+          "evidence": [
+            {"path": "markets.spread.context.away_number_first_captured", "value": 3.0},
+            {"path": "markets.spread.options[0].line", "value": 3.5},
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5135}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The data's season margin gap is 2.9 points per game in Tampa Bay's favour, which is about what the number already asks, so it gives no reason the number is wrong in points.",
+          "evidence": [
+            {"path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.diff", "value": 2.9}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": -104,
+      "what_would_change_it": "Carolina's quarterback being ruled out, or a larger injury list on Tampa Bay's side with named starters, would change the view of this number.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Under 43.5",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "williamhill_us",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The total is still 43.5, where it was first captured, and the books' fair probability for the Under is 0.5001, so the market sees nothing lopsided.",
+          "evidence": [
+            {"path": "markets.total.context.number_first_captured", "value": 43.5},
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5001}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Tampa Bay scores 22.3 and allows 20.9 points per game this season, while Carolina scores 25.4 and allows 26.9, so the two sides' scoring does not point clearly to either direction on the number.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 22.3},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 20.9},
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 25.4},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 26.9}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "We cannot see weather for an outdoor game, and both quarterbacks are only projected, so the total has inputs that could move it and that we do not hold.",
+          "evidence": [
+            {"path": "sections.schedule.values.venue.roof", "value": "outdoors"},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": 100,
+      "what_would_change_it": "A weather forecast showing strong wind or heavy rain, or a quarterback ruled out, would be the kind of new fact that could move the total.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}
