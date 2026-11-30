@@ -44355,3 +44355,9 @@
 {"events": 20, "kind": "peek", "next_check_utc": "2026-11-30T19:00:00Z", "observed_utc": "2026-11-30T13:43:07.423418Z", "sport_key": "soccer_epl"}
 {"events": 2, "kind": "peek", "next_check_utc": "2026-11-30T19:43:07.423418Z", "observed_utc": "2026-11-30T13:43:07.423418Z", "sport_key": "soccer_sweden_allsvenskan"}
 {"events": 18, "kind": "peek", "next_check_utc": "2026-11-30T19:43:07.423418Z", "observed_utc": "2026-11-30T13:43:07.423418Z", "sport_key": "soccer_uefa_champs_league"}
+{"commence_utc": "2026-11-30T16:00:00Z", "event_id": "61e4741f21230122441a7a07f53f4341", "kind": "phase", "observed_utc": "2026-11-30T14:00:34.283293Z", "phase": "t2h", "rows": 13, "sport_key": "soccer_turkey_super_league"}
+{"call_kind": "pregame", "credits": 2, "events": 11, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T14:00:34.283293Z", "regions": ["us"], "rows": 95, "sport_key": "soccer_turkey_super_league", "stored": 26}
+{"commence_utc": "2026-11-30T19:45:00Z", "event_id": "3d57da6bdb20b65145bc2479ee5f2ae7", "kind": "phase", "observed_utc": "2026-11-30T14:00:34.283293Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_italy_serie_a"}
+{"call_kind": "pregame", "credits": 2, "events": 22, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T14:00:34.283293Z", "regions": ["us"], "rows": 229, "sport_key": "soccer_italy_serie_a", "stored": 36}
+{"commence_utc": "2026-11-30T20:00:00Z", "event_id": "b648a7246af1d3a839b0fcd212849a7c", "kind": "phase", "observed_utc": "2026-11-30T14:00:34.283293Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_spain_la_liga"}
+{"call_kind": "pregame", "credits": 2, "events": 23, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T14:00:34.283293Z", "regions": ["us"], "rows": 198, "sport_key": "soccer_spain_la_liga", "stored": 15}
