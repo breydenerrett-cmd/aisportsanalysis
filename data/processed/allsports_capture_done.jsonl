@@ -44282,3 +44282,6 @@
 {"events": 6, "kind": "peek", "next_check_utc": "2026-11-30T12:32:35.408865Z", "observed_utc": "2026-11-30T06:32:35.408865Z", "sport_key": "soccer_austria_bundesliga"}
 {"events": 4, "kind": "peek", "next_check_utc": "2026-11-30T12:32:35.408865Z", "observed_utc": "2026-11-30T06:32:35.408865Z", "sport_key": "soccer_usa_mls"}
 {"events": 10, "kind": "peek", "next_check_utc": "2026-11-30T13:08:01.771858Z", "observed_utc": "2026-11-30T07:08:01.771858Z", "sport_key": "soccer_brazil_campeonato"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-11-30T13:31:01.371823Z", "observed_utc": "2026-11-30T07:31:01.371823Z", "sport_key": "soccer_epl"}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-11-30T13:31:01.371823Z", "observed_utc": "2026-11-30T07:31:01.371823Z", "sport_key": "soccer_sweden_allsvenskan"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-11-30T13:31:01.371823Z", "observed_utc": "2026-11-30T07:31:01.371823Z", "sport_key": "soccer_uefa_champs_league"}
