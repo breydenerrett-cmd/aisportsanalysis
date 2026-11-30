@@ -44260,3 +44260,7 @@
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-30T05:07:21.558557Z", "regions": ["au"], "rows": 5, "sport_key": "cricket_test_match", "stored": 4}
 {"commence_utc": "2026-12-01T03:10:00Z", "event_id": "6f9f1ab05990653e8c9b6dc806d9ecae", "kind": "phase", "observed_utc": "2026-11-30T05:23:51.667355Z", "phase": "t24h", "rows": 21, "sport_key": "basketball_nba"}
 {"call_kind": "pregame", "credits": 3, "events": 11, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-11-30T05:23:51.667355Z", "regions": ["us"], "rows": 261, "sport_key": "basketball_nba", "stored": 189}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-11-30T11:36:01.805965Z", "observed_utc": "2026-11-30T05:36:01.805965Z", "sport_key": "icehockey_mestis"}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-11-30T11:36:01.805965Z", "observed_utc": "2026-11-30T05:36:01.805965Z", "sport_key": "soccer_spl"}
+{"commence_utc": "2026-11-30T22:00:00Z", "event_id": "4e2c3aa84121e295b53d09746b8bd770", "kind": "phase", "observed_utc": "2026-11-30T05:36:01.805965Z", "phase": "t24h", "rows": 1, "sport_key": "cricket_test_match"}
+{"call_kind": "pregame", "credits": 1, "events": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-30T05:36:01.805965Z", "regions": ["au"], "rows": 7, "sport_key": "cricket_test_match", "stored": 5}
