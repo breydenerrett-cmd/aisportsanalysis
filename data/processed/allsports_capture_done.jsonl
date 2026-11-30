@@ -44293,3 +44293,7 @@
 {"events": 18, "kind": "peek", "next_check_utc": "2026-11-30T14:10:29.152895Z", "observed_utc": "2026-11-30T08:10:29.152895Z", "sport_key": "soccer_uefa_europa_conference_league"}
 {"events": 18, "kind": "peek", "next_check_utc": "2026-11-30T14:10:29.152895Z", "observed_utc": "2026-11-30T08:10:29.152895Z", "sport_key": "soccer_uefa_europa_league"}
 {"events": 8, "kind": "peek", "next_check_utc": "2026-11-30T14:10:29.152895Z", "observed_utc": "2026-11-30T08:10:29.152895Z", "sport_key": "soccer_uefa_nations_league"}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-11-30T14:38:53.507657Z", "observed_utc": "2026-11-30T08:38:53.507657Z", "sport_key": "americanfootball_ncaaf"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-11-30T14:38:53.507657Z", "observed_utc": "2026-11-30T08:38:53.507657Z", "sport_key": "soccer_efl_champ"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-11-30T14:38:53.507657Z", "observed_utc": "2026-11-30T08:38:53.507657Z", "sport_key": "soccer_saudi_arabia_pro_league"}
+{"events": 24, "kind": "peek", "next_check_utc": "2026-11-30T14:38:53.507657Z", "observed_utc": "2026-11-30T08:38:53.507657Z", "sport_key": "soccer_spain_copa_del_rey"}
