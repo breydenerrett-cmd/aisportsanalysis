@@ -8985,3 +8985,5 @@
 {"fetched_utc": "2026-11-30T13:58:52.018375+00:00", "game_date": "2026-11-30", "poll": true}
 {"fetched_utc": "2026-11-30T14:09:13.282943+00:00", "game_date": "2026-11-30", "poll": true}
 {"fetched_utc": "2026-11-30T14:22:28.915532+00:00", "game_date": "2026-11-30", "poll": true}
+{"fetched_utc": "2026-11-30T14:37:23.807629+00:00", "game_date": "2026-11-30", "poll": true}
+{"category": "il_activation", "date": "2026-11-30", "first_seen_utc": "2026-11-30T14:37:23.807629+00:00", "player": "Brett Callahan", "player_id": 814430, "team": "DET", "transaction_id": 951418}
