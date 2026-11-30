@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-11-29 16:51Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-11-30 16:46Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-29** |
+| Days until 2026-10-31 | **-30** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,9 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-11-29 (8:30 am PT run): NFL briefs published for ATL@MIN and NYG@IND (10:00 am PT kickoffs); both pass on all three markets.
-- BAL@HOU was not published: the checker rejected all three attempts (banned word, then a group cited as a value).
-- Production up: /health 200, billing ok, memory peak 741.8 MB of 850. Restart 8:32 am PT came from a deploy; 37 unexplained in total.
-- deploy-prod 6:05, 7:11 and 8:14 am PT runs succeeded. CI green. Daily-loop 2:10 am PT run failed (runs from another branch).
+- 2026-11-30 (8:30 am PT run): no brief due. MLB offseason; Monday night CAR@TB is outside the 4-hour window.
+- Graded 11-29 NFL briefs ATL@MIN and NYG@IND (all calls were PASS). NFL ledger verifies ok, 90 rows.
+- Sample brief now points at ATL@MIN 11-29 (goes live with the next deploy).
+- Production: unexplained restart 8:44 am PT right after a memory peak of 835.7 MB of 850; 38 unexplained in total. /health 503 briefly, back to 200.
+- deploy-prod 6:10, 7:03 and 8:09 am PT runs succeeded. CI green. Daily-loop 2:10 am PT run failed (runs from another branch).
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
