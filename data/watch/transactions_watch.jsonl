@@ -8996,3 +8996,7 @@
 {"fetched_utc": "2026-11-30T16:49:45.028690+00:00", "game_date": "2026-11-30", "poll": true}
 {"fetched_utc": "2026-11-30T17:10:08.897867+00:00", "game_date": "2026-11-30", "poll": true}
 {"fetched_utc": "2026-11-30T17:38:13.393849+00:00", "game_date": "2026-11-30", "poll": true}
+{"fetched_utc": "2026-11-30T17:52:59.191812+00:00", "game_date": "2026-11-30", "poll": true}
+{"category": "signed", "date": "2026-11-30", "first_seen_utc": "2026-11-30T17:52:59.191812+00:00", "player": "Cedric Mullins", "player_id": 656775, "team": "TEX", "transaction_id": 951419}
+{"category": "il_activation", "date": "2026-11-30", "first_seen_utc": "2026-11-30T17:52:59.191812+00:00", "player": "Jared Young", "player_id": 676724, "team": "NYM", "transaction_id": 951425}
+{"category": "il_activation", "date": "2026-11-30", "first_seen_utc": "2026-11-30T17:52:59.191812+00:00", "player": "Jacob Gonzalez", "player_id": 694378, "team": "PIT", "transaction_id": 951426}
