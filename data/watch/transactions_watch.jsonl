@@ -9007,3 +9007,5 @@
 {"fetched_utc": "2026-11-30T20:07:20.255451+00:00", "game_date": "2026-11-30", "poll": true}
 {"category": "other", "date": "2026-11-30", "first_seen_utc": "2026-11-30T20:07:20.255451+00:00", "player": "Jack Anderson", "player_id": 681252, "team": "SEA", "transaction_id": 951428}
 {"category": "signed", "date": "2026-11-30", "first_seen_utc": "2026-11-30T20:07:20.255451+00:00", "player": "Nick Martinez", "player_id": 607259, "team": "CWS", "transaction_id": 951429}
+{"fetched_utc": "2026-11-30T20:20:36.724679+00:00", "game_date": "2026-11-30", "poll": true}
+{"category": "signed", "date": "2026-11-30", "first_seen_utc": "2026-11-30T20:20:36.724679+00:00", "player": "Luis V\u00e1zquez", "player_id": 676679, "team": "BAL", "transaction_id": 951430}
