@@ -44404,3 +44404,5 @@
 {"call_kind": "pregame", "credits": 2, "events": 11, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T16:08:51.915186Z", "regions": ["us"], "rows": 93, "sport_key": "soccer_turkey_super_league", "stored": 24}
 {"commence_utc": "2026-11-30T22:00:00Z", "event_id": "4e2c3aa84121e295b53d09746b8bd770", "kind": "phase", "observed_utc": "2026-11-30T16:08:51.915186Z", "phase": "t6h", "rows": 6, "sport_key": "cricket_test_match"}
 {"call_kind": "pregame", "credits": 1, "events": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-30T16:08:51.915186Z", "regions": ["au"], "rows": 7, "sport_key": "cricket_test_match", "stored": 6}
+{"commence_utc": "2026-11-30T18:10:00Z", "event_id": "ca5adb5a5f74083e71eef04bfd6315bc", "kind": "phase", "observed_utc": "2026-11-30T16:24:16.144095Z", "phase": "t2h", "rows": 36, "sport_key": "icehockey_nhl"}
+{"call_kind": "pregame", "credits": 3, "events": 6, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-11-30T16:24:16.144095Z", "regions": ["us"], "rows": 216, "sport_key": "icehockey_nhl", "stored": 216}
