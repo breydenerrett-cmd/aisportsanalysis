@@ -44374,3 +44374,7 @@
 {"call_kind": "pregame", "credits": 2, "events": 7, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T14:38:39.095216Z", "regions": ["eu"], "rows": 53, "sport_key": "soccer_russia_premier_league", "stored": 8}
 {"commence_utc": "2026-11-30T18:10:00Z", "event_id": "ca5adb5a5f74083e71eef04bfd6315bc", "kind": "phase", "observed_utc": "2026-11-30T14:38:39.095216Z", "phase": "lock180", "rows": 36, "sport_key": "icehockey_nhl"}
 {"call_kind": "pregame", "credits": 3, "events": 6, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-11-30T14:38:39.095216Z", "regions": ["us"], "rows": 216, "sport_key": "icehockey_nhl", "stored": 216}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-11-30T20:50:47.834487Z", "observed_utc": "2026-11-30T14:50:47.834487Z", "sport_key": "americanfootball_ncaaf"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-11-30T20:50:47.834487Z", "observed_utc": "2026-11-30T14:50:47.834487Z", "sport_key": "soccer_efl_champ"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-11-30T20:50:47.834487Z", "observed_utc": "2026-11-30T14:50:47.834487Z", "sport_key": "soccer_saudi_arabia_pro_league"}
+{"events": 29, "kind": "peek", "next_check_utc": "2026-11-30T17:00:00Z", "observed_utc": "2026-11-30T14:50:47.834487Z", "sport_key": "soccer_spain_copa_del_rey"}
