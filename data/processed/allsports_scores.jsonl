@@ -23395,3 +23395,16 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T04:32:28.524624+00:00", "sport_key": "soccer_sweden_superettan"}
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-11-30T04:32:28.524624+00:00", "sport_key": "aussierules_aflw"}
 {"credits": 2, "days_from": 3, "events": 14, "kind": "poll", "observed_utc": "2026-11-30T04:32:28.524624+00:00", "sport_key": "soccer_france_coupe_de_france"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 32, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "soccer_korea_kleague1"}
+{"away_score": null, "away_team": "India", "commence_time": "2026-11-30T22:00:00Z", "completed": false, "event_id": "4e2c3aa84121e295b53d09746b8bd770", "home_score": null, "home_team": "New Zealand", "kind": "score", "last_update": null, "observed_utc": "2026-11-30T06:32:38.290449+00:00", "outcome": null, "scores": null, "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "soccer_sweden_superettan"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "aussierules_aflw"}
+{"credits": 2, "days_from": 3, "events": 14, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "soccer_france_coupe_de_france"}
+{"away_score": 2.0, "away_team": "Le\u00f3n", "commence_time": "2026-11-30T03:00:00Z", "completed": true, "event_id": "a12dfb65a14c07d6d92c68a4843e358d", "home_score": 2.0, "home_team": "Cruz Azul", "kind": "score", "last_update": "2026-11-30T06:32:38Z", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "outcome": "draw", "scores": [{"name": "Cruz Azul", "score": "2"}, {"name": "Le\u00f3n", "score": "2"}], "sport_key": "soccer_mexico_ligamx"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-11-30T06:32:38.290449+00:00", "sport_key": "soccer_mexico_ligamx"}
