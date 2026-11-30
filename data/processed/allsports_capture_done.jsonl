@@ -44348,3 +44348,7 @@
 {"events": 6, "kind": "peek", "next_check_utc": "2026-11-30T18:33:55.706393Z", "observed_utc": "2026-11-30T12:33:55.706393Z", "sport_key": "soccer_austria_bundesliga"}
 {"events": 4, "kind": "peek", "next_check_utc": "2026-11-30T18:33:55.706393Z", "observed_utc": "2026-11-30T12:33:55.706393Z", "sport_key": "soccer_usa_mls"}
 {"events": 10, "kind": "peek", "next_check_utc": "2026-11-30T19:15:20.466634Z", "observed_utc": "2026-11-30T13:15:20.466634Z", "sport_key": "soccer_brazil_campeonato"}
+{"commence_utc": "2026-11-30T19:30:00Z", "event_id": "5f28f29bf5efe69521be4b492cda4b11", "kind": "phase", "observed_utc": "2026-11-30T13:30:37.390805Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_italy_serie_b"}
+{"call_kind": "pregame", "credits": 2, "events": 11, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T13:30:37.390805Z", "regions": ["us"], "rows": 122, "sport_key": "soccer_italy_serie_b", "stored": 15}
+{"commence_utc": "2026-11-30T19:30:00Z", "event_id": "8062a6d60846fbc6dd33e70f2eb17163", "kind": "phase", "observed_utc": "2026-11-30T13:30:37.390805Z", "phase": "t6h", "rows": 9, "sport_key": "soccer_spain_segunda_division"}
+{"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T13:30:37.390805Z", "regions": ["us"], "rows": 57, "sport_key": "soccer_spain_segunda_division", "stored": 9}
