@@ -44241,3 +44241,5 @@
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-30T03:20:32.328720Z", "regions": ["au"], "rows": 5, "sport_key": "cricket_test_match", "stored": 4}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-30T03:35:53.350650Z", "regions": ["us"], "rows": 4, "sport_key": "soccer_mexico_ligamx", "stored": 4}
 {"events": 10, "kind": "peek", "next_check_utc": "2026-11-30T09:47:09.232591Z", "observed_utc": "2026-11-30T03:47:09.232591Z", "sport_key": "soccer_japan_j_league"}
+{"call_kind": "inplay", "credits": 1, "events": 7, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-30T04:02:15.197758Z", "regions": ["us"], "rows": 45, "sport_key": "basketball_nba", "stored": 27}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-11-30T04:02:15.197758Z", "regions": ["au"], "rows": 5, "sport_key": "cricket_test_match", "stored": 4}
