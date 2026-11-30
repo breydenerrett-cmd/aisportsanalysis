@@ -44344,3 +44344,6 @@
 {"call_kind": "pregame", "credits": 2, "events": 11, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T12:05:01.871711Z", "regions": ["us"], "rows": 74, "sport_key": "soccer_turkey_super_league", "stored": 26}
 {"commence_utc": "2026-11-30T18:10:00Z", "event_id": "ca5adb5a5f74083e71eef04bfd6315bc", "kind": "phase", "observed_utc": "2026-11-30T12:16:03.033779Z", "phase": "t6h", "rows": 36, "sport_key": "icehockey_nhl"}
 {"call_kind": "pregame", "credits": 3, "events": 6, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-11-30T12:16:03.033779Z", "regions": ["us"], "rows": 216, "sport_key": "icehockey_nhl", "stored": 216}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-11-30T18:33:55.706393Z", "observed_utc": "2026-11-30T12:33:55.706393Z", "sport_key": "cricket_international_t20"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-11-30T18:33:55.706393Z", "observed_utc": "2026-11-30T12:33:55.706393Z", "sport_key": "soccer_austria_bundesliga"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-11-30T18:33:55.706393Z", "observed_utc": "2026-11-30T12:33:55.706393Z", "sport_key": "soccer_usa_mls"}
