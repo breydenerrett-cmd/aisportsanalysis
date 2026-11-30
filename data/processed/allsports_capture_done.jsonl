@@ -44352,3 +44352,6 @@
 {"call_kind": "pregame", "credits": 2, "events": 11, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T13:30:37.390805Z", "regions": ["us"], "rows": 122, "sport_key": "soccer_italy_serie_b", "stored": 15}
 {"commence_utc": "2026-11-30T19:30:00Z", "event_id": "8062a6d60846fbc6dd33e70f2eb17163", "kind": "phase", "observed_utc": "2026-11-30T13:30:37.390805Z", "phase": "t6h", "rows": 9, "sport_key": "soccer_spain_segunda_division"}
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-11-30T13:30:37.390805Z", "regions": ["us"], "rows": 57, "sport_key": "soccer_spain_segunda_division", "stored": 9}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-11-30T19:00:00Z", "observed_utc": "2026-11-30T13:43:07.423418Z", "sport_key": "soccer_epl"}
+{"events": 2, "kind": "peek", "next_check_utc": "2026-11-30T19:43:07.423418Z", "observed_utc": "2026-11-30T13:43:07.423418Z", "sport_key": "soccer_sweden_allsvenskan"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-11-30T19:43:07.423418Z", "observed_utc": "2026-11-30T13:43:07.423418Z", "sport_key": "soccer_uefa_champs_league"}
