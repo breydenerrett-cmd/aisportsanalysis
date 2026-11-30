@@ -44300,3 +44300,7 @@
 {"events": 18, "kind": "peek", "next_check_utc": "2026-11-30T14:54:53.548333Z", "observed_utc": "2026-11-30T08:54:53.548333Z", "sport_key": "soccer_germany_bundesliga"}
 {"events": 20, "kind": "peek", "next_check_utc": "2026-11-30T14:54:53.548333Z", "observed_utc": "2026-11-30T08:54:53.548333Z", "sport_key": "soccer_germany_liga3"}
 {"events": 4, "kind": "peek", "next_check_utc": "2026-11-30T15:09:43.437729Z", "observed_utc": "2026-11-30T09:09:43.437729Z", "sport_key": "basketball_nbl"}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-11-30T15:23:36.711861Z", "observed_utc": "2026-11-30T09:23:36.711861Z", "sport_key": "icehockey_sweden_hockey_league"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-11-30T15:23:36.711861Z", "observed_utc": "2026-11-30T09:23:36.711861Z", "sport_key": "soccer_germany_bundesliga2"}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-11-30T15:23:36.711861Z", "observed_utc": "2026-11-30T09:23:36.711861Z", "sport_key": "soccer_greece_super_league"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-11-30T15:23:36.711861Z", "observed_utc": "2026-11-30T09:23:36.711861Z", "sport_key": "soccer_netherlands_eredivisie"}
