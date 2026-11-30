@@ -9009,3 +9009,8 @@
 {"category": "signed", "date": "2026-11-30", "first_seen_utc": "2026-11-30T20:07:20.255451+00:00", "player": "Nick Martinez", "player_id": 607259, "team": "CWS", "transaction_id": 951429}
 {"fetched_utc": "2026-11-30T20:20:36.724679+00:00", "game_date": "2026-11-30", "poll": true}
 {"category": "signed", "date": "2026-11-30", "first_seen_utc": "2026-11-30T20:20:36.724679+00:00", "player": "Luis V\u00e1zquez", "player_id": 676679, "team": "BAL", "transaction_id": 951430}
+{"fetched_utc": "2026-11-30T20:49:46.101110+00:00", "game_date": "2026-11-30", "poll": true}
+{"category": "signed", "date": "2026-11-30", "first_seen_utc": "2026-11-30T20:49:46.101110+00:00", "player": "Luke Raley", "player_id": 670042, "team": "TEX", "transaction_id": 951432}
+{"category": "other", "date": "2026-11-30", "first_seen_utc": "2026-11-30T20:49:46.101110+00:00", "player": "Hayden Harris", "player_id": 802686, "team": "TEX", "transaction_id": 951433}
+{"category": "signed", "date": "2026-11-30", "first_seen_utc": "2026-11-30T20:49:46.101110+00:00", "player": "Tyrone Taylor", "player_id": 621438, "team": "CWS", "transaction_id": 951434}
+{"category": "designated", "date": "2026-11-30", "first_seen_utc": "2026-11-30T20:49:46.101110+00:00", "player": "Rikuu Nishida", "player_id": 807747, "team": "CWS", "transaction_id": 951435}
