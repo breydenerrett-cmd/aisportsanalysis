@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2027.jsonl": {
-   "bytes": 7379350,
-   "newest": "2026-12-01T09:09:12Z",
-   "records": 11901,
-   "sha256": "2f845b48d8913f73ddf91c1c66561c5ff9ea415f221a44d77a083b82eb363e2f"
+   "bytes": 7411967,
+   "newest": "2026-12-01T12:17:19Z",
+   "records": 11952,
+   "sha256": "ab33a795650d23dd1347a5ea4fd9962a0c6d1e89b20a3f313bc9e1a529e1776e"
   },
   "standings_2026.jsonl": {
    "bytes": 219996,
@@ -32,8 +32,8 @@
    "sha256": "a6ed3267a6e8cf7974b9f80d5af89a237540947ef98353c36c0ffcd2d7566f4b"
   }
  },
- "generated_utc": "2026-12-01T09:09:41Z",
+ "generated_utc": "2026-12-01T12:17:40Z",
  "league": "ncaab",
- "refreshed_utc": "2026-12-01T09:09:41Z",
+ "refreshed_utc": "2026-12-01T12:17:40Z",
  "title": "NCAA men's basketball (D1)"
 }
