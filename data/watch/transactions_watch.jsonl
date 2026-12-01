@@ -9035,3 +9035,4 @@
 {"category": "other", "date": "2026-11-30", "first_seen_utc": "2026-12-01T00:06:37.206920+00:00", "player": "Tyler Locklear", "player_id": 682988, "team": "ARI", "transaction_id": 951458}
 {"category": "designated", "date": "2026-11-30", "first_seen_utc": "2026-12-01T00:06:37.206920+00:00", "player": "Rolddy Mu\u00f1oz", "player_id": 691548, "team": "ATL", "transaction_id": 951459}
 {"category": "signed", "date": "2026-11-30", "first_seen_utc": "2026-12-01T00:06:37.206920+00:00", "player": "Connor Wong", "player_id": 657136, "team": "PIT", "transaction_id": 951461}
+{"fetched_utc": "2026-12-01T00:22:03.074125+00:00", "game_date": "2026-11-30", "poll": true}
