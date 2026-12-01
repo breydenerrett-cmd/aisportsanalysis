@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-11-30 21:44Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-01 16:43Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-30** |
+| Days until 2026-10-31 | **-31** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,10 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-11-30 (1:30 pm PT run): Monday night CAR@TB brief published (kickoff 5:15 pm PT); all three markets PASS, clean on attempt 2.
-- NFL 11-29 briefs already graded; nfl update pulled the latest scores and injury report.
-- Sample brief is live on ATL@MIN 11-29 (graded).
-- Production: /health 200, memory peak 770.8 MB of 850, restart 1:15 pm PT was a deploy; 38 unexplained in total.
-- deploy-prod runs at 9:11 am, 12:09 pm and 1:13 pm PT succeeded. CI green. Daily-loop still red (runs from another branch).
+- 2026-12-01 (8:30 am PT run): graded Monday night CAR@TB (final CAR 38, TB 20); all three calls were PASS.
+- Sample brief repointed to CAR@TB 11-30; live after the next deploy.
+- No brief due today: MLB offseason, no NFL game Tuesday. Next: Thursday night.
+- Production: /health 200, memory peak 834.7 MB of 850, restart 8:05 am PT was a deploy; 38 unexplained in total.
+- deploy-prod 6:04, 7:08, 8:02 am PT succeeded. CI green. Daily-loop still red (runs from another branch).
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
