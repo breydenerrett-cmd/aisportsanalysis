@@ -44870,3 +44870,6 @@
 {"events": 12, "kind": "peek", "next_check_utc": "2026-12-01T13:03:55.279152Z", "observed_utc": "2026-12-01T07:03:55.279152Z", "sport_key": "soccer_spl"}
 {"events": 6, "kind": "peek", "next_check_utc": "2026-12-01T13:03:55.279152Z", "observed_utc": "2026-12-01T07:03:55.279152Z", "sport_key": "soccer_switzerland_superleague"}
 {"events": 4, "kind": "peek", "next_check_utc": "2026-12-01T13:03:55.279152Z", "observed_utc": "2026-12-01T07:03:55.279152Z", "sport_key": "soccer_usa_mls"}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-01T14:01:09.622936Z", "observed_utc": "2026-12-01T08:01:09.622936Z", "sport_key": "cricket_test_match"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-01T14:01:09.622936Z", "observed_utc": "2026-12-01T08:01:09.622936Z", "sport_key": "soccer_brazil_campeonato"}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-01T08:01:09.622936Z", "regions": ["au"], "rows": 12, "sport_key": "cricket_odi", "stored": 11}
