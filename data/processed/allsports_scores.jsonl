@@ -23682,3 +23682,5 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-01T05:06:53.611278+00:00", "sport_key": "soccer_sweden_superettan"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-01T05:06:53.611278+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 14, "kind": "poll", "observed_utc": "2026-12-01T05:06:53.611278+00:00", "sport_key": "soccer_france_coupe_de_france"}
+{"away_score": 113.0, "away_team": "New Orleans Pelicans", "commence_time": "2026-12-01T03:09:53Z", "completed": true, "event_id": "6f9f1ab05990653e8c9b6dc806d9ecae", "home_score": 105.0, "home_team": "Sacramento Kings", "kind": "score", "last_update": "2026-12-01T07:03:46Z", "observed_utc": "2026-12-01T07:04:00.915461+00:00", "outcome": "away", "scores": [{"name": "Sacramento Kings", "score": "105"}, {"name": "New Orleans Pelicans", "score": "113"}], "sport_key": "basketball_nba"}
+{"credits": 2, "days_from": 3, "events": 34, "kind": "poll", "observed_utc": "2026-12-01T07:04:00.915461+00:00", "sport_key": "basketball_nba"}
