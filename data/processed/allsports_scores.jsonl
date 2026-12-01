@@ -23722,3 +23722,4 @@
 {"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-01T13:07:05.653563+00:00", "sport_key": "soccer_korea_kleague1"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-01T13:07:05.653563+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-01T13:07:05.653563+00:00", "sport_key": "soccer_france_coupe_de_france"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-01T14:04:01.960480+00:00", "sport_key": "cricket_odi"}
