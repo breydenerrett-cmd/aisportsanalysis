@@ -9068,3 +9068,5 @@
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T20:07:37.555835+00:00", "player": "Seiya Suzuki", "player_id": 673548, "team": "SD", "transaction_id": 951499}
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T20:07:37.555835+00:00", "player": "Ty France", "player_id": 664034, "team": "SD", "transaction_id": 951501}
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T20:07:37.555835+00:00", "player": "Shane Bieber", "player_id": 669456, "team": "SD", "transaction_id": 951502}
+{"fetched_utc": "2026-12-01T21:01:55.932258+00:00", "game_date": "2026-12-01", "poll": true}
+{"category": "other", "date": "2026-12-01", "first_seen_utc": "2026-12-01T21:01:55.932258+00:00", "player": "Alex McFarlane", "player_id": 686934, "team": "PHI", "transaction_id": 951516}
