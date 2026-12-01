@@ -1,6 +1,6 @@
 # LineHound survival dashboard
 
-Generated 2026-12-01 16:43Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-01 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
@@ -151,10 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-01 (8:30 am PT run): graded Monday night CAR@TB (final CAR 38, TB 20); all three calls were PASS.
-- Sample brief repointed to CAR@TB 11-30; live after the next deploy.
-- No brief due today: MLB offseason, no NFL game Tuesday. Next: Thursday night.
-- Production: /health 200, memory peak 834.7 MB of 850, restart 8:05 am PT was a deploy; 38 unexplained in total.
-- deploy-prod 6:04, 7:08, 8:02 am PT succeeded. CI green. Daily-loop still red (runs from another branch).
+- 2026-12-01 (1:30 pm PT run): no brief due (MLB offseason, no NFL game Tuesday). Next: Thursday night.
+- Sample brief shows CAR@TB 11-30 (graded, live on production).
+- Production: /health 200, memory peak 732.2 MB of 850, restart 1:18 pm PT was a deploy; 38 unexplained in total.
+- deploy-prod 11:06 am, 12:09 pm, 1:03 pm PT succeeded. CI green. Daily-loop still red (runs from another branch).
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
