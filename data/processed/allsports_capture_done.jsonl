@@ -44847,3 +44847,11 @@
 {"commence_utc": "2026-12-02T04:10:00Z", "event_id": "88fb69b40d4a7179985fb13ef4952d2e", "kind": "phase", "observed_utc": "2026-12-01T05:06:49.618856Z", "phase": "t24h", "rows": 29, "sport_key": "basketball_nba"}
 {"call_kind": "pregame", "credits": 3, "events": 13, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-01T05:06:49.618856Z", "regions": ["us"], "rows": 358, "sport_key": "basketball_nba", "stored": 285}
 {"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-01T05:06:49.618856Z", "regions": ["us"], "rows": 115, "sport_key": "icehockey_nhl", "stored": 115}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-01T12:00:31.111317Z", "observed_utc": "2026-12-01T06:00:31.111317Z", "sport_key": "rugbyleague_nrl"}
+{"events": 3, "kind": "peek", "next_check_utc": "2026-12-01T12:00:31.111317Z", "observed_utc": "2026-12-01T06:00:31.111317Z", "sport_key": "rugbyunion_six_nations"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-01T12:00:31.111317Z", "observed_utc": "2026-12-01T06:00:31.111317Z", "sport_key": "soccer_fa_cup"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-01T12:00:31.111317Z", "observed_utc": "2026-12-01T06:00:31.111317Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-01T12:00:31.111317Z", "observed_utc": "2026-12-01T06:00:31.111317Z", "sport_key": "soccer_korea_kleague1"}
+{"events": 3, "kind": "peek", "next_check_utc": "2026-12-01T12:00:31.111317Z", "observed_utc": "2026-12-01T06:00:31.111317Z", "sport_key": "soccer_mexico_ligamx"}
+{"commence_utc": "2026-12-01T08:00:00Z", "event_id": "6de8571872c8a400a0b01a7de5f16284", "kind": "phase", "observed_utc": "2026-12-01T06:00:31.111317Z", "phase": "t2h", "rows": 11, "sport_key": "cricket_odi"}
+{"call_kind": "pregame", "credits": 1, "events": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-01T06:00:31.111317Z", "regions": ["au"], "rows": 12, "sport_key": "cricket_odi", "stored": 11}
