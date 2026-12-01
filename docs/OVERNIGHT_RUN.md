@@ -13133,3 +13133,6 @@ end-to-end confirmation (above).
 - 2026-12-01T10:34Z daily_loop: research-readiness exit=0
 - 2026-12-01T10:34Z daily_loop: prereg-clv exit=0
 - 2026-12-01T10:34Z daily_loop: display stores refreshed (report /tmp/display_refresh_report.json)
+- 2026-12-01T12:27Z afternoon_slate: engine slate --date 2026-12-01 exit=2
+- 2026-12-01T12:27Z afternoon_slate: card publish --date 2026-12-01 exit=0
+- 2026-12-01T12:27Z afternoon_slate: engine slip --date 2026-12-01
