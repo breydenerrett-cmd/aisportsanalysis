@@ -966,3 +966,4 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-11-30T22:44:38.594834Z", "phase": "refresh"}
 {"game_id": "2026_12_CAR_TB", "observed_utc": "2026-11-30T23:40:45.130966Z", "phase": "t2h"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-01T00:07:51.512014Z", "phase": "refresh"}
+{"game_id": "2026_12_CAR_TB", "observed_utc": "2026-12-01T00:50:44.405515Z", "phase": "t30m"}
