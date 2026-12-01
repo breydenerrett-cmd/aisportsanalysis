@@ -23697,3 +23697,13 @@
 {"credits": 2, "days_from": 3, "events": 14, "kind": "poll", "observed_utc": "2026-12-01T08:01:12.483133+00:00", "sport_key": "soccer_france_coupe_de_france"}
 {"away_score": null, "away_team": "Bangladesh", "commence_time": "2026-12-01T08:00:00Z", "completed": false, "event_id": "6de8571872c8a400a0b01a7de5f16284", "home_score": null, "home_team": "South Africa", "kind": "score", "last_update": null, "observed_utc": "2026-12-01T09:08:51.002336+00:00", "outcome": null, "scores": null, "sport_key": "cricket_odi"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-01T09:08:51.002336+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-01T11:04:01.795430+00:00", "sport_key": "icehockey_ahl"}
+{"away_score": null, "away_team": "Mauricio Lara", "commence_time": "2026-12-11T16:00:00Z", "completed": false, "event_id": "306fb42ada914a719a4b80fd11c2d594", "home_score": null, "home_team": "Joe Cordina", "kind": "score", "last_update": null, "observed_utc": "2026-12-01T11:04:01.795430+00:00", "outcome": null, "scores": null, "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 33, "kind": "poll", "observed_utc": "2026-12-01T11:04:01.795430+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-01T11:04:01.795430+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-01T11:04:01.795430+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-01T11:04:01.795430+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-01T11:04:01.795430+00:00", "sport_key": "soccer_korea_kleague1"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-01T11:04:01.795430+00:00", "sport_key": "soccer_sweden_superettan"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-01T11:04:01.795430+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 14, "kind": "poll", "observed_utc": "2026-12-01T11:04:01.795430+00:00", "sport_key": "soccer_france_coupe_de_france"}
