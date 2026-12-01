@@ -48066,3 +48066,13 @@
 {"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 99900, "credits_used_last": 5, "utc": "2026-12-01T00:50:55.158214Z"}
 {"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 99894, "credits_used_last": 6, "utc": "2026-12-01T00:50:55.158214Z"}
 {"budget_band": "allsports_props", "caller": "allsports_props.t2h", "credits_remaining": 99889, "credits_used_last": 5, "utc": "2026-12-01T00:50:55.158214Z"}
+{"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 99887, "credits_used_last": 0, "utc": "2026-12-01T01:16:12.473806Z"}
+{"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 99887, "credits_used_last": 0, "utc": "2026-12-01T01:16:15.488460Z"}
+{"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 99887, "credits_used_last": 0, "utc": "2026-12-01T01:16:15.941354Z"}
+{"budget_band": "live_capture", "caller": "nfl_capture.run", "credits_remaining": 99883, "credits_used_last": 0, "utc": "2026-12-01T01:17:30.948891Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 99880, "credits_used_last": 3, "utc": "2026-12-01T01:17:34.734076Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 99877, "credits_used_last": 3, "utc": "2026-12-01T01:17:34.734076Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 99874, "credits_used_last": 3, "utc": "2026-12-01T01:17:34.734076Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 99871, "credits_used_last": 3, "utc": "2026-12-01T01:17:34.734076Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 99869, "credits_used_last": 2, "utc": "2026-12-01T01:17:40.201884Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t2h", "credits_remaining": 99864, "credits_used_last": 5, "utc": "2026-12-01T01:17:42.814889Z"}
