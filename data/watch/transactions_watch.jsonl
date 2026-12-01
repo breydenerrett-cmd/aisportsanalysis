@@ -9079,3 +9079,19 @@
 {"category": "designated", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Steven Zobac", "player_id": 686632, "team": "KC", "transaction_id": 951529}
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Myles Straw", "player_id": 664702, "team": "KC", "transaction_id": 951530}
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Steven Okert", "player_id": 595345, "team": "MIN", "transaction_id": 951531}
+{"fetched_utc": "2026-12-01T23:05:28.478735+00:00", "game_date": "2026-12-01", "poll": true}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Gleyber Torres", "player_id": 650402, "team": "PHI", "transaction_id": 951532}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Ram\u00f3n Laureano", "player_id": 657656, "team": "PHI", "transaction_id": 951533}
+{"category": "il_activation", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Ram\u00f3n Laureano", "player_id": 657656, "team": "PHI", "transaction_id": 951534}
+{"category": "il_activation", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Gleyber Torres", "player_id": 650402, "team": "PHI", "transaction_id": 951535}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Daulton Varsho", "player_id": 662139, "team": "PHI", "transaction_id": 951536}
+{"category": "traded", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Garrett Brewer", "player_id": 838104, "team": "CWS", "transaction_id": 951537}
+{"category": "designated", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Blas Casta\u00f1o", "player_id": 680604, "team": "COL", "transaction_id": 951538}
+{"category": "il_activation", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Victor Caratini", "player_id": 605170, "team": "MIN", "transaction_id": 951540}
+{"category": "il_activation", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Brett Bateman", "player_id": 703520, "team": "TOR", "transaction_id": 951541}
+{"category": "il_activation", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Brandon Valenzuela", "player_id": 678218, "team": "TOR", "transaction_id": 951542}
+{"category": "il_activation", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Charles McAdoo", "player_id": 807727, "team": "TOR", "transaction_id": 951543}
+{"category": "il_activation", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Jeffrey Springs", "player_id": 605488, "team": "TB", "transaction_id": 951544}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Riley Thompson", "player_id": 663929, "team": "NYM", "transaction_id": 951545}
+{"category": "designated", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "Tyler Callihan", "player_id": 682997, "team": "PIT", "transaction_id": 951546}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T23:05:28.478735+00:00", "player": "JP Sears", "player_id": 676664, "team": "PIT", "transaction_id": 951547}
