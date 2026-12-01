@@ -9070,3 +9070,12 @@
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T20:07:37.555835+00:00", "player": "Shane Bieber", "player_id": 669456, "team": "SD", "transaction_id": 951502}
 {"fetched_utc": "2026-12-01T21:01:55.932258+00:00", "game_date": "2026-12-01", "poll": true}
 {"category": "other", "date": "2026-12-01", "first_seen_utc": "2026-12-01T21:01:55.932258+00:00", "player": "Alex McFarlane", "player_id": 686934, "team": "PHI", "transaction_id": 951516}
+{"fetched_utc": "2026-12-01T22:05:21.466452+00:00", "game_date": "2026-12-01", "poll": true}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Matthew Boyd", "player_id": 571510, "team": "TB", "transaction_id": 951523}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Jeffrey Springs", "player_id": 605488, "team": "TB", "transaction_id": 951524}
+{"category": "traded", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Nolan Hoffman", "player_id": 676510, "team": "PIT", "transaction_id": 951525}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Craig Kimbrel", "player_id": 518886, "team": "KC", "transaction_id": 951527}
+{"category": "designated", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Spencer Bivens", "player_id": 702352, "team": "KC", "transaction_id": 951528}
+{"category": "designated", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Steven Zobac", "player_id": 686632, "team": "KC", "transaction_id": 951529}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Myles Straw", "player_id": 664702, "team": "KC", "transaction_id": 951530}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T22:05:21.466452+00:00", "player": "Steven Okert", "player_id": 595345, "team": "MIN", "transaction_id": 951531}
