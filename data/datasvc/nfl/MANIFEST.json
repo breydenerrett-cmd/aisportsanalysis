@@ -22,10 +22,10 @@
  },
  "files": {
   "games.jsonl": {
-   "bytes": 1789056,
-   "newest": "2026-11-30T01:20:00Z",
+   "bytes": 1789047,
+   "newest": "2026-12-01T01:15:00Z",
    "records": 1696,
-   "sha256": "86ad1e953ce7d2b90c47958c5cd2ae49adad199ed4c72d54c8eed1fe45bb3246"
+   "sha256": "a75a977a512fd1d3535870ac7122e41a07cb593473b6fcf58dd8a99f64b8d2ad"
   },
   "injuries.jsonl": {
    "bytes": 9374755,
@@ -34,21 +34,21 @@
    "sha256": "5f9e497a6b8c370b81f2269f529fa724cc1cf2ee097ce1be57714ba76d9b6238"
   },
   "player_games.jsonl": {
-   "bytes": 10343336,
-   "newest": "2026-11-30T01:20:00Z",
-   "records": 16743,
-   "sha256": "bbc6b900bb4a73ac6c8444a8d4da6319af0489e3ffb6996a3ceba6d0abecd873"
+   "bytes": 10356927,
+   "newest": "2026-12-01T01:15:00Z",
+   "records": 16765,
+   "sha256": "96f380fa0550cfcffeec155edfabb864aca0975f8dab1252e7dfc3c0907d3f0c"
   },
   "team_games.jsonl": {
-   "bytes": 3343322,
-   "newest": "2026-11-30T01:20:00Z",
+   "bytes": 3343246,
+   "newest": "2026-12-01T01:15:00Z",
    "records": 3392,
-   "sha256": "d9ba0c3318f81d359c83617beac1267f437606c8e8c3511ded1cd7caf7c8d900"
+   "sha256": "d7da5d6e3d18872345c5650889480235a5526bf94926fb3d29c27340c376834c"
   }
  },
- "generated_utc": "2026-11-30T23:13:02Z",
+ "generated_utc": "2026-12-01T10:32:53Z",
  "last_run": {
-  "finished_utc": "2026-11-30T23:13:02Z",
+  "finished_utc": "2026-12-01T10:32:53Z",
   "games": 15,
   "injuries": 0,
   "kind": "update",
@@ -62,20 +62,20 @@
     },
     "player_stats": {
      "dropped_no_player_id": 12,
-     "dropped_not_offense": 8307,
-     "kept": 4054,
-     "rows": 12373
+     "dropped_not_offense": 8357,
+     "kept": 4076,
+     "rows": 12445
     },
     "team_games": 544,
-    "team_stats_rows": 356,
+    "team_stats_rows": 358,
     "team_stats_unmatched": []
    }
   },
-  "player_games": 0,
+  "player_games": 22,
   "seasons": [
    2026
   ],
-  "started_utc": "2026-11-30T23:13:00Z",
+  "started_utc": "2026-12-01T10:32:50Z",
   "stopped": null,
   "team_games": 2
  },
