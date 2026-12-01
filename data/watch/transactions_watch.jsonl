@@ -9063,3 +9063,8 @@
 {"category": "il_activation", "date": "2026-12-01", "first_seen_utc": "2026-12-01T18:08:36.810785+00:00", "player": "Gage Jump", "player_id": 695611, "team": "OAK", "transaction_id": 951483}
 {"fetched_utc": "2026-12-01T19:02:42.666075+00:00", "game_date": "2026-12-01", "poll": true}
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T19:02:42.666075+00:00", "player": "Kenley Jansen", "player_id": 445276, "team": "SF", "transaction_id": 951492}
+{"fetched_utc": "2026-12-01T20:07:37.555835+00:00", "game_date": "2026-12-01", "poll": true}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T20:07:37.555835+00:00", "player": "Michael King", "player_id": 650633, "team": "SD", "transaction_id": 951498}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T20:07:37.555835+00:00", "player": "Seiya Suzuki", "player_id": 673548, "team": "SD", "transaction_id": 951499}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T20:07:37.555835+00:00", "player": "Ty France", "player_id": 664034, "team": "SD", "transaction_id": 951501}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-01T20:07:37.555835+00:00", "player": "Shane Bieber", "player_id": 669456, "team": "SD", "transaction_id": 951502}
