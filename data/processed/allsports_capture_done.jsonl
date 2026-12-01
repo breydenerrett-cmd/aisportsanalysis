@@ -44894,3 +44894,6 @@
 {"commence_utc": "2026-12-02T08:36:00Z", "event_id": "c8461965697b3ed6f4dd9fd6c4811ece", "kind": "phase", "observed_utc": "2026-12-01T09:08:42.998142Z", "phase": "t24h", "rows": 3, "sport_key": "basketball_nbl"}
 {"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-01T09:08:42.998142Z", "regions": ["us"], "rows": 12, "sport_key": "basketball_nbl", "stored": 3}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-01T09:08:42.998142Z", "regions": ["au"], "rows": 7, "sport_key": "cricket_odi", "stored": 6}
+{"commence_utc": "2026-12-01T16:00:00Z", "event_id": "0a6251bbd1c02694ce071d2784338bbb", "kind": "phase", "observed_utc": "2026-12-01T10:00:48.393823Z", "phase": "t6h", "rows": 32, "sport_key": "basketball_ncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 52, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-01T10:00:48.393823Z", "regions": ["us"], "rows": 1479, "sport_key": "basketball_ncaab", "stored": 1479}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-01T10:00:48.393823Z", "regions": ["au"], "rows": 7, "sport_key": "cricket_odi", "stored": 6}
