@@ -2,34 +2,34 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 247756,
-   "newest": "2026-12-01T19:04:44Z",
-   "records": 421,
-   "sha256": "c0da5f1ab7f1609dfe7b3f12a94c50f56b740bd617ad01877c440e2f04c28bb3"
+   "bytes": 255912,
+   "newest": "2026-12-02T16:04:45Z",
+   "records": 435,
+   "sha256": "273eff26be45ff732d8d95f8bb9c1886b88a9b9015d0f5da8235bd4df16a28f4"
   },
   "player_games_2026.jsonl": {
-   "bytes": 2750300,
-   "newest": "2026-11-29T20:21:16Z",
-   "records": 4802,
-   "sha256": "46cf215cf20d345b29e4a4bab4437d7d40dc904f6b6669fc48321eae4c32e0b3"
+   "bytes": 2773206,
+   "newest": "2026-12-01T22:07:39Z",
+   "records": 4842,
+   "sha256": "99c73cc78cfc744cd2cca6bd92f3647692e630a1e1e4365e911f3f0b2e71e940"
   },
   "players.jsonl": {
-   "bytes": 175305,
-   "newest": "2026-11-25T05:29:41Z",
-   "records": 700,
-   "sha256": "81b0ab676e1a22058488a744dc53740d1575c27efd0835259fe8ba11c8d29f55"
+   "bytes": 179340,
+   "newest": "2026-12-02T06:02:59Z",
+   "records": 716,
+   "sha256": "9a25af2320843031e01d7561de967670d312d440f3aa9c1075d3ccac6c060989"
   },
   "standings_2026.jsonl": {
-   "bytes": 92903,
-   "newest": "2026-11-29T20:21:16Z",
-   "records": 216,
-   "sha256": "81d7acc9cdaa33aa0657625ce888eab6797ff12c43f874f7791f6c7fb8a6fc94"
+   "bytes": 94181,
+   "newest": "2026-12-01T22:07:40Z",
+   "records": 219,
+   "sha256": "27453131b44db66aca67b6ccf64fa1eed3381ece5f2ee40f8c2b439173ec1703"
   },
   "team_games_2026.jsonl": {
-   "bytes": 208501,
-   "newest": "2026-11-29T20:21:16Z",
-   "records": 245,
-   "sha256": "eb8ba0f11a4e9f71aac438817be768cddbea54ff78a426b401f9731bd6cb1186"
+   "bytes": 210205,
+   "newest": "2026-12-01T22:07:39Z",
+   "records": 247,
+   "sha256": "9f8b20f788c093ee8ebcabe12d7a46876587a658b35912dd1fbbb42afed050f5"
   },
   "teams.jsonl": {
    "bytes": 7044,
@@ -38,8 +38,8 @@
    "sha256": "31a822285c09938918e5febc59a007bab97be4672232d2910da1b694ee3a9cc4"
   }
  },
- "generated_utc": "2026-12-01T19:04:47Z",
+ "generated_utc": "2026-12-02T16:04:47Z",
  "league": "epl",
- "refreshed_utc": "2026-12-01T19:04:47Z",
+ "refreshed_utc": "2026-12-02T16:04:47Z",
  "title": "English Premier League"
 }
