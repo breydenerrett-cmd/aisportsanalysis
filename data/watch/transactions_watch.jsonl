@@ -9099,3 +9099,11 @@
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-02T00:03:03.351915+00:00", "player": "Aaron Civale", "player_id": 650644, "team": "BOS", "transaction_id": 951561}
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-02T00:03:03.351915+00:00", "player": "Randal Grichuk", "player_id": 545341, "team": "MIA", "transaction_id": 951562}
 {"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-02T00:03:03.351915+00:00", "player": "Luis Arraez", "player_id": 650333, "team": "NYY", "transaction_id": 951563}
+{"fetched_utc": "2026-12-02T01:02:13.021088+00:00", "game_date": "2026-12-01", "poll": true}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-02T01:02:13.021088+00:00", "player": "Clay Holmes", "player_id": 605280, "team": "LAD", "transaction_id": 951564}
+{"category": "il_activation", "date": "2026-12-01", "first_seen_utc": "2026-12-02T01:02:13.021088+00:00", "player": "Clay Holmes", "player_id": 605280, "team": "LAD", "transaction_id": 951565}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-02T01:02:13.021088+00:00", "player": "Ildemaro Vargas", "player_id": 545121, "team": "MIA", "transaction_id": 951566}
+{"category": "designated", "date": "2026-12-01", "first_seen_utc": "2026-12-02T01:02:13.021088+00:00", "player": "Brandan Bidois", "player_id": 684049, "team": "MIA", "transaction_id": 951567}
+{"category": "designated", "date": "2026-12-01", "first_seen_utc": "2026-12-02T01:02:13.021088+00:00", "player": "Ronan Kopp", "player_id": 691947, "team": "LAD", "transaction_id": 951568}
+{"category": "designated", "date": "2026-12-01", "first_seen_utc": "2026-12-02T01:02:13.021088+00:00", "player": "Carlos Cortes", "player_id": 666126, "team": "OAK", "transaction_id": 951569}
+{"category": "signed", "date": "2026-12-01", "first_seen_utc": "2026-12-02T01:02:13.021088+00:00", "player": "Isiah Kiner-Falefa", "player_id": 643396, "team": "OAK", "transaction_id": 951570}
