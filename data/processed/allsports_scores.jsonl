@@ -24190,3 +24190,8 @@
 {"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "sport_key": "basketball_nbl"}
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-02T15:07:01.816024+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T15:07:01.816024+00:00", "sport_key": "cricket_test_match"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-02T15:07:01.816024+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T15:07:01.816024+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-02T15:07:01.816024+00:00", "sport_key": "icehockey_liiga"}
