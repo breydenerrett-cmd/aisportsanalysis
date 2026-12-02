@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-12-01 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-02 16:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-31** |
+| Days until 2026-10-31 | **-32** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,9 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-01 (1:30 pm PT run): no brief due (MLB offseason, no NFL game Tuesday). Next: Thursday night.
+- 2026-12-02 (8:30 am PT run): no brief due (MLB offseason, no NFL game Wednesday). Next: Thursday night.
 - Sample brief shows CAR@TB 11-30 (graded, live on production).
-- Production: /health 200, memory peak 732.2 MB of 850, restart 1:18 pm PT was a deploy; 38 unexplained in total.
-- deploy-prod 11:06 am, 12:09 pm, 1:03 pm PT succeeded. CI green. Daily-loop still red (runs from another branch).
+- Production: /health 200, memory peak 753.0 MB of 850; restart 8:25 am PT had no deploy (39 unexplained in total).
+- CI red on a one-test Chrome flake (docs-only push), so no deploy since 3:17 pm PT yesterday; site odds 17.6 h old. Daily-loop still red (runs from another branch).
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
