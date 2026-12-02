@@ -24195,3 +24195,11 @@
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-02T15:07:01.816024+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T15:07:01.816024+00:00", "sport_key": "cricket_odi"}
 {"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-02T15:07:01.816024+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-02T17:07:07.388505+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T17:07:07.388505+00:00", "sport_key": "cricket_test_match"}
+{"away_score": 43.0, "away_team": "UMBC Retrievers", "commence_time": "2026-12-02T16:03:21Z", "completed": false, "event_id": "d88a1f306442f3c0cc642cf7f277786a", "home_score": 39.0, "home_team": "Army Knights", "kind": "score", "last_update": "2026-12-02T17:06:56Z", "observed_utc": "2026-12-02T17:07:07.388505+00:00", "outcome": "away", "scores": [{"name": "Army Knights", "score": "39"}, {"name": "UMBC Retrievers", "score": "43"}], "sport_key": "basketball_ncaab"}
+{"away_score": 2.0, "away_team": "Jackson St Tigers", "commence_time": "2026-12-02T17:00:00Z", "completed": false, "event_id": "df3ea97ab4f665f8877cebb37e057e9e", "home_score": 11.0, "home_team": "Memphis Tigers", "kind": "score", "last_update": "2026-12-02T17:06:56Z", "observed_utc": "2026-12-02T17:07:07.388505+00:00", "outcome": "home", "scores": [{"name": "Memphis Tigers", "score": "11"}, {"name": "Jackson St Tigers", "score": "2"}], "sport_key": "basketball_ncaab"}
+{"credits": 2, "days_from": 3, "events": 168, "kind": "poll", "observed_utc": "2026-12-02T17:07:07.388505+00:00", "sport_key": "basketball_ncaab"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-02T17:07:07.388505+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T17:07:07.388505+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-02T17:07:07.388505+00:00", "sport_key": "icehockey_liiga"}
