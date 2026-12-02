@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 309071,
-   "newest": "2026-12-02T06:03:40Z",
-   "records": 526,
-   "sha256": "c7791a918ce29b14605980c67745d3a089f13f894802f9f02a6032bb6b3499a8"
+   "bytes": 310330,
+   "newest": "2026-12-02T09:08:06Z",
+   "records": 528,
+   "sha256": "f37a8b4c3caa5569bd1c64f77a336e1d4db4535eacf1f37047cd3d457a9980e7"
   },
   "standings_2026.jsonl": {
    "bytes": 80175,
@@ -26,8 +26,8 @@
    "sha256": "2ec903e1fdfc2aecd52f1f32e461c9762dcd5d1f4de66a27d7d31c222e617b0e"
   }
  },
- "generated_utc": "2026-12-02T06:03:41Z",
+ "generated_utc": "2026-12-02T09:08:07Z",
  "league": "mls",
- "refreshed_utc": "2026-12-02T06:03:41Z",
+ "refreshed_utc": "2026-12-02T09:08:07Z",
  "title": "MLS"
 }

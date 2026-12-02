@@ -24171,3 +24171,9 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T07:06:47.671100+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T07:06:47.671100+00:00", "sport_key": "cricket_odi"}
 {"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-02T07:06:47.671100+00:00", "sport_key": "soccer_korea_kleague1"}
+{"away_score": null, "away_team": "Henderson Silver Knights", "commence_time": "2026-12-06T00:00:00Z", "completed": false, "event_id": "1667d30885c505444626afe00bfbf6ce", "home_score": null, "home_team": "Abbotsford Canucks", "kind": "score", "last_update": null, "observed_utc": "2026-12-02T09:07:05.119771+00:00", "outcome": null, "scores": null, "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-02T09:07:05.119771+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 42, "kind": "poll", "observed_utc": "2026-12-02T09:07:05.119771+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T09:07:05.119771+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-02T09:07:05.119771+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T09:07:05.119771+00:00", "sport_key": "cricket_odi"}
