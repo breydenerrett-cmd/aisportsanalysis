@@ -9131,3 +9131,4 @@
 {"category": "signed", "date": "2026-12-02", "first_seen_utc": "2026-12-02T21:03:15.097404+00:00", "player": "Jackson Miller", "player_id": 845278, "team": "TOR", "transaction_id": 951857}
 {"category": "signed", "date": "2026-12-02", "first_seen_utc": "2026-12-02T21:03:15.097404+00:00", "player": "Heilin Flores", "player_id": 845279, "team": "ARI", "transaction_id": 951858}
 {"fetched_utc": "2026-12-02T22:05:47.651022+00:00", "game_date": "2026-12-02", "poll": true}
+{"fetched_utc": "2026-12-02T23:02:45.590687+00:00", "game_date": "2026-12-02", "poll": true}
