@@ -45689,3 +45689,27 @@
 {"call_kind": "pregame", "credits": 2, "events": 20, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-02T12:09:12.414359Z", "regions": ["eu"], "rows": 330, "sport_key": "soccer_spain_copa_del_rey", "stored": 312}
 {"commence_utc": "2026-12-02T18:00:00Z", "event_id": "dc10f5ff4125d724e0fbfe7efe6d86aa", "kind": "phase", "observed_utc": "2026-12-02T12:09:12.414359Z", "phase": "t6h", "rows": 13, "sport_key": "soccer_spain_la_liga"}
 {"call_kind": "pregame", "credits": 2, "events": 22, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-02T12:09:12.414359Z", "regions": ["us"], "rows": 242, "sport_key": "soccer_spain_la_liga", "stored": 26}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-02T17:00:00Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "icehockey_sweden_hockey_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "rugbyleague_nrl"}
+{"events": 3, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "rugbyunion_six_nations"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_fa_cup"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_germany_bundesliga"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_germany_bundesliga2"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_germany_liga3"}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_greece_super_league"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_italy_serie_a"}
+{"events": 15, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_italy_serie_b"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_japan_j_league"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_korea_kleague1"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_netherlands_eredivisie"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_portugal_primeira_liga"}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-12-02T19:07:02.413144Z", "observed_utc": "2026-12-02T13:07:02.413144Z", "sport_key": "soccer_spain_segunda_division"}
+{"commence_utc": "2026-12-02T19:00:00Z", "event_id": "a54175297549e1fc3402aac4e94faac6", "kind": "phase", "observed_utc": "2026-12-02T13:07:02.413144Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_spain_copa_del_rey"}
+{"commence_utc": "2026-12-02T19:00:00Z", "event_id": "68ee9f314e4b26e5775a9f9008817774", "kind": "phase", "observed_utc": "2026-12-02T13:07:02.413144Z", "phase": "t6h", "rows": 10, "sport_key": "soccer_spain_copa_del_rey"}
+{"commence_utc": "2026-12-02T19:00:00Z", "event_id": "5b8e0533cccb7d5a4ac1145a19f9cd46", "kind": "phase", "observed_utc": "2026-12-02T13:07:02.413144Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_spain_copa_del_rey"}
+{"commence_utc": "2026-12-02T19:00:00Z", "event_id": "24ff4b99c2fbd86199293b75ae555544", "kind": "phase", "observed_utc": "2026-12-02T13:07:02.413144Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_spain_copa_del_rey"}
+{"commence_utc": "2026-12-02T19:00:00Z", "event_id": "3a0a94ec95c523203c3eb0cbccf0cbd5", "kind": "phase", "observed_utc": "2026-12-02T13:07:02.413144Z", "phase": "t6h", "rows": 8, "sport_key": "soccer_spain_copa_del_rey"}
+{"commence_utc": "2026-12-02T19:00:00Z", "event_id": "805ea04b6c538478c1a650c599b25bbb", "kind": "phase", "observed_utc": "2026-12-02T13:07:02.413144Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_spain_copa_del_rey"}
+{"commence_utc": "2026-12-02T19:00:00Z", "event_id": "d4038c995040281107d66dda366b6d5b", "kind": "phase", "observed_utc": "2026-12-02T13:07:02.413144Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_spain_copa_del_rey"}
+{"call_kind": "pregame", "credits": 2, "events": 20, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-02T13:07:02.413144Z", "regions": ["eu"], "rows": 330, "sport_key": "soccer_spain_copa_del_rey", "stored": 312}
