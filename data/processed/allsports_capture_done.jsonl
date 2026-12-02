@@ -45604,3 +45604,6 @@
 {"call_kind": "inplay", "credits": 1, "events": 6, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-02T05:06:55.394719Z", "regions": ["us"], "rows": 53, "sport_key": "icehockey_nhl", "stored": 53}
 {"call_kind": "inplay", "credits": 1, "events": 65, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-02T05:06:55.394719Z", "regions": ["us"], "rows": 466, "sport_key": "basketball_ncaab", "stored": 466}
 {"call_kind": "inplay", "credits": 1, "events": 12, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-02T05:06:55.394719Z", "regions": ["us"], "rows": 9, "sport_key": "icehockey_ahl", "stored": 9}
+{"call_kind": "inplay", "credits": 1, "events": 16, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-02T06:01:11.775992Z", "regions": ["us"], "rows": 114, "sport_key": "basketball_nba", "stored": 94}
+{"call_kind": "inplay", "credits": 1, "events": 11, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-02T06:01:11.775992Z", "regions": ["us"], "rows": 8, "sport_key": "icehockey_ahl", "stored": 8}
+{"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-02T06:01:11.775992Z", "regions": ["us"], "rows": 43, "sport_key": "icehockey_nhl", "stored": 43}
