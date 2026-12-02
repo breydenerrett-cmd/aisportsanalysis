@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 3740783,
-   "newest": "2026-12-02T06:02:13Z",
-   "records": 5971,
-   "sha256": "e71f2db10df6d8c65ac5a93ae03c9dcc9d7dd94a57e82ecd7d6e68189415cf99"
+   "bytes": 3744150,
+   "newest": "2026-12-02T12:09:37Z",
+   "records": 5976,
+   "sha256": "c5ec6d992ce1b8e27200dfffc5e6175d5526584fe069140e6c1ca0051b9edee0"
   },
   "injuries.jsonl": {
    "bytes": 944,
@@ -32,8 +32,8 @@
    "sha256": "4923be59057aa775a811747f187ec7cf08344431b692541e22eb4bb65a78eafd"
   }
  },
- "generated_utc": "2026-12-02T09:07:24Z",
+ "generated_utc": "2026-12-02T12:09:38Z",
  "league": "ncaaf",
- "refreshed_utc": "2026-12-02T09:07:24Z",
+ "refreshed_utc": "2026-12-02T12:09:38Z",
  "title": "NCAA football (FBS)"
 }

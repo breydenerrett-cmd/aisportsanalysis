@@ -24183,3 +24183,10 @@
 {"away_score": null, "away_team": "Sydney Kings", "commence_time": "2026-12-04T08:36:00Z", "completed": false, "event_id": "41c5bb139b8fa5d66b5f1119414e8482", "home_score": null, "home_team": "Illawarra Hawks", "kind": "score", "last_update": null, "observed_utc": "2026-12-02T10:07:03.304807+00:00", "outcome": null, "scores": null, "sport_key": "basketball_nbl"}
 {"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-02T10:07:03.304807+00:00", "sport_key": "basketball_nbl"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T10:07:03.304807+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "sport_key": "icehockey_liiga"}
+{"away_score": 75.0, "away_team": "S.E. Melbourne Phoenix", "commence_time": "2026-12-02T08:30:00Z", "completed": true, "event_id": "c8461965697b3ed6f4dd9fd6c4811ece", "home_score": 86.0, "home_team": "Adelaide 36ers", "kind": "score", "last_update": "2026-12-02T12:09:06Z", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "outcome": "home", "scores": [{"name": "Adelaide 36ers", "score": "86"}, {"name": "S.E. Melbourne Phoenix", "score": "75"}], "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "sport_key": "basketball_nbl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-02T12:09:17.377328+00:00", "sport_key": "cricket_odi"}
