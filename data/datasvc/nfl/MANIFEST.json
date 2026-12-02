@@ -22,16 +22,16 @@
  },
  "files": {
   "games.jsonl": {
-   "bytes": 1789047,
+   "bytes": 1789592,
    "newest": "2026-12-01T01:15:00Z",
    "records": 1696,
-   "sha256": "a75a977a512fd1d3535870ac7122e41a07cb593473b6fcf58dd8a99f64b8d2ad"
+   "sha256": "6c89b4c25f459a675db80764babe2ca16532d82bad6393860c7d4595cbe42e10"
   },
   "injuries.jsonl": {
-   "bytes": 9374755,
-   "newest": "2026-11-29T10:33:03Z",
-   "records": 20222,
-   "sha256": "5f9e497a6b8c370b81f2269f529fa724cc1cf2ee097ce1be57714ba76d9b6238"
+   "bytes": 9379594,
+   "newest": "2026-12-02T07:39:56Z",
+   "records": 20233,
+   "sha256": "5844f57cfc9e1156907d7ef3c5f9d70d17c089fa849a8ce2d0be875e18f4cfcf"
   },
   "player_games.jsonl": {
    "bytes": 10356927,
@@ -40,25 +40,25 @@
    "sha256": "96f380fa0550cfcffeec155edfabb864aca0975f8dab1252e7dfc3c0907d3f0c"
   },
   "team_games.jsonl": {
-   "bytes": 3343246,
+   "bytes": 3343812,
    "newest": "2026-12-01T01:15:00Z",
    "records": 3392,
-   "sha256": "d7da5d6e3d18872345c5650889480235a5526bf94926fb3d29c27340c376834c"
+   "sha256": "9daf1382a24f8f213c0e74f44bebc6cd91a5328998c10abd3a9aad3cab587b67"
   }
  },
- "generated_utc": "2026-12-01T10:32:53Z",
+ "generated_utc": "2026-12-02T07:39:57Z",
  "last_run": {
-  "finished_utc": "2026-12-01T10:32:53Z",
-  "games": 15,
-  "injuries": 0,
+  "finished_utc": "2026-12-02T07:39:57Z",
+  "games": 29,
+  "injuries": 11,
   "kind": "update",
   "missing_files": [],
   "per_season": {
    "2026": {
     "injuries": {
-     "dropped_full_participation_only": 1724,
-     "kept": 2110,
-     "rows": 3834
+     "dropped_full_participation_only": 1736,
+     "kept": 2121,
+     "rows": 3857
     },
     "player_stats": {
      "dropped_no_player_id": 12,
@@ -71,13 +71,13 @@
     "team_stats_unmatched": []
    }
   },
-  "player_games": 22,
+  "player_games": 0,
   "seasons": [
    2026
   ],
-  "started_utc": "2026-12-01T10:32:50Z",
+  "started_utc": "2026-12-02T07:39:53Z",
   "stopped": null,
-  "team_games": 2
+  "team_games": 32
  },
  "last_run_errors": 0,
  "sources": {
