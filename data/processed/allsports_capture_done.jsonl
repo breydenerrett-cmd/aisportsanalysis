@@ -46590,3 +46590,5 @@
 {"commence_utc": "2026-12-04T02:00:00Z", "event_id": "ef362f074ef4c57cf14f98b791c71fb2", "kind": "phase", "observed_utc": "2026-12-03T13:40:45.229706Z", "phase": "t24h", "rows": 9, "sport_key": "basketball_wncaab"}
 {"commence_utc": "2026-12-04T02:00:00Z", "event_id": "b681627bf4cdae57247b45b31285e21c", "kind": "phase", "observed_utc": "2026-12-03T13:40:45.229706Z", "phase": "t24h", "rows": 3, "sport_key": "basketball_wncaab"}
 {"call_kind": "pregame", "credits": 3, "events": 13, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-03T13:40:45.229706Z", "regions": ["us"], "rows": 114, "sport_key": "basketball_wncaab", "stored": 114}
+{"commence_utc": "2026-12-03T19:45:00Z", "event_id": "9fdd609365f95acc1e8ef70d8826f910", "kind": "phase", "observed_utc": "2026-12-03T13:56:51.704500Z", "phase": "t6h", "rows": 30, "sport_key": "basketball_euroleague"}
+{"call_kind": "pregame", "credits": 3, "events": 10, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-03T13:56:51.704500Z", "regions": ["us"], "rows": 267, "sport_key": "basketball_euroleague", "stored": 267}
