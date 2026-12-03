@@ -24731,3 +24731,4 @@
 {"away_score": null, "away_team": "England", "commence_time": "2026-12-17T08:00:00Z", "completed": false, "event_id": "89c99ca64e36f2b29cf3f7ddc7cdc7e1", "home_score": null, "home_team": "South Africa", "kind": "score", "last_update": null, "observed_utc": "2026-12-03T13:40:50.223626+00:00", "outcome": null, "scores": null, "sport_key": "cricket_test_match"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-03T13:40:50.223626+00:00", "sport_key": "cricket_test_match"}
 {"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-03T13:40:50.223626+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 28, "kind": "poll", "observed_utc": "2026-12-03T15:04:19.184465+00:00", "sport_key": "soccer_spain_copa_del_rey"}
