@@ -24692,3 +24692,4 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-03T07:37:34.838004+00:00", "sport_key": "cricket_odi"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-03T07:37:34.838004+00:00", "sport_key": "cricket_test_match"}
 {"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-03T07:37:34.838004+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 29, "kind": "poll", "observed_utc": "2026-12-03T08:34:43.618171+00:00", "sport_key": "soccer_spain_copa_del_rey"}
