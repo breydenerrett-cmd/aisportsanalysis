@@ -13255,3 +13255,63 @@ end-to-end confirmation (above).
 - 2026-12-02T16:36Z afternoon_slate: engine slate --date 2026-12-02 exit=2
 - 2026-12-02T16:36Z afternoon_slate: card publish --date 2026-12-02 exit=0
 - 2026-12-02T16:36Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T17:22Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T17:22Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T17:22Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T17:54Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T17:54Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T17:54Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T18:25Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T18:25Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T18:25Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T18:40Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T18:40Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T18:40Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T19:22Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T19:22Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T19:22Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T19:55Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T19:55Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T19:55Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T20:21Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T20:21Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T20:21Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T20:52Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T20:52Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T20:52Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T21:24Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T21:24Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T21:24Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T21:52Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T21:52Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T21:52Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T22:19Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T22:19Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T22:19Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T22:51Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T22:51Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T22:51Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T23:24Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T23:24Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T23:24Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-02T23:54Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-02T23:54Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-02T23:54Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-03T00:20Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-03T00:20Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-03T00:20Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-03T01:00Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-03T01:00Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-03T01:00Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-03T01:32Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-03T01:32Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-03T01:32Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-03T01:59Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-03T01:59Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-03T01:59Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-03T02:24Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-03T02:24Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-03T02:25Z afternoon_slate: engine slip --date 2026-12-02
+- 2026-12-03T03:03Z afternoon_slate: engine slate --date 2026-12-02 exit=2
+- 2026-12-03T03:03Z afternoon_slate: card publish --date 2026-12-02 exit=0
+- 2026-12-03T03:03Z afternoon_slate: engine slip --date 2026-12-02
