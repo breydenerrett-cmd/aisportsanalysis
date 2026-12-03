@@ -131,10 +131,10 @@
     "Thin content: MLB has had no counted pick since 2026-09-26 (fills only, 2 to 4 postseason games a day); NFL has published 11 picks on 4 dates, 1 since 2026-09-21; UFC is ungraded. After the World Series (about Nov 1) only NFL remains. Gates are not being loosened to fill the card; what is sold is the nightly card with labelled fills, the price view and the public record."
   ],
   "today": [
-    "2026-12-02 (8:30 am PT run): no brief due (MLB offseason, no NFL game Wednesday). Next: Thursday night.",
+    "2026-12-02 (evening run): no brief due (MLB offseason, no NFL game Wednesday). Next: Thursday night.",
     "Sample brief shows CAR@TB 11-30 (graded, live on production).",
-    "Production: /health 200, memory peak 753.0 MB of 850; restart 8:25 am PT had no deploy (39 unexplained in total).",
-    "CI red on a one-test Chrome flake (docs-only push), so no deploy since 3:17 pm PT yesterday; site odds 17.6 h old. Daily-loop still red (runs from another branch).",
+    "Production: /health 200, memory peak 852.2 MB of 850 (breach); restart 10:03 am PT had no deploy (40 unexplained in total).",
+    "CI still red from the 12-01 Chrome flake and the morning push did not go out, so no deploy since 3:17 pm PT 12-01; site odds 28.8 h old. Daily-loop still red.",
     "Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at."
   ],
   "next_customer_action": "Batch 1 goes out in five small groups, best fit first; group 1 is written and waiting. Log sends and replies with scripts/outreach_batch.py (exact words stay in a private local file). Grant tester spots only to people who bet these sports, will use it and will give feedback (docs/sales/DISCOVERY_GUIDE.md). After five real conversations: stop and synthesise before changing the product.",
