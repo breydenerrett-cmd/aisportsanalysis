@@ -46525,3 +46525,10 @@
 {"call_kind": "pregame", "credits": 3, "events": 3, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-03T10:51:34.800152Z", "regions": ["us"], "rows": 3, "sport_key": "icehockey_mestis", "stored": 3}
 {"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-03T10:51:34.800152Z", "regions": ["us"], "rows": 4, "sport_key": "basketball_nbl", "stored": 2}
 {"events": 20, "kind": "peek", "next_check_utc": "2026-12-03T17:17:33.878956Z", "observed_utc": "2026-12-03T11:17:33.878956Z", "sport_key": "soccer_spain_la_liga"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-03T17:39:33.101277Z", "observed_utc": "2026-12-03T11:39:33.101277Z", "sport_key": "soccer_usa_mls"}
+{"commence_utc": "2026-12-03T17:30:00Z", "event_id": "120fc94554e50c8a69e40fc70338d29d", "kind": "phase", "observed_utc": "2026-12-03T11:39:33.101277Z", "phase": "t6h", "rows": 30, "sport_key": "basketball_euroleague"}
+{"call_kind": "pregame", "credits": 3, "events": 10, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-03T11:39:33.101277Z", "regions": ["us"], "rows": 269, "sport_key": "basketball_euroleague", "stored": 269}
+{"commence_utc": "2026-12-03T17:30:00Z", "event_id": "c985f1de7582c30c0c957430ad806502", "kind": "phase", "observed_utc": "2026-12-03T11:39:33.101277Z", "phase": "t6h", "rows": 20, "sport_key": "soccer_saudi_arabia_pro_league"}
+{"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-03T11:39:33.101277Z", "regions": ["eu"], "rows": 207, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 140}
+{"commence_utc": "2026-12-04T11:30:00Z", "event_id": "d003f52d8a4b00654c263fd0162d8c0d", "kind": "phase", "observed_utc": "2026-12-03T11:39:33.101277Z", "phase": "t24h", "rows": 11, "sport_key": "cricket_odi"}
+{"call_kind": "pregame", "credits": 1, "events": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-03T11:39:33.101277Z", "regions": ["au"], "rows": 12, "sport_key": "cricket_odi", "stored": 11}
