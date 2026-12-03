@@ -984,3 +984,4 @@
 {"game_id": "2026_13_CAR_MIN", "observed_utc": "2026-12-03T21:35:18.565895Z", "phase": "t72h"}
 {"game_id": "2026_13_BUF_NE", "observed_utc": "2026-12-03T21:35:18.565895Z", "phase": "t72h"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-03T22:22:31.394298Z", "phase": "refresh"}
+{"game_id": "_gameday_refresh", "observed_utc": "2026-12-03T22:55:01.234673Z", "phase": "refresh"}
