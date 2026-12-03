@@ -24780,3 +24780,10 @@
 {"away_score": null, "away_team": "Al-Fayha", "commence_time": "2026-12-10T17:30:00Z", "completed": false, "event_id": "d115e2ef1c31b1cda93b3381fede1184", "home_score": null, "home_team": "Diriyah Club", "kind": "score", "last_update": null, "observed_utc": "2026-12-03T17:55:53.190460+00:00", "outcome": null, "scores": null, "sport_key": "soccer_saudi_arabia_pro_league"}
 {"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-03T17:55:53.190460+00:00", "sport_key": "soccer_saudi_arabia_pro_league"}
 {"credits": 2, "days_from": 3, "events": 49, "kind": "poll", "observed_utc": "2026-12-03T17:55:53.190460+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 15, "kind": "poll", "observed_utc": "2026-12-03T18:11:31.743018+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-03T18:11:31.743018+00:00", "sport_key": "icehockey_liiga"}
+{"away_score": null, "away_team": "Ketter\u00e4", "commence_time": "2026-12-03T16:31:00Z", "completed": false, "event_id": "39799deea3150b2f971d512a306a4f17", "home_score": null, "home_team": "JoKP", "kind": "score", "last_update": null, "observed_utc": "2026-12-03T18:11:31.743018+00:00", "outcome": null, "scores": null, "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-03T18:11:31.743018+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-03T18:11:31.743018+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-03T18:11:31.743018+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-03T18:11:31.743018+00:00", "sport_key": "cricket_test_match"}
