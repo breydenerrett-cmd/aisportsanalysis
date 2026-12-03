@@ -24722,3 +24722,4 @@
 {"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-03T11:39:36.557088+00:00", "sport_key": "icehockey_mestis"}
 {"away_score": 101.0, "away_team": "Perth Wildcats", "commence_time": "2026-12-03T09:00:00Z", "completed": true, "event_id": "18f7faea53bd7c34cf9fe86fdee452c6", "home_score": 85.0, "home_team": "Brisbane Bullets", "kind": "score", "last_update": "2026-12-03T12:38:15Z", "observed_utc": "2026-12-03T12:38:25.236171+00:00", "outcome": "away", "scores": [{"name": "Brisbane Bullets", "score": "85"}, {"name": "Perth Wildcats", "score": "101"}], "sport_key": "basketball_nbl"}
 {"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-03T12:38:25.236171+00:00", "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 28, "kind": "poll", "observed_utc": "2026-12-03T12:54:36.749882+00:00", "sport_key": "soccer_spain_copa_del_rey"}
