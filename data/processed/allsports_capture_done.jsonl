@@ -46502,3 +46502,5 @@
 {"commence_utc": "2026-12-03T14:45:00Z", "event_id": "b830563e091ad5d2e3799ec51202825a", "kind": "phase", "observed_utc": "2026-12-03T08:54:54.148981Z", "phase": "t6h", "rows": 21, "sport_key": "soccer_saudi_arabia_pro_league"}
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-03T08:54:54.148981Z", "regions": ["eu"], "rows": 216, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 147}
 {"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-03T09:26:06.267916Z", "regions": ["us"], "rows": 4, "sport_key": "basketball_nbl", "stored": 2}
+{"commence_utc": "2026-12-04T09:30:00Z", "event_id": "997eab2ac86cc2f2880afe2c5b23b328", "kind": "phase", "observed_utc": "2026-12-03T09:37:43.322712Z", "phase": "t24h", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-03T09:37:43.322712Z", "regions": ["us"], "rows": 130, "sport_key": "soccer_japan_j_league", "stored": 13}

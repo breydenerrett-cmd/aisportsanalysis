@@ -24701,3 +24701,9 @@
 {"away_score": null, "away_team": "Cruse Stewart", "commence_time": "2026-12-06T01:05:00Z", "completed": false, "event_id": "8ff0d1ed811c21ef6edd90aecde4af9e", "home_score": null, "home_team": "Marco Romero", "kind": "score", "last_update": null, "observed_utc": "2026-12-03T09:09:18.088978+00:00", "outcome": null, "scores": null, "sport_key": "boxing_boxing"}
 {"away_score": null, "away_team": "George Crotty", "commence_time": "2026-12-06T19:10:00Z", "completed": false, "event_id": "15cadc4a2c2ed743ebc4697646ef80b9", "home_score": null, "home_team": "James Osborne", "kind": "score", "last_update": null, "observed_utc": "2026-12-03T09:09:18.088978+00:00", "outcome": null, "scores": null, "sport_key": "boxing_boxing"}
 {"credits": 2, "days_from": 3, "events": 48, "kind": "poll", "observed_utc": "2026-12-03T09:09:18.088978+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 15, "kind": "poll", "observed_utc": "2026-12-03T09:37:45.106011+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-03T09:37:45.106011+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-03T09:37:45.106011+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-03T09:37:45.106011+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-03T09:37:45.106011+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-03T09:37:45.106011+00:00", "sport_key": "icehockey_mestis"}
