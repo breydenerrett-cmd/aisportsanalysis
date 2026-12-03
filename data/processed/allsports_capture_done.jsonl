@@ -46501,3 +46501,4 @@
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-03T08:44:21.353272Z", "regions": ["eu"], "rows": 207, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 140}
 {"commence_utc": "2026-12-03T14:45:00Z", "event_id": "b830563e091ad5d2e3799ec51202825a", "kind": "phase", "observed_utc": "2026-12-03T08:54:54.148981Z", "phase": "t6h", "rows": 21, "sport_key": "soccer_saudi_arabia_pro_league"}
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-03T08:54:54.148981Z", "regions": ["eu"], "rows": 216, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 147}
+{"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-03T09:26:06.267916Z", "regions": ["us"], "rows": 4, "sport_key": "basketball_nbl", "stored": 2}
