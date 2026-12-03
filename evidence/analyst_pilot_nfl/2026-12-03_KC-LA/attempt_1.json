@@ -1,0 +1,100 @@
+{
+  "summary": "This looks like a coin flip and the market agrees. Kansas City is 8 and 3 with a season margin of 9.5455 points per game and 6.2278 yards per play, while the Rams are 7 and 4 with a margin of 6.7273 and a five game winning streak. Recent form is close to level, and the Rams' home field in a dome is set against Kansas City's trip west. The books put Kansas City at 0.5111 on the moneyline, and the spread sits at one point with fair probabilities of 0.5032 and 0.4968, so I pass on both. Nothing in the data shows the number is wrong by even a point. On the total, the line has come down from 45.5 to 43.5. Both teams have strong recent defensive numbers and both score at a similar rate, and since the game is indoors the missing weather forecast matters less. Kansas City lists 4 players out, including receiver Jalen Royals, but the data does not measure how much each matters. Both quarterbacks are projections, not confirmed starters. I pass on all three markets.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "KC",
+      "verdict": "PASS",
+      "price": -108,
+      "book": "fanduel",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books' own de-vigged number has Kansas City barely ahead, which is what two teams of similar strength should look like.",
+          "evidence": [
+            { "path": "markets.moneyline.options[0].fair_probability", "value": 0.5111 },
+            { "path": "markets.moneyline.options[1].fair_probability", "value": 0.4889 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Recent form does not separate the teams: the Rams have won five straight and Kansas City has lost its last game, yet the last three games margin per game is close to level.",
+          "evidence": [
+            { "path": "sections.home.values.streak.length", "value": 5 },
+            { "path": "sections.matchup.values.differentials.form_last_3_margin_per_game.diff", "value": 0.6667 }
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": 100,
+      "what_would_change_it": "A quarterback change for either team, or a price on Los Angeles better than +100, would make me look again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "LA +1",
+      "verdict": "PASS",
+      "price": -105,
+      "book": "betmgm",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The spread is a single point and the two sides are priced almost identically, so the market is saying it cannot split these teams.",
+          "evidence": [
+            { "path": "markets.spread.options[0].fair_probability", "value": 0.5032 },
+            { "path": "markets.spread.options[1].fair_probability", "value": 0.4968 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The number has moved toward Los Angeles since it was first captured, from Kansas City at -1.5 to Kansas City at -1, but nothing in the data says that move is wrong.",
+          "evidence": [
+            { "path": "markets.spread.context.away_number_first_captured", "value": -1.5 }
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A quarterback change or a key skill player ruled out for either side would change how I see the number.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Under 43.5",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The total has already dropped from 45.5 when first captured to 43.5, and the two sides are priced almost evenly, so the market has moved on its own toward the Under.",
+          "evidence": [
+            { "path": "markets.total.context.number_first_captured", "value": 45.5 },
+            { "path": "markets.total.options[0].fair_probability", "value": 0.5042 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Season scoring and recent defence point in different directions, so the data does not give a clear reason to disagree with the number.",
+          "evidence": [
+            { "path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 25.5455 },
+            { "path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 24.9091 },
+            { "path": "sections.away.values.form.last_3.points_against_per_game", "value": 11 },
+            { "path": "sections.home.values.form.last_3.points_against_per_game", "value": 10.6667 }
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A quarterback change or a skill player ruled out on the injury report would move the total enough for me to look again.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

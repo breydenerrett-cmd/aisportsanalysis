@@ -1,0 +1,23 @@
+{
+  "sport": "nfl",
+  "game_id": "2026_13_KC_LA",
+  "date": "2026-12-03",
+  "away": "KC",
+  "home": "LA",
+  "kickoff_utc": "2026-12-04T01:15:00Z",
+  "built_at": "2026-12-03T21:41:13Z",
+  "packet_hash": "b9cbcb22323884e5c5d7d400d5ca94496375769e44a81ca6cfb7a2bce5ffb05d",
+  "prompt_version": "analyst_prompt_nfl_v1",
+  "prompt_hash": "8b80fc0cc2622da7497bed03b851d3934b8d687a6ca9c5a17d3eeb2d1c56ea7b",
+  "token_estimate": 9711,
+  "model": "claude-sonnet-5-5",
+  "slots": [
+    "moneyline",
+    "spread",
+    "total"
+  ],
+  "missing_items": 1,
+  "rehearsal": false,
+  "mode": "session_assisted",
+  "packet_source": "nfl_store+odds_multibook"
+}
