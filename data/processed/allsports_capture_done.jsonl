@@ -46504,3 +46504,6 @@
 {"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-03T09:26:06.267916Z", "regions": ["us"], "rows": 4, "sport_key": "basketball_nbl", "stored": 2}
 {"commence_utc": "2026-12-04T09:30:00Z", "event_id": "997eab2ac86cc2f2880afe2c5b23b328", "kind": "phase", "observed_utc": "2026-12-03T09:37:43.322712Z", "phase": "t24h", "rows": 13, "sport_key": "soccer_japan_j_league"}
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-03T09:37:43.322712Z", "regions": ["us"], "rows": 130, "sport_key": "soccer_japan_j_league", "stored": 13}
+{"commence_utc": "2026-12-04T10:00:00Z", "event_id": "5c67322fc4701e0a6215f2781fc00f10", "kind": "phase", "observed_utc": "2026-12-03T10:05:33.838064Z", "phase": "t24h", "rows": 4, "sport_key": "boxing_boxing"}
+{"call_kind": "pregame", "credits": 1, "events": 48, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-03T10:05:33.838064Z", "regions": ["us"], "rows": 163, "sport_key": "boxing_boxing", "stored": 32}
+{"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-03T10:05:33.838064Z", "regions": ["us"], "rows": 4, "sport_key": "basketball_nbl", "stored": 2}
