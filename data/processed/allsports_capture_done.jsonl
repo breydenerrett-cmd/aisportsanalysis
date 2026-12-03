@@ -46663,3 +46663,5 @@
 {"call_kind": "pregame", "credits": 2, "events": 6, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-03T16:07:12.012409Z", "regions": ["eu"], "rows": 108, "sport_key": "soccer_spain_copa_del_rey", "stored": 102}
 {"commence_utc": "2026-12-03T18:00:00Z", "event_id": "bd8eb3c65b3856156db222ba23a08423", "kind": "phase", "observed_utc": "2026-12-03T16:07:12.012409Z", "phase": "t2h", "rows": 9, "sport_key": "soccer_sweden_allsvenskan"}
 {"call_kind": "pregame", "credits": 2, "events": 1, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-03T16:07:12.012409Z", "regions": ["us"], "rows": 9, "sport_key": "soccer_sweden_allsvenskan", "stored": 9}
+{"call_kind": "inplay", "credits": 1, "events": 16, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-03T16:17:31.596493Z", "regions": ["us"], "rows": 66, "sport_key": "basketball_wncaab", "stored": 66}
+{"call_kind": "inplay", "credits": 1, "events": 12, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-03T16:17:31.596493Z", "regions": ["eu"], "rows": 154, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 96}
