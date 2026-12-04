@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-12-03 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-04 16:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-33** |
+| Days until 2026-10-31 | **-34** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,9 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-03 (1:30 pm PT run): NFL brief published for Thursday night KC at LA (5:15 pm PT kickoff); checker kept all 3 calls on the first attempt.
-- Sample brief still shows CAR@TB 11-30 (graded, live on production).
-- CI green (9:14 am PT run); hourly deploys green, last 11:13 am PT.
-- Production: /health 200; memory peaked 850.6 MB of 850; restart 1:03 pm PT had no deploy (42 unexplained in total). Daily-loop still red.
+- 2026-12-04 (8:30 am PT run): NFL brief KC at LA (12-03) graded complete; final KC 17, LA 10. Sample brief repointed to KC@LA (live after the next deploy).
+- No brief due today: MLB offseason, no NFL game Friday. Sunday slate next.
+- CI green (3:15 pm PT 12-03 run); hourly deploys green, last 8:09 am PT.
+- Production: /health 200; memory 196 MB of 850; restart 8:39 am PT had no deploy (43 unexplained in total). Daily-loop still red.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
