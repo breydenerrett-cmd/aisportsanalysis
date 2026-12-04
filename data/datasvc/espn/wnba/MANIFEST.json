@@ -8,10 +8,10 @@
    "sha256": "5eb11ebf3e872365b5012de2d167f3987004dd12545376db89e7049fc2ed8df1"
   },
   "injuries.jsonl": {
-   "bytes": 109808,
-   "newest": "2026-12-03T23:24:24Z",
-   "records": 372,
-   "sha256": "75d9d2bc55479f0b687d3300964481ad7e5072c0cd6f98d3c5dd35446aef22db"
+   "bytes": 110089,
+   "newest": "2026-12-04T03:05:31Z",
+   "records": 373,
+   "sha256": "5840521d4246bcc3d7d8f72a32a5038caf0a48aea21c9aa70e6a04cd68bbd73b"
   },
   "player_games_2026.jsonl": {
    "bytes": 81962,
@@ -44,8 +44,8 @@
    "sha256": "a9d0da1b9f10af673b6ad17ff20691ff7858a69e839624ff09be46db6f9eeeb0"
   }
  },
- "generated_utc": "2026-12-03T23:24:24Z",
+ "generated_utc": "2026-12-04T03:05:31Z",
  "league": "wnba",
- "refreshed_utc": "2026-12-03T23:24:24Z",
+ "refreshed_utc": "2026-12-04T03:05:31Z",
  "title": "WNBA"
 }
