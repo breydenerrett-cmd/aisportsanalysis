@@ -9231,3 +9231,5 @@
 {"fetched_utc": "2026-12-04T14:02:31.486014+00:00", "game_date": "2026-12-04", "poll": true}
 {"fetched_utc": "2026-12-04T15:05:30.603896+00:00", "game_date": "2026-12-04", "poll": true}
 {"fetched_utc": "2026-12-04T16:06:13.834921+00:00", "game_date": "2026-12-04", "poll": true}
+{"fetched_utc": "2026-12-04T17:04:23.549468+00:00", "game_date": "2026-12-04", "poll": true}
+{"category": "signed", "date": "2026-12-04", "first_seen_utc": "2026-12-04T17:04:23.549468+00:00", "player": "Enexis Antunez", "player_id": 845238, "team": "COL", "transaction_id": 951978}
