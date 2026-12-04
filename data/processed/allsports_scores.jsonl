@@ -24913,3 +24913,9 @@
 {"credits": 2, "days_from": 3, "events": 158, "kind": "poll", "observed_utc": "2026-12-04T00:00:58.231168+00:00", "sport_key": "basketball_ncaab"}
 {"away_score": 2.0, "away_team": "Valencia", "commence_time": "2026-12-03T20:00:00Z", "completed": true, "event_id": "84361a5e9ddcf2cf009bcbbb3b2dfe37", "home_score": 0.0, "home_team": "Real Jaen", "kind": "score", "last_update": "2026-12-04T00:00:53Z", "observed_utc": "2026-12-04T00:00:58.231168+00:00", "outcome": "away", "scores": [{"name": "Real Jaen", "score": "0"}, {"name": "Valencia", "score": "2"}], "sport_key": "soccer_spain_copa_del_rey"}
 {"credits": 2, "days_from": 3, "events": 29, "kind": "poll", "observed_utc": "2026-12-04T00:00:58.231168+00:00", "sport_key": "soccer_spain_copa_del_rey"}
+{"credits": 2, "days_from": 3, "events": 15, "kind": "poll", "observed_utc": "2026-12-04T00:22:42.910551+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 8, "kind": "poll", "observed_utc": "2026-12-04T00:22:42.910551+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-04T00:22:42.910551+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 49, "kind": "poll", "observed_utc": "2026-12-04T00:22:42.910551+00:00", "sport_key": "boxing_boxing"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-04T00:22:42.910551+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-04T00:22:42.910551+00:00", "sport_key": "cricket_odi"}
