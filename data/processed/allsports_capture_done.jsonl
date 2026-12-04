@@ -47216,3 +47216,10 @@
 {"call_kind": "inplay", "credits": 1, "events": 7, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-04T05:07:24.614264Z", "regions": ["us"], "rows": 68, "sport_key": "icehockey_nhl", "stored": 68}
 {"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-04T05:07:24.614264Z", "regions": ["us"], "rows": 45, "sport_key": "basketball_nba", "stored": 31}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-04T05:07:24.614264Z", "regions": ["us"], "rows": 11, "sport_key": "soccer_mexico_ligamx", "stored": 4}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-04T12:01:10.766394Z", "observed_utc": "2026-12-04T06:01:10.766394Z", "sport_key": "soccer_mexico_ligamx"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-04T12:01:10.766394Z", "observed_utc": "2026-12-04T06:01:10.766394Z", "sport_key": "soccer_usa_mls"}
+{"commence_utc": "2026-12-04T11:30:00Z", "event_id": "d003f52d8a4b00654c263fd0162d8c0d", "kind": "phase", "observed_utc": "2026-12-04T06:01:10.766394Z", "phase": "t6h", "rows": 11, "sport_key": "cricket_odi"}
+{"call_kind": "pregame", "credits": 1, "events": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-04T06:01:10.766394Z", "regions": ["au"], "rows": 12, "sport_key": "cricket_odi", "stored": 11}
+{"commence_utc": "2026-12-05T06:00:00Z", "event_id": "85a58bf1ad106922870f469c688e8c96", "kind": "phase", "observed_utc": "2026-12-04T06:01:10.766394Z", "phase": "t24h", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"commence_utc": "2026-12-05T06:00:00Z", "event_id": "9909cc02529f7ec891c25cffe0c509a0", "kind": "phase", "observed_utc": "2026-12-04T06:01:10.766394Z", "phase": "t24h", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-04T06:01:10.766394Z", "regions": ["us"], "rows": 130, "sport_key": "soccer_japan_j_league", "stored": 78}
