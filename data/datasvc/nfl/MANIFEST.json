@@ -22,10 +22,10 @@
  },
  "files": {
   "games.jsonl": {
-   "bytes": 1789617,
+   "bytes": 1789618,
    "newest": "2026-12-04T01:15:00Z",
    "records": 1696,
-   "sha256": "9c688ba6b61246e07ddc20a29512a40dd5ba7a26d6e05f4751f43c499eea0985"
+   "sha256": "271cf707cdec3480a9ac0596bffac007b109780433395e8f27f7ce3969c055a8"
   },
   "injuries.jsonl": {
    "bytes": 9502990,
@@ -40,16 +40,16 @@
    "sha256": "ec428c40c1e781796652217a062af57326c28df14ca12fafe7dc4531905c589e"
   },
   "team_games.jsonl": {
-   "bytes": 3343734,
+   "bytes": 3343736,
    "newest": "2026-12-04T01:15:00Z",
    "records": 3392,
-   "sha256": "d6148e2cda99f3769a7c13b2e85cedee2543397ef06bd9a2ea68f03871b3b147"
+   "sha256": "e8e2bced6720b061b374f487037b8355b84edcf911af8696a077df3b7418ce5d"
   }
  },
- "generated_utc": "2026-12-05T16:41:27Z",
+ "generated_utc": "2026-12-05T18:55:45Z",
  "last_run": {
-  "finished_utc": "2026-12-05T16:41:27Z",
-  "games": 8,
+  "finished_utc": "2026-12-05T18:55:44Z",
+  "games": 12,
   "injuries": 0,
   "kind": "update",
   "missing_files": [],
@@ -75,9 +75,9 @@
   "seasons": [
    2026
   ],
-  "started_utc": "2026-12-05T16:41:23Z",
+  "started_utc": "2026-12-05T18:55:42Z",
   "stopped": null,
-  "team_games": 0
+  "team_games": 2
  },
  "last_run_errors": 0,
  "sources": {

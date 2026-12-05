@@ -1,22 +1,22 @@
 {
  "files": {
   "bouts.jsonl": {
-   "bytes": 1475265,
-   "newest": "2026-11-21T18:00Z",
-   "records": 1745,
-   "sha256": "2027aa3bae101fc7803d2b9e329502b888495363d6405bddeafc51d5e7416f1f"
+   "bytes": 1476261,
+   "newest": "2026-12-05T18:00Z",
+   "records": 1746,
+   "sha256": "32f7d5dc3944576dea44deb1e8d1789f9831edf576d97f002a51ec543f0fd0d7"
   },
   "events.jsonl": {
-   "bytes": 81006,
-   "newest": "2026-11-21T15:00Z",
+   "bytes": 81023,
+   "newest": "2026-12-05T15:00Z",
    "records": 157,
-   "sha256": "4f96ba80be4ee270313b52fe0682a90b1d08ce09be2f19dc3d06b68d7e01771f"
+   "sha256": "c37c45a6bd48925612e6536d4b3a6d5ce18a6e6d91cf6dabc7bbfc54c175eb3b"
   },
   "fight_stats.jsonl": {
-   "bytes": 5873467,
-   "newest": "2026-11-21T18:00Z",
-   "records": 3410,
-   "sha256": "9592a0a733807a96457be06db62670e594c52a1087468b811e558136332904e0"
+   "bytes": 5904387,
+   "newest": "2026-12-05T18:00Z",
+   "records": 3428,
+   "sha256": "b3b7d6b6da0eccf49dea4bb0ad7f992afb0e8cc3dc60bdacf2eab1ff563ffd40"
   },
   "fighters.jsonl": {
    "bytes": 612155,
@@ -25,10 +25,10 @@
    "sha256": "9824734113561cc3c2c84492f08e1aaf353de5a1183502e507616b9a4fff1a8d"
   },
   "odds.jsonl": {
-   "bytes": 6322579,
-   "newest": "2026-12-05T10:27:20Z",
+   "bytes": 6323284,
+   "newest": "2026-12-05T18:55:40Z",
    "records": 4129,
-   "sha256": "66c76d6116e9692fb2f9c2efddf81a72ad098d05ff56ddad37ba40d42b4164d2"
+   "sha256": "dd2b4d84b066a0560cd2bc42713ee3cc801006c91d3b4e50820db3a5149ff2c6"
   },
   "ufccom_profiles.jsonl": {
    "bytes": 1263862,
@@ -37,17 +37,17 @@
    "sha256": "f9d7f7ec8aa1bf8e6c6f556c4a324c4546537888cfff4654f15de97323098267"
   }
  },
- "generated_utc": "2026-12-05T10:27:22Z",
+ "generated_utc": "2026-12-05T18:55:42Z",
  "last_run": {
-  "bouts": 41,
+  "bouts": 42,
   "events": 3,
-  "fight_stats": 0,
+  "fight_stats": 18,
   "fighters": 0,
-  "finished_utc": "2026-12-05T10:27:22Z",
+  "finished_utc": "2026-12-05T18:55:42Z",
   "kind": "update",
-  "odds": 30,
+  "odds": 28,
   "profiles": 0,
-  "started_utc": "2026-12-05T10:26:40Z",
+  "started_utc": "2026-12-05T18:54:49Z",
   "stopped": null
  },
  "last_run_errors": 0
