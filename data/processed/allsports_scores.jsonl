@@ -25638,3 +25638,11 @@
 {"away_score": 4.0, "away_team": "Seattle Kraken", "commence_time": "2026-12-05T03:08:35Z", "completed": true, "event_id": "e3f669dd03b3990212177a5202480869", "home_score": 7.0, "home_team": "Anaheim Ducks", "kind": "score", "last_update": "2026-12-05T08:01:28Z", "observed_utc": "2026-12-05T08:01:36.203562+00:00", "outcome": "home", "scores": [{"name": "Anaheim Ducks", "score": "7"}, {"name": "Seattle Kraken", "score": "4"}], "sport_key": "icehockey_nhl"}
 {"credits": 2, "days_from": 3, "events": 31, "kind": "poll", "observed_utc": "2026-12-05T08:01:36.203562+00:00", "sport_key": "icehockey_nhl"}
 {"errors": [], "events": 2, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-05T08:01:38.221237Z", "source": "espn_mma", "unmatched": 2, "unmatched_ids": ["7ce471f2566d6d9184711d56646a36e8", "e4e41d07c241f45ae2eb01f434b63ec7"], "void": 0, "written": 0}
+{"away_score": null, "away_team": "Providence Bruins", "commence_time": "2026-12-06T20:00:00Z", "completed": false, "event_id": "26efa480c1b98a05f9c6cc1f1f9e6eac", "home_score": null, "home_team": "Hartford Wolf Pack", "kind": "score", "last_update": null, "observed_utc": "2026-12-05T09:01:28.634085+00:00", "outcome": null, "scores": null, "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-05T09:01:28.634085+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-05T09:01:28.634085+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 60, "kind": "poll", "observed_utc": "2026-12-05T09:01:28.634085+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-05T09:01:28.634085+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-05T09:01:28.634085+00:00", "sport_key": "soccer_korea_kleague1"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-05T09:01:28.634085+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 19, "kind": "poll", "observed_utc": "2026-12-05T09:01:28.634085+00:00", "sport_key": "soccer_spain_copa_del_rey"}
