@@ -4,13 +4,13 @@
    "bytes": 1475265,
    "newest": "2026-11-21T18:00Z",
    "records": 1745,
-   "sha256": "cc453a689d2971895ea3650d565278a076170a668812209800a3e9ae64282470"
+   "sha256": "2027aa3bae101fc7803d2b9e329502b888495363d6405bddeafc51d5e7416f1f"
   },
   "events.jsonl": {
    "bytes": 81006,
    "newest": "2026-11-21T15:00Z",
    "records": 157,
-   "sha256": "d106f10abb869b61277c8710b43c9e0347513dad00f286f286882cc24933cabe"
+   "sha256": "4f96ba80be4ee270313b52fe0682a90b1d08ce09be2f19dc3d06b68d7e01771f"
   },
   "fight_stats.jsonl": {
    "bytes": 5873467,
@@ -25,10 +25,10 @@
    "sha256": "9824734113561cc3c2c84492f08e1aaf353de5a1183502e507616b9a4fff1a8d"
   },
   "odds.jsonl": {
-   "bytes": 6322575,
-   "newest": "2026-12-04T18:46:27Z",
+   "bytes": 6322579,
+   "newest": "2026-12-05T10:27:20Z",
    "records": 4129,
-   "sha256": "cf586f49671705ce5b0977b35abadb66b0f096595f7a3afa3ae13c8b1bd85dcc"
+   "sha256": "66c76d6116e9692fb2f9c2efddf81a72ad098d05ff56ddad37ba40d42b4164d2"
   },
   "ufccom_profiles.jsonl": {
    "bytes": 1263862,
@@ -37,17 +37,17 @@
    "sha256": "f9d7f7ec8aa1bf8e6c6f556c4a324c4546537888cfff4654f15de97323098267"
   }
  },
- "generated_utc": "2026-12-04T18:46:29Z",
+ "generated_utc": "2026-12-05T10:27:22Z",
  "last_run": {
-  "bouts": 27,
-  "events": 2,
+  "bouts": 41,
+  "events": 3,
   "fight_stats": 0,
   "fighters": 0,
-  "finished_utc": "2026-12-04T18:46:29Z",
+  "finished_utc": "2026-12-05T10:27:22Z",
   "kind": "update",
-  "odds": 17,
+  "odds": 30,
   "profiles": 0,
-  "started_utc": "2026-12-04T18:45:43Z",
+  "started_utc": "2026-12-05T10:26:40Z",
   "stopped": null
  },
  "last_run_errors": 0
