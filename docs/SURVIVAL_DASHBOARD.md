@@ -1,6 +1,6 @@
 # LineHound survival dashboard
 
-Generated 2026-12-05 16:41Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-05 21:41Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
@@ -151,9 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-05 (8:30 am PT run): sample brief KC at LA (12-03, graded) still live on linehound.app/sample/brief.
+- 2026-12-05 (1:30 pm PT run): sample brief KC at LA (12-03, graded) still live on linehound.app/sample/brief.
 - No brief due today: MLB offseason, no NFL game Saturday. Sunday 12-06 has 12 games (first kickoff 10:00 am PT).
-- CI green (2:15 pm PT 12-04 run); hourly deploys green, last 7:09 am PT.
-- Production: /health 200; memory 156 MB of 850; restart 8:38 am PT with no deploy (unexplained total 44). Daily-loop still red.
+- CI green (9:16 am PT 12-05 run); hourly deploys green, last 9:01 am PT.
+- Production: /health 200; memory 604 MB of 850 (peak 794); restart 1:15 pm PT with no deploy (unexplained total 45); site odds 4.7 h old. Daily-loop still red.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
