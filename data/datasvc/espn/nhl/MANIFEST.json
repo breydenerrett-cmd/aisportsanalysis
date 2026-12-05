@@ -2,22 +2,22 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2027.jsonl": {
-   "bytes": 1829534,
-   "newest": "2026-12-05T19:29:39Z",
-   "records": 3052,
-   "sha256": "57006538c9ece59e26a01895cc90a9e0e11c91d6e6d54ab8fe4c88ac5fabbe55"
+   "bytes": 1835568,
+   "newest": "2026-12-05T22:34:19Z",
+   "records": 3062,
+   "sha256": "53351a3412cb57798b500ed4d8e8a3fb82d195318d2688737330383e8db078da"
   },
   "injuries.jsonl": {
-   "bytes": 739925,
-   "newest": "2026-12-05T19:29:43Z",
-   "records": 2365,
-   "sha256": "f1b3e20b8eea50d48b800a8049da07ee9d656a100add1f8a46dd29b9060b2f3c"
+   "bytes": 743813,
+   "newest": "2026-12-05T22:34:25Z",
+   "records": 2377,
+   "sha256": "354e09bbc48c039ead844e9339d44643ded2db80ea462197d98d4eba261f4a5b"
   },
   "player_games_2027.jsonl": {
-   "bytes": 12245993,
-   "newest": "2026-12-05T06:07:39Z",
-   "records": 18103,
-   "sha256": "73acb8f553fd871627a1e14d3cf676ec47316e94825af4fe68ca0c6a2f55a615"
+   "bytes": 12323222,
+   "newest": "2026-12-05T22:34:24Z",
+   "records": 18217,
+   "sha256": "c600365235e271ccb01bbd84fb0290a82320f99719e4a04530428dfb37e1c0c0"
   },
   "players.jsonl": {
    "bytes": 398844,
@@ -26,16 +26,16 @@
    "sha256": "cfc9f04c06f8468dac6e81548d982751cc7aefe958ed23545dccb88187e85368"
   },
   "standings_2027.jsonl": {
-   "bytes": 906392,
-   "newest": "2026-12-05T06:07:39Z",
-   "records": 1257,
-   "sha256": "42660e3646c2e2cf28990d9b140b415414d95fe88ddbb0482389aae9eb2babb8"
+   "bytes": 912198,
+   "newest": "2026-12-05T22:34:24Z",
+   "records": 1265,
+   "sha256": "df02eda6584e4871f8c7ab2e38704d3b1684a38bbfeb5f56581731858deb1a2f"
   },
   "team_games_2027.jsonl": {
-   "bytes": 608862,
-   "newest": "2026-12-05T06:07:39Z",
-   "records": 1120,
-   "sha256": "db92b4ca9536a2b5dfa6aa2a5737f0286225c9bc3cc54213751a2cb8d0282037"
+   "bytes": 612118,
+   "newest": "2026-12-05T22:34:24Z",
+   "records": 1126,
+   "sha256": "e0cf0034644a70ce8cb8f2ee9a5a227520b0a2ff5b9d2eb4ad876d8cdde6486a"
   },
   "teams.jsonl": {
    "bytes": 10403,
@@ -44,8 +44,8 @@
    "sha256": "1928b4b55c69e86bf9792f0aed91f29809a2b352a10785add1ef223599ec7cf6"
   }
  },
- "generated_utc": "2026-12-05T19:29:44Z",
+ "generated_utc": "2026-12-05T22:34:25Z",
  "league": "nhl",
- "refreshed_utc": "2026-12-05T19:29:43Z",
+ "refreshed_utc": "2026-12-05T22:34:25Z",
  "title": "NHL"
 }
