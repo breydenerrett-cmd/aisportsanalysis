@@ -50039,3 +50039,5 @@
 {"commence_utc": "2026-12-06T15:30:00Z", "event_id": "c7be8d34f30bff971d787005e7957c7a", "kind": "phase", "observed_utc": "2026-12-06T09:40:45.522640Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_switzerland_superleague"}
 {"commence_utc": "2026-12-06T15:30:00Z", "event_id": "88589c7ac82081d0c65feee55ab2e44f", "kind": "phase", "observed_utc": "2026-12-06T09:40:45.522640Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_switzerland_superleague"}
 {"call_kind": "pregame", "credits": 2, "events": 6, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-06T09:40:45.522640Z", "regions": ["us"], "rows": 51, "sport_key": "soccer_switzerland_superleague", "stored": 45}
+{"commence_utc": "2026-12-06T15:45:00Z", "event_id": "545246609841359c1d1f16568aa9b32a", "kind": "phase", "observed_utc": "2026-12-06T09:53:45.361178Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_netherlands_eredivisie"}
+{"call_kind": "pregame", "credits": 2, "events": 12, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-06T09:53:45.361178Z", "regions": ["us"], "rows": 96, "sport_key": "soccer_netherlands_eredivisie", "stored": 60}
