@@ -1,0 +1,1235 @@
+{
+  "packet_version": "analyst_nfl_packet_v1",
+  "built_at": "2026-12-06T16:41:42Z",
+  "game": {
+    "game_id": "2026_13_DET_ATL",
+    "date": "2026-12-06",
+    "season": 2026,
+    "week": 13,
+    "game_type": "REG",
+    "away": "DET",
+    "home": "ATL",
+    "away_name": "Detroit Lions",
+    "home_name": "Atlanta Falcons",
+    "kickoff_utc": "2026-12-06T18:00:00Z",
+    "state": "pending",
+    "stadium": "Mercedes-Benz Stadium",
+    "neutral_site": false
+  },
+  "figure_units": {
+    "days_since_last_game": "days",
+    "listed": "players on the report",
+    "margin_per_game": "points margin per game",
+    "miles_from_home_base": "miles",
+    "out": "players out",
+    "points_against_per_game": "points allowed per game",
+    "points_for_per_game": "points per game",
+    "time_zones_crossed": "hours",
+    "turnover_margin": "takeaways - giveaways per game",
+    "yards_per_play": "net yards per play",
+    "yards_per_play_allowed": "net yards per play allowed"
+  },
+  "sections": {
+    "away": {
+      "as_of": "2026-12-06T16:41:42Z",
+      "as_of_basis": "games the data store holds as finished before this packet was built",
+      "values": {
+        "form": {
+          "last_3": {
+            "games": 3,
+            "losses": 1,
+            "margin_per_game": 10.3333,
+            "points_against": 70,
+            "points_against_per_game": 23.3333,
+            "points_for": 101,
+            "points_for_per_game": 33.6667,
+            "ties": 0,
+            "turnover_margin": {
+              "games": 3,
+              "total": -1,
+              "value": -0.3333
+            },
+            "wins": 2,
+            "yards_per_play": {
+              "games": 3,
+              "value": 7.366
+            },
+            "yards_per_play_allowed": {
+              "games": 3,
+              "value": 4.599
+            }
+          },
+          "last_5": {
+            "games": 5,
+            "losses": 1,
+            "margin_per_game": 9,
+            "points_against": 94,
+            "points_against_per_game": 18.8,
+            "points_for": 139,
+            "points_for_per_game": 27.8,
+            "ties": 0,
+            "turnover_margin": {
+              "games": 5,
+              "total": -1,
+              "value": -0.2
+            },
+            "wins": 4,
+            "yards_per_play": {
+              "games": 5,
+              "value": 6.5298
+            },
+            "yards_per_play_allowed": {
+              "games": 5,
+              "value": 4.7158
+            }
+          },
+          "season_to_date": {
+            "games": 11,
+            "losses": 3,
+            "margin_per_game": 5.8182,
+            "points_against": 259,
+            "points_against_per_game": 23.5455,
+            "points_for": 323,
+            "points_for_per_game": 29.3636,
+            "ties": 0,
+            "turnover_margin": {
+              "games": 11,
+              "total": 2,
+              "value": 0.1818
+            },
+            "wins": 8,
+            "yards_per_play": {
+              "games": 11,
+              "value": 6.2301
+            },
+            "yards_per_play_allowed": {
+              "games": 11,
+              "value": 5.1997
+            }
+          }
+        },
+        "injuries": {
+          "assumption": "a row without date_modified is the week's final report, taken as published 24 hours before kickoff",
+          "by_position_group": {
+            "DB": {
+              "dnp": 1,
+              "doubtful": 0,
+              "limited": 1,
+              "listed": 2,
+              "out": 1,
+              "questionable": 1
+            },
+            "DL": {
+              "dnp": 1,
+              "doubtful": 0,
+              "limited": 1,
+              "listed": 2,
+              "out": 0,
+              "questionable": 2
+            },
+            "LB": {
+              "dnp": 1,
+              "doubtful": 0,
+              "limited": 0,
+              "listed": 1,
+              "out": 1,
+              "questionable": 0
+            },
+            "OL": {
+              "dnp": 0,
+              "doubtful": 0,
+              "limited": 1,
+              "listed": 1,
+              "out": 0,
+              "questionable": 1
+            },
+            "RB": {
+              "dnp": 0,
+              "doubtful": 0,
+              "limited": 0,
+              "listed": 1,
+              "out": 1,
+              "questionable": 0
+            }
+          },
+          "newest_report_utc": null,
+          "players_listed": 7,
+          "report_week": 13,
+          "skill_players_listed": [
+            {
+              "injury": "Back",
+              "name": "Isiah Pacheco",
+              "position": "RB",
+              "practice_status": "full",
+              "report_status": "out"
+            }
+          ],
+          "totals": {
+            "dnp": 3,
+            "doubtful": 0,
+            "limited": 3,
+            "listed": 7,
+            "out": 3,
+            "questionable": 4
+          }
+        },
+        "last_three": [
+          {
+            "kickoff_utc": "2026-11-26T18:00:00Z",
+            "margin": -4,
+            "opponent": "CHI",
+            "points_against": 39,
+            "points_for": 35,
+            "result": "L",
+            "site": "home",
+            "week": 12
+          },
+          {
+            "kickoff_utc": "2026-11-22T18:00:00Z",
+            "margin": 10,
+            "opponent": "TB",
+            "points_against": 21,
+            "points_for": 31,
+            "result": "W",
+            "site": "home",
+            "week": 11
+          },
+          {
+            "kickoff_utc": "2026-11-15T14:30:00Z",
+            "margin": 25,
+            "opponent": "NE",
+            "points_against": 10,
+            "points_for": 35,
+            "result": "W",
+            "site": "neutral",
+            "week": 10
+          }
+        ],
+        "name": "Detroit Lions",
+        "qb": {
+          "last_game_starter": "Jared Goff",
+          "listed_for_this_game": {
+            "changed_since_last_game": false,
+            "listed_as_of_utc": "2026-12-06T16:41:16Z",
+            "name": "Jared Goff",
+            "prior_starts_in_store": 97,
+            "prior_starts_with_team": 97,
+            "projected": true
+          }
+        },
+        "record": {
+          "season": {
+            "games": 11,
+            "losses": 3,
+            "ties": 0,
+            "wins": 8
+          }
+        },
+        "rest": {
+          "coming_off_bye": false,
+          "days_since_last_game": 10,
+          "season_opener": false,
+          "short_week": false,
+          "week_gap": 1
+        },
+        "side": "away",
+        "streak": {
+          "length": 1,
+          "type": "L"
+        },
+        "team": "DET",
+        "travel": {
+          "direction": "none",
+          "kickoff_home_base_clock": "13:00",
+          "miles_from_home_base": 597.7,
+          "time_zones_crossed": 0
+        }
+      }
+    },
+    "home": {
+      "as_of": "2026-12-06T16:41:42Z",
+      "as_of_basis": "games the data store holds as finished before this packet was built",
+      "values": {
+        "form": {
+          "last_3": {
+            "games": 3,
+            "losses": 3,
+            "margin_per_game": -17.6667,
+            "points_against": 97,
+            "points_against_per_game": 32.3333,
+            "points_for": 44,
+            "points_for_per_game": 14.6667,
+            "ties": 0,
+            "turnover_margin": {
+              "games": 3,
+              "total": -6,
+              "value": -2
+            },
+            "wins": 0,
+            "yards_per_play": {
+              "games": 3,
+              "value": 5.6885
+            },
+            "yards_per_play_allowed": {
+              "games": 3,
+              "value": 6.5143
+            }
+          },
+          "last_5": {
+            "games": 5,
+            "losses": 4,
+            "margin_per_game": -12,
+            "points_against": 133,
+            "points_against_per_game": 26.6,
+            "points_for": 73,
+            "points_for_per_game": 14.6,
+            "ties": 0,
+            "turnover_margin": {
+              "games": 5,
+              "total": -5,
+              "value": -1
+            },
+            "wins": 1,
+            "yards_per_play": {
+              "games": 5,
+              "value": 5.2349
+            },
+            "yards_per_play_allowed": {
+              "games": 5,
+              "value": 6.2067
+            }
+          },
+          "season_to_date": {
+            "games": 11,
+            "losses": 8,
+            "margin_per_game": -6.4545,
+            "points_against": 286,
+            "points_against_per_game": 26,
+            "points_for": 215,
+            "points_for_per_game": 19.5455,
+            "ties": 0,
+            "turnover_margin": {
+              "games": 11,
+              "total": -12,
+              "value": -1.0909
+            },
+            "wins": 3,
+            "yards_per_play": {
+              "games": 11,
+              "value": 5.5106
+            },
+            "yards_per_play_allowed": {
+              "games": 11,
+              "value": 5.5329
+            }
+          }
+        },
+        "injuries": {
+          "assumption": "a row without date_modified is the week's final report, taken as published 24 hours before kickoff",
+          "by_position_group": {
+            "DB": {
+              "dnp": 1,
+              "doubtful": 0,
+              "limited": 1,
+              "listed": 2,
+              "out": 1,
+              "questionable": 1
+            },
+            "DL": {
+              "dnp": 1,
+              "doubtful": 0,
+              "limited": 2,
+              "listed": 3,
+              "out": 0,
+              "questionable": 1
+            },
+            "LB": {
+              "dnp": 0,
+              "doubtful": 1,
+              "limited": 2,
+              "listed": 2,
+              "out": 0,
+              "questionable": 0
+            },
+            "OL": {
+              "dnp": 1,
+              "doubtful": 0,
+              "limited": 2,
+              "listed": 3,
+              "out": 0,
+              "questionable": 1
+            },
+            "QB": {
+              "dnp": 1,
+              "doubtful": 0,
+              "limited": 0,
+              "listed": 1,
+              "out": 0,
+              "questionable": 1
+            },
+            "RB": {
+              "dnp": 0,
+              "doubtful": 0,
+              "limited": 1,
+              "listed": 1,
+              "out": 0,
+              "questionable": 0
+            },
+            "WR": {
+              "dnp": 1,
+              "doubtful": 0,
+              "limited": 1,
+              "listed": 2,
+              "out": 1,
+              "questionable": 1
+            }
+          },
+          "newest_report_utc": null,
+          "players_listed": 14,
+          "report_week": 13,
+          "skill_players_listed": [
+            {
+              "injury": "Back",
+              "name": "Michael Penix Jr.",
+              "position": "QB",
+              "practice_status": "dnp",
+              "report_status": "questionable"
+            },
+            {
+              "injury": "Hamstring",
+              "name": "Jahan Dotson",
+              "position": "WR",
+              "practice_status": "dnp",
+              "report_status": "out"
+            },
+            {
+              "injury": "Hamstring",
+              "name": "Zachariah Branch",
+              "position": "WR",
+              "practice_status": "limited",
+              "report_status": "questionable"
+            }
+          ],
+          "totals": {
+            "dnp": 5,
+            "doubtful": 1,
+            "limited": 9,
+            "listed": 14,
+            "out": 2,
+            "questionable": 5
+          }
+        },
+        "last_three": [
+          {
+            "kickoff_utc": "2026-11-29T18:00:00Z",
+            "margin": -14,
+            "opponent": "MIN",
+            "points_against": 28,
+            "points_for": 14,
+            "result": "L",
+            "site": "away",
+            "week": 12
+          },
+          {
+            "kickoff_utc": "2026-11-15T18:00:00Z",
+            "margin": -22,
+            "opponent": "KC",
+            "points_against": 35,
+            "points_for": 13,
+            "result": "L",
+            "site": "home",
+            "week": 10
+          },
+          {
+            "kickoff_utc": "2026-11-08T14:30:00Z",
+            "margin": -17,
+            "opponent": "CIN",
+            "points_against": 34,
+            "points_for": 17,
+            "result": "L",
+            "site": "neutral",
+            "week": 9
+          }
+        ],
+        "name": "Atlanta Falcons",
+        "qb": {
+          "last_game_starter": "Michael Penix Jr.",
+          "listed_for_this_game": {
+            "changed_since_last_game": false,
+            "listed_as_of_utc": "2026-12-06T16:41:16Z",
+            "name": "Michael Penix Jr.",
+            "prior_starts_in_store": 21,
+            "prior_starts_with_team": 21,
+            "projected": true
+          }
+        },
+        "record": {
+          "season": {
+            "games": 11,
+            "losses": 8,
+            "ties": 0,
+            "wins": 3
+          }
+        },
+        "rest": {
+          "coming_off_bye": false,
+          "days_since_last_game": 7,
+          "season_opener": false,
+          "short_week": false,
+          "week_gap": 1
+        },
+        "side": "home",
+        "streak": {
+          "length": 4,
+          "type": "L"
+        },
+        "team": "ATL",
+        "travel": {
+          "direction": "none",
+          "kickoff_home_base_clock": "13:00",
+          "miles_from_home_base": 0.0,
+          "time_zones_crossed": 0
+        }
+      }
+    },
+    "matchup": {
+      "as_of": "2026-12-06T16:41:42Z",
+      "as_of_basis": "the same finished games, both teams compared (home minus away)",
+      "values": {
+        "differentials": {
+          "form_last_3_margin_per_game": {
+            "away": 10.3333,
+            "diff": -28.0,
+            "home": -17.6667,
+            "thin_sample": false
+          },
+          "form_last_3_points_against_per_game": {
+            "away": 23.3333,
+            "diff": 9.0,
+            "home": 32.3333,
+            "thin_sample": false
+          },
+          "form_last_3_points_for_per_game": {
+            "away": 33.6667,
+            "diff": -19.0,
+            "home": 14.6667,
+            "thin_sample": false
+          },
+          "form_last_3_turnover_margin": {
+            "away": -0.3333,
+            "diff": -1.6667,
+            "home": -2,
+            "thin_sample": false
+          },
+          "form_last_3_yards_per_play": {
+            "away": 7.366,
+            "diff": -1.6775,
+            "home": 5.6885,
+            "thin_sample": false
+          },
+          "form_last_3_yards_per_play_allowed": {
+            "away": 4.599,
+            "diff": 1.9153,
+            "home": 6.5143,
+            "thin_sample": false
+          },
+          "form_last_5_margin_per_game": {
+            "away": 9,
+            "diff": -21,
+            "home": -12,
+            "thin_sample": false
+          },
+          "form_last_5_points_against_per_game": {
+            "away": 18.8,
+            "diff": 7.8,
+            "home": 26.6,
+            "thin_sample": false
+          },
+          "form_last_5_points_for_per_game": {
+            "away": 27.8,
+            "diff": -13.2,
+            "home": 14.6,
+            "thin_sample": false
+          },
+          "form_last_5_turnover_margin": {
+            "away": -0.2,
+            "diff": -0.8,
+            "home": -1,
+            "thin_sample": false
+          },
+          "form_last_5_yards_per_play": {
+            "away": 6.5298,
+            "diff": -1.2949,
+            "home": 5.2349,
+            "thin_sample": false
+          },
+          "form_last_5_yards_per_play_allowed": {
+            "away": 4.7158,
+            "diff": 1.4909,
+            "home": 6.2067,
+            "thin_sample": false
+          },
+          "form_season_to_date_margin_per_game": {
+            "away": 5.8182,
+            "diff": -12.2727,
+            "home": -6.4545,
+            "thin_sample": false
+          },
+          "form_season_to_date_points_against_per_game": {
+            "away": 23.5455,
+            "diff": 2.4545,
+            "home": 26,
+            "thin_sample": false
+          },
+          "form_season_to_date_points_for_per_game": {
+            "away": 29.3636,
+            "diff": -9.8181,
+            "home": 19.5455,
+            "thin_sample": false
+          },
+          "form_season_to_date_turnover_margin": {
+            "away": 0.1818,
+            "diff": -1.2727,
+            "home": -1.0909,
+            "thin_sample": false
+          },
+          "form_season_to_date_yards_per_play": {
+            "away": 6.2301,
+            "diff": -0.7195,
+            "home": 5.5106,
+            "thin_sample": false
+          },
+          "form_season_to_date_yards_per_play_allowed": {
+            "away": 5.1997,
+            "diff": 0.3332,
+            "home": 5.5329,
+            "thin_sample": false
+          },
+          "injuries_listed": {
+            "away": 7,
+            "diff": 7,
+            "home": 14,
+            "thin_sample": false
+          },
+          "injuries_out": {
+            "away": 3,
+            "diff": -1,
+            "home": 2,
+            "thin_sample": false
+          },
+          "rest_days_since_last_game": {
+            "away": 10,
+            "diff": -3,
+            "home": 7,
+            "thin_sample": false
+          },
+          "travel_miles_from_home_base": {
+            "away": 597.7,
+            "diff": -597.7,
+            "home": 0.0,
+            "thin_sample": false
+          },
+          "travel_time_zones_crossed": {
+            "away": 0,
+            "diff": 0,
+            "home": 0,
+            "thin_sample": false
+          }
+        },
+        "head_to_head": {
+          "average_margin_for_home_team": -5,
+          "away_team_wins": 1,
+          "home_team_wins": 1,
+          "last_meeting": {
+            "away_score": 6,
+            "away_team": "ATL",
+            "home_score": 20,
+            "home_team": "DET",
+            "kickoff_utc": "2023-09-24T17:00:00Z",
+            "season": 2023,
+            "week": 3,
+            "winner": "DET"
+          },
+          "meetings": 2,
+          "ties": 0,
+          "window": "meetings since 2021 only"
+        }
+      }
+    },
+    "reference": {
+      "as_of": null,
+      "as_of_basis": "scoring values and the margins they add up to: a field goal is 3, a touchdown 6, an extra point 1, a two-point conversion 2 and a safety 2, so final margins pile up on 3, 6, 7, 10 and 14. These are how the game is scored; the packet states no frequency for any margin",
+      "values": {
+        "key_numbers": [
+          3,
+          6,
+          7,
+          10,
+          14
+        ],
+        "scoring": {
+          "extra_point": 1,
+          "field_goal": 3,
+          "safety": 2,
+          "touchdown": 6,
+          "two_point_conversion": 2
+        }
+      }
+    },
+    "schedule": {
+      "as_of": "2026-12-06T16:41:42Z",
+      "as_of_basis": "the published schedule, fixed before the game",
+      "values": {
+        "divisional": false,
+        "game_type": "REG",
+        "gameday": "2026-12-06",
+        "kickoff_et": "13:00",
+        "neutral_site": false,
+        "primetime": false,
+        "season": 2026,
+        "time_window": "early",
+        "venue": {
+          "neutral_site": false,
+          "roof": null,
+          "stadium": "Mercedes-Benz Stadium",
+          "surface": "fieldturf"
+        },
+        "week": 13,
+        "weekday": "Sunday"
+      }
+    }
+  },
+  "markets": {
+    "moneyline": {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "label": "DET at ATL moneyline",
+      "as_of": "2026-12-06T16:11:29Z",
+      "lean": "DET",
+      "options": [
+        {
+          "selection": "DET",
+          "side": "away",
+          "line": null,
+          "books": 12,
+          "quotes": [
+            {
+              "book": "betmgm",
+              "price": -300,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betonlineag",
+              "price": -305,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betrivers",
+              "price": -375,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betus",
+              "price": -300,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "bovada",
+              "price": -295,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "circasports",
+              "price": -300,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "draftkings",
+              "price": -324,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanatics",
+              "price": -300,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanduel",
+              "price": -320,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "lowvig",
+              "price": -305,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "mybookieag",
+              "price": -309,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "williamhill_us",
+              "price": -310,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            }
+          ],
+          "best": {
+            "price": -295,
+            "book": "bovada"
+          },
+          "fair_probability": 0.727
+        },
+        {
+          "selection": "ATL",
+          "side": "home",
+          "line": null,
+          "books": 12,
+          "quotes": [
+            {
+              "book": "betmgm",
+              "price": 250,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betonlineag",
+              "price": 249,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betrivers",
+              "price": 275,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betus",
+              "price": 250,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "bovada",
+              "price": 245,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "circasports",
+              "price": 250,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "draftkings",
+              "price": 262,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanatics",
+              "price": 240,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanduel",
+              "price": 260,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "lowvig",
+              "price": 249,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "mybookieag",
+              "price": 251,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "williamhill_us",
+              "price": 245,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            }
+          ],
+          "best": {
+            "price": 275,
+            "book": "betrivers"
+          },
+          "fair_probability": 0.273
+        }
+      ]
+    },
+    "spread": {
+      "slot_id": "spread",
+      "market": "spread",
+      "label": "DET at ATL point spread",
+      "as_of": "2026-12-06T16:11:29Z",
+      "lean": "DET -6.5",
+      "options": [
+        {
+          "selection": "DET -6.5",
+          "side": "away",
+          "line": -6.5,
+          "books": 12,
+          "quotes": [
+            {
+              "book": "betmgm",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betonlineag",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betrivers",
+              "price": -118,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betus",
+              "price": -105,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "bovada",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "circasports",
+              "price": -105,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "draftkings",
+              "price": -115,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanatics",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanduel",
+              "price": -115,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "lowvig",
+              "price": -103,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "mybookieag",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "williamhill_us",
+              "price": -113,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            }
+          ],
+          "best": {
+            "price": -103,
+            "book": "lowvig"
+          },
+          "fair_probability": 0.5016
+        },
+        {
+          "selection": "ATL +6.5",
+          "side": "home",
+          "line": 6.5,
+          "books": 12,
+          "quotes": [
+            {
+              "book": "betmgm",
+              "price": -108,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betonlineag",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betrivers",
+              "price": -105,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betus",
+              "price": -115,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "bovada",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "circasports",
+              "price": -115,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "draftkings",
+              "price": -104,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanatics",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanduel",
+              "price": -105,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "lowvig",
+              "price": -107,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "mybookieag",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "williamhill_us",
+              "price": -107,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            }
+          ],
+          "best": {
+            "price": -104,
+            "book": "draftkings"
+          },
+          "fair_probability": 0.4984
+        }
+      ],
+      "context": {
+        "books_on_this_number": 12,
+        "books_on_other_numbers": 0,
+        "away_number_first_captured": -3.5,
+        "first_captured_utc": "2026-11-25T01:05:19Z",
+        "books_at_first_capture": 6
+      }
+    },
+    "total": {
+      "slot_id": "total",
+      "market": "total",
+      "label": "DET at ATL game total points",
+      "as_of": "2026-12-06T16:11:29Z",
+      "lean": "Under 54.5",
+      "options": [
+        {
+          "selection": "Under 54.5",
+          "side": "under",
+          "line": 54.5,
+          "books": 11,
+          "quotes": [
+            {
+              "book": "betmgm",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betonlineag",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betrivers",
+              "price": -120,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betus",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "circasports",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "draftkings",
+              "price": -108,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanatics",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanduel",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "lowvig",
+              "price": -107,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "mybookieag",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "williamhill_us",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            }
+          ],
+          "best": {
+            "price": -107,
+            "book": "lowvig"
+          },
+          "fair_probability": 0.5009
+        },
+        {
+          "selection": "Over 54.5",
+          "side": "over",
+          "line": 54.5,
+          "books": 11,
+          "quotes": [
+            {
+              "book": "betmgm",
+              "price": -108,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betonlineag",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betrivers",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "betus",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "circasports",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "draftkings",
+              "price": -111,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanatics",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "fanduel",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "lowvig",
+              "price": -107,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "mybookieag",
+              "price": -110,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            },
+            {
+              "book": "williamhill_us",
+              "price": -109,
+              "captured_utc": "2026-12-06T16:11:29Z"
+            }
+          ],
+          "best": {
+            "price": -107,
+            "book": "lowvig"
+          },
+          "fair_probability": 0.4991
+        }
+      ],
+      "context": {
+        "books_on_this_number": 11,
+        "books_on_other_numbers": 1,
+        "number_first_captured": 50.5,
+        "first_captured_utc": "2026-11-25T01:05:19Z",
+        "books_at_first_capture": 6
+      }
+    }
+  },
+  "slots": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "label": "DET at ATL moneyline",
+      "selections": [
+        "DET",
+        "ATL"
+      ]
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "label": "DET at ATL point spread",
+      "selections": [
+        "DET -6.5",
+        "ATL +6.5"
+      ]
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "label": "DET at ATL game total points",
+      "selections": [
+        "Under 54.5",
+        "Over 54.5"
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "item": "props",
+      "kind": "absent",
+      "reason": "no NFL player-prop prices are captured, so no prop is analyzed"
+    },
+    {
+      "item": "venue.roof",
+      "kind": "absent",
+      "reason": "the schedule file gives no roof type for this stadium"
+    },
+    {
+      "item": "weather",
+      "kind": "absent",
+      "reason": "no weather forecast is stored for NFL stadiums, and this game is not known to be played indoors"
+    }
+  ],
+  "limits": [
+    "Only the moneyline, the point spread and the game total are analyzed, each at its most-quoted number. Alternate numbers, team totals, half and quarter markets and player props are not.",
+    "Every quote is the newest one captured before this packet was built, with its capture time, from the books named; nothing was captured after the packet was built or after the start.",
+    "Form, rest, travel and head to head cover only the games in the data store (it begins with the 2021 season). A window holds fewer games than it names early in a season, and each figure states how many it rests on.",
+    "Weather forecasts, depth charts, snap counts, play-by-play detail, officials, coaching and scheme changes and news after the weekly injury report are not in the data.",
+    "The starting quarterback is the one the schedule lists, a projection until the game is played. The injury report is the weekly team report; a player's importance is not measured.",
+    "A neutral-site game has a nominal home team; its differentials still read home minus away."
+  ],
+  "how_to_read": [
+    "In sections.matchup.values.differentials a difference is home minus away, so a positive one means the home team has the larger number. head_to_head is written from the home team's side.",
+    "A form window says how many games it rests on (games). last_3 and last_5 are the team's most recent finished games; season_to_date is this season only. yards_per_play is net yards per play and turnover_margin is takeaways minus giveaways per game; each states the games it rests on.",
+    "A spread selection carries its own signed number: \"KC -3.5\" lays 3.5 points and \"LAC +3.5\" gets 3.5. The two selections of the spread are the two sides of one number. fair_probability is the market's probability with the bookmaker's margin divided out, averaged over the books that quoted both sides.",
+    "first_captured fields give where the market stood the first time it was captured, which is not necessarily the opening line.",
+    "A qb listed_for_this_game with projected true is the schedule's projection at listed_as_of_utc, not a confirmed starter. The injury report is the weekly team report as stored.",
+    "figure_units says what each form figure measures. sections.reference.values holds scoring facts, not statistics."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "sport": "nfl",
+  "game_id": "2026_13_SF_NYG",
+  "date": "2026-12-06",
+  "away": "SF",
+  "home": "NYG",
+  "kickoff_utc": "2026-12-06T18:00:00Z",
+  "built_at": "2026-12-06T16:41:36Z",
+  "packet_hash": "502ecb382e8ff817cbcdc0744d0f8d18988afe0c21d5007ff4589a04d2847c9a",
+  "prompt_version": "analyst_prompt_nfl_v1",
+  "prompt_hash": "8b80fc0cc2622da7497bed03b851d3934b8d687a6ca9c5a17d3eeb2d1c56ea7b",
+  "token_estimate": 10066,
+  "model": "claude-sonnet-5-5",
+  "slots": [
+    "moneyline",
+    "spread",
+    "total"
+  ],
+  "missing_items": 2,
+  "rehearsal": false,
+  "mode": "session_assisted",
+  "packet_source": "nfl_store+odds_multibook"
+}

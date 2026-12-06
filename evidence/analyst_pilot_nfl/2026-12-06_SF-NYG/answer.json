@@ -1,0 +1,124 @@
+{
+  "summary": "San Francisco is clearly the stronger team on the data: a season margin of 10.2727 points per game against 1.4545 for the Giants, and better yards per play on both sides of the ball. But the market already knows that. The moneyline of -330 is past the point where I will back a favourite, and the Giants at +295 would need a win chance above the books' fair figure of 0.2494, which nothing in the data argues for. The spread sits on 7, a key number, after first being captured nearer 6, so the move toward San Francisco has already been paid for. San Francisco's quarterback is a projection that changed from last game, with Brock Purdy listed with an ankle and no final status, and they travel three time zones east. I pass on the moneyline and the spread. On the total of 47.5 the numbers point both ways, a strong San Francisco offence against middling Giants figures, and weather is missing for an outdoor game, so I pass there too. The market looks about right across all three.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "SF",
+      "verdict": "PASS",
+      "price": -330,
+      "book": "circasports",
+      "fair_estimate": 0.75,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "San Francisco is the better team on season numbers, but that is exactly what a price of -330 already reflects; the books' own fair probability for San Francisco is 0.7506.",
+          "evidence": [
+            {"path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.away", "value": 10.2727},
+            {"path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.home", "value": 1.4545},
+            {"path": "markets.moneyline.options[0].best.price", "value": -330},
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.7506}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The San Francisco quarterback is only a projection and differs from last game's starter, and Brock Purdy is listed with an ankle and no final status, so the favourite's biggest input is unsettled.",
+          "evidence": [
+            {"path": "sections.away.values.qb.listed_for_this_game.name", "value": "Brock Purdy"},
+            {"path": "sections.away.values.qb.listed_for_this_game.changed_since_last_game", "value": true},
+            {"path": "sections.away.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Giants side pays +295 at best, and the data gives no reason to think they win more often than the books' fair figure of 0.2494.",
+          "evidence": [
+            {"path": "markets.moneyline.options[1].best.price", "value": 295},
+            {"path": "markets.moneyline.options[1].fair_probability", "value": 0.2494}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed quarterback change on either side or a player ruled out on the injury report would make me revisit the Giants side.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "SF -7",
+      "verdict": "PASS",
+      "price": -115,
+      "book": "fanduel",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The number has moved toward San Francisco, from first being captured with San Francisco laying 6 points to 7 now, so the better-team argument is already in the price.",
+          "evidence": [
+            {"path": "markets.spread.context.away_number_first_captured", "value": -6.0},
+            {"path": "markets.spread.options[0].line", "value": -7.0}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Seven is a key number, and the two sides are priced almost evenly (fair probabilities 0.5155 and 0.4845), so a bet needs a reason the number is wrong in points, not just that San Francisco is good. The data does not supply one.",
+          "evidence": [
+            {"path": "sections.reference.values.key_numbers[2]", "value": 7},
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5155},
+            {"path": "markets.spread.options[1].fair_probability", "value": 0.4845}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "San Francisco's quarterback is a changed projection with an ankle listing, and the team crosses three time zones east, which are reasons for care on laying a full touchdown.",
+          "evidence": [
+            {"path": "sections.away.values.qb.listed_for_this_game.changed_since_last_game", "value": true},
+            {"path": "sections.away.values.travel.time_zones_crossed", "value": 3},
+            {"path": "sections.away.values.travel.direction", "value": "east"}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "The number moving off 7 in either direction, or a confirmed starting quarterback for San Francisco, would change how I see this spread.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Under 47.5",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The scoring numbers point both ways: San Francisco scores 30.5455 points a game and allows 20.2727, while the Giants score 23.6364 and allow 22.1818. The price, with fair probabilities of 0.5016 and 0.4984, already looks to hold that.",
+          "evidence": [
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 30.5455},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 20.2727},
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 23.6364},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 22.1818},
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5016},
+            {"path": "markets.total.options[1].fair_probability", "value": 0.4984}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The game is outdoors and we cannot see a weather forecast, and the San Francisco quarterback is a changed projection; either could move a total.",
+          "evidence": [
+            {"path": "sections.schedule.values.venue.roof", "value": "outdoors"},
+            {"path": "sections.away.values.qb.listed_for_this_game.changed_since_last_game", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A weather forecast showing strong wind or cold, or a confirmed quarterback change for San Francisco, would let me lean one way on the total.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

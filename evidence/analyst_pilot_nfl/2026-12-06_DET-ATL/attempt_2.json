@@ -1,0 +1,127 @@
+{
+  "summary": "Detroit is the better team on what we have. They are 8 wins and 3 losses this season against Atlanta's 3 and 8, and Atlanta has lost four in a row. But the books already price that gap. Detroit's best moneyline is -295, which I will not bet at -200 or worse, and I see nothing in the data that makes Atlanta's 0.273 win chance too low, so I pass on the moneyline. The spread was first captured at 3.5 and now sits at 6.5, half a point from the key numbers 6 and 7, so the market has already paid for most of the difference. Atlanta's quarterback Michael Penix Jr. is listed questionable, and a change there could move the number, so I pass on the spread too. The total was first captured at 50.5 and is now 54.5. Detroit scores freely and Atlanta allows plenty, but Atlanta's offense managed only 14.6 points per game over its last five, so the price looks about right and I pass. The roof and the weather are not in the data, which is another reason for care on the total.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "DET",
+      "verdict": "PASS",
+      "price": -295,
+      "book": "bovada",
+      "fair_estimate": null,
+      "confidence": "medium",
+      "reasons": [
+        {
+          "claim": "Detroit is the clear favorite, but the best price of -295 is past the -200 line where I never bet, and the books' own de-vigged number already puts Detroit at 0.727.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].best.price", "value": -295},
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.727}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Atlanta is the weaker side on the numbers, with 3 wins and 8 losses and a four-game losing streak, so the +275 on Atlanta does not look underpriced either.",
+          "evidence": [
+            {"path": "sections.home.values.record.season.wins", "value": 3},
+            {"path": "sections.home.values.record.season.losses", "value": 8},
+            {"path": "sections.home.values.streak.length", "value": 4},
+            {"path": "markets.moneyline.options[1].best.price", "value": 275}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Atlanta's listed quarterback Michael Penix Jr. is questionable with a back injury, so the projection for this game could change before kickoff.",
+          "evidence": [
+            {"path": "sections.home.values.injuries.skill_players_listed[0].report_status", "value": "questionable"},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed quarterback change on either side before kickoff would make me look at this market again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "DET -6.5",
+      "verdict": "PASS",
+      "price": -103,
+      "book": "lowvig",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The spread was first captured at 3.5 and now sits at 6.5, so the market has already moved toward Detroit and the books' fair probability is almost exactly even on both sides.",
+          "evidence": [
+            {"path": "markets.spread.context.away_number_first_captured", "value": -3.5},
+            {"path": "markets.spread.options[0].line", "value": -6.5},
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5016}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Detroit's form is strong, with a points margin per game of 9 over its last five, but Atlanta's quarterback Michael Penix Jr. is questionable, and that is the one input that could show the number is wrong in either direction.",
+          "evidence": [
+            {"path": "sections.away.values.form.last_5.margin_per_game", "value": 9},
+            {"path": "sections.home.values.injuries.skill_players_listed[0].report_status", "value": "questionable"}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The number sits half a point from the key numbers 6 and 7, which makes small changes in the line matter, and I have no strong reason to say it is wrong by a point or more.",
+          "evidence": [
+            {"path": "sections.reference.values.key_numbers[1]", "value": 6},
+            {"path": "sections.reference.values.key_numbers[2]", "value": 7}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "Atlanta's quarterback being ruled out on the injury report, or the number moving off 6.5, would make me reconsider.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Under 54.5",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The total was first captured at 50.5 and now sits at 54.5, and the books' fair probability is almost exactly even between Over and Under, so the market has already priced in a higher-scoring game.",
+          "evidence": [
+            {"path": "markets.total.context.number_first_captured", "value": 50.5},
+            {"path": "markets.total.options[0].line", "value": 54.5},
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5009}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The scoring signals point both ways: Detroit scores 29.3636 points per game this season, which favors the Over, while Atlanta's offense scored only 14.6 points per game over its last five, which favors the Under.",
+          "evidence": [
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 29.3636},
+            {"path": "sections.home.values.form.last_5.points_for_per_game", "value": 14.6}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The roof and the weather are not in the data, and the Atlanta quarterback's questionable status could move the total.",
+          "evidence": [
+            {"path": "sections.schedule.values.venue.roof", "value": null},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A quarterback change for Atlanta, or a weather forecast showing wind or cold at the stadium, would be a specific reason to take a side on the total.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

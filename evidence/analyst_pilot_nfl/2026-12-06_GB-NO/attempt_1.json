@@ -1,0 +1,125 @@
+{
+  "summary": "Green Bay is the better team on the numbers we have. Over the last 5 games they average 5.5102 yards per play to New Orleans' 4.6311, they come in with 11 days since their last game, and New Orleans lists Spencer Rattler at quarterback after Tyler Shough was ruled out. The books see it the same way: GB is -278 on the moneyline and lays 6.5 points. That price is worse than -200, so I will not take it, and the underdog at +250 needs more than the weak form we can see to justify it. On the spread, 6.5 sits just under a touchdown and the number has moved up from 5.5 since it was first captured, so the market has already leaned toward Green Bay; I see no reason in points that it is wrong. On the total of 44.5, both teams score at a modest rate and the quarterback situation could still move the number, so I pass. The gaps that matter are an unconfirmed starter and the absence of depth charts and snap counts. I pass on every market.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "GB",
+      "verdict": "PASS",
+      "price": -278,
+      "book": "mybookieag",
+      "fair_estimate": null,
+      "confidence": "medium",
+      "reasons": [
+        {
+          "claim": "Green Bay is the clear favourite and the books agree on it, but the best price is -278, which is worse than the -200 limit, so the favourite cannot be a bet here.",
+          "evidence": [
+            { "path": "markets.moneyline.options[0].best.price", "value": -278 },
+            { "path": "markets.moneyline.options[0].fair_probability", "value": 0.7142 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "New Orleans is on its third straight loss and lists Spencer Rattler at quarterback after Tyler Shough was ruled out, which supports the books making Green Bay the favourite rather than arguing with it.",
+          "evidence": [
+            { "path": "sections.home.values.qb.listed_for_this_game.name", "value": "Spencer Rattler" },
+            { "path": "sections.home.values.injuries.skill_players_listed[0].report_status", "value": "out" },
+            { "path": "sections.home.values.streak.length", "value": 3 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The underdog at +250 is not obviously wrong either: Green Bay has lost 2 straight and its recent scoring defence is shaky, so the data gives no clear reason to depart from the books' number on who wins.",
+          "evidence": [
+            { "path": "markets.moneyline.options[1].best.price", "value": 250 },
+            { "path": "sections.away.values.streak.length", "value": 2 },
+            { "path": "sections.away.values.form.last_3.points_against_per_game", "value": 27.6667 }
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed change of New Orleans' starting quarterback, or Green Bay's price falling inside -200, would make me look at this market again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "NO +6.5",
+      "verdict": "PASS",
+      "price": -112,
+      "book": "betrivers",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The two sides of 6.5 are priced as close to even by the books, so the number already holds what the market knows.",
+          "evidence": [
+            { "path": "markets.spread.options[0].fair_probability", "value": 0.509 },
+            { "path": "markets.spread.options[1].fair_probability", "value": 0.491 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The number has moved from 5.5 when it was first captured to 6.5 now, so the market has already leaned further toward Green Bay for the quarterback situation in New Orleans.",
+          "evidence": [
+            { "path": "markets.spread.context.away_number_first_captured", "value": -5.5 },
+            { "path": "sections.home.values.qb.listed_for_this_game.changed_since_last_game", "value": true }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Green Bay's edge in recent yards per play is real, but it is already in the price, and the starter on both sides is only a projection, so I have no reason in points that 6.5 is wrong.",
+          "evidence": [
+            { "path": "sections.matchup.values.differentials.form_last_5_yards_per_play.diff", "value": -0.8791 },
+            { "path": "sections.home.values.qb.listed_for_this_game.projected", "value": true }
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "The spread moving off 6.5 toward a key number such as 7, or a confirmed quarterback for New Orleans, would change how I see this number.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Over 44.5",
+      "verdict": "PASS",
+      "price": -105,
+      "book": "betrivers",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books split Over and Under 44.5 almost exactly evenly, and the number has moved down from 45.5 since it was first captured, so the market has already taken in the lower scoring.",
+          "evidence": [
+            { "path": "markets.total.options[0].fair_probability", "value": 0.5058 },
+            { "path": "markets.total.context.number_first_captured", "value": 45.5 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Both teams score at a modest rate this season, with New Orleans at 20.3636 points per game and Green Bay at 21.7273, which points toward the lower side but is already in the price.",
+          "evidence": [
+            { "path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 20.3636 },
+            { "path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 21.7273 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Green Bay allowed 27.6667 points per game over its last 3 games, which pushes the other way, and a change of quarterback in New Orleans could move this number, so this is a reason for care and not for a bet.",
+          "evidence": [
+            { "path": "sections.away.values.form.last_3.points_against_per_game", "value": 27.6667 },
+            { "path": "sections.home.values.qb.listed_for_this_game.changed_since_last_game", "value": true }
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed starting quarterback for New Orleans that moves the total off 44.5 would be the fact that could flip this call.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}
