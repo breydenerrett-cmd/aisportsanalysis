@@ -1043,3 +1043,5 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-06T20:05:01.616305Z", "phase": "refresh"}
 {"game_id": "2026_13_PHI_ARI", "observed_utc": "2026-12-06T20:37:56.492386Z", "phase": "t30m"}
 {"game_id": "2026_13_MIA_DEN", "observed_utc": "2026-12-06T20:37:56.492386Z", "phase": "t30m"}
+{"game_id": "2026_13_CAR_MIN", "observed_utc": "2026-12-06T21:09:21.809406Z", "phase": "t30m"}
+{"game_id": "2026_13_BUF_NE", "observed_utc": "2026-12-06T21:09:21.809406Z", "phase": "t30m"}
