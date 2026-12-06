@@ -2,22 +2,22 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 242144,
-   "newest": "2026-12-06T17:27:19Z",
-   "records": 426,
-   "sha256": "4505e14dcc9ed2fbc31c999627a377c9b12f66944e8b99bc881c5e0bab11106a"
+   "bytes": 243309,
+   "newest": "2026-12-06T20:40:43Z",
+   "records": 428,
+   "sha256": "c37063aea5998a60702ae54f081d03c06bdbe477a6a5666721f94c4916119b38"
   },
   "standings_2026.jsonl": {
-   "bytes": 99090,
-   "newest": "2026-12-06T17:27:22Z",
-   "records": 231,
-   "sha256": "e68afad8eff045ddad8872326a8840d9da69001ccc6f3b04ca16f8d6849010c6"
+   "bytes": 100820,
+   "newest": "2026-12-06T20:40:48Z",
+   "records": 235,
+   "sha256": "6efd46356bc3bcb60c5df9e4d8a7e76cb7f95edf8cb780e1740e37676002a09b"
   },
   "team_games_2026.jsonl": {
-   "bytes": 123977,
-   "newest": "2026-12-06T17:27:22Z",
-   "records": 145,
-   "sha256": "808606bc0f2fc3b2fb4917298cc7f7c4938e6f41f849a176aad6cc734f57335a"
+   "bytes": 125682,
+   "newest": "2026-12-06T20:40:47Z",
+   "records": 147,
+   "sha256": "a277978a52f0c2481de8b89ff0705c5d327a7a104a5d131d8f3595ebe57aaa45"
   },
   "teams.jsonl": {
    "bytes": 6440,
@@ -26,8 +26,8 @@
    "sha256": "22183a30ac9a10b2605edf12056f3c4bdbdb4f3f72daf08a0bac3eb8ac3a953f"
   }
  },
- "generated_utc": "2026-12-06T17:27:22Z",
+ "generated_utc": "2026-12-06T20:40:48Z",
  "league": "seriea",
- "refreshed_utc": "2026-12-06T17:27:22Z",
+ "refreshed_utc": "2026-12-06T20:40:48Z",
  "title": "Serie A"
 }
