@@ -50002,3 +50002,4 @@
 {"call_kind": "pregame", "credits": 2, "events": 19, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-06T08:14:34.546595Z", "regions": ["us"], "rows": 208, "sport_key": "soccer_italy_serie_b", "stored": 60}
 {"commence_utc": "2026-12-06T14:00:00Z", "event_id": "0e209951d4b34a31ae134d5b05355525", "kind": "phase", "observed_utc": "2026-12-06T08:14:34.546595Z", "phase": "t6h", "rows": 8, "sport_key": "soccer_russia_premier_league"}
 {"call_kind": "pregame", "credits": 2, "events": 3, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-06T08:14:34.546595Z", "regions": ["eu"], "rows": 24, "sport_key": "soccer_russia_premier_league", "stored": 24}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-06T14:26:30.944772Z", "observed_utc": "2026-12-06T08:26:30.944772Z", "sport_key": "soccer_australia_aleague"}
