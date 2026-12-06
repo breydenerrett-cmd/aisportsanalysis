@@ -26494,3 +26494,5 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-06T04:42:46.781620+00:00", "sport_key": "cricket_odi"}
 {"credits": 2, "days_from": 3, "events": 9, "kind": "poll", "observed_utc": "2026-12-06T04:42:46.781620+00:00", "sport_key": "soccer_greece_super_league"}
 {"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-06T04:42:46.781620+00:00", "sport_key": "soccer_spain_copa_del_rey"}
+{"away_score": 48.0, "away_team": "Brisbane Bullets", "commence_time": "2026-12-06T04:00:00Z", "completed": false, "event_id": "0a71c6047a55cf00d21d4e1efc361d28", "home_score": 49.0, "home_team": "Melbourne United", "kind": "score", "last_update": "2026-12-06T05:06:20Z", "observed_utc": "2026-12-06T05:06:28.295470+00:00", "outcome": "home", "scores": [{"name": "Melbourne United", "score": "49"}, {"name": "Brisbane Bullets", "score": "48"}], "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-06T05:06:28.295470+00:00", "sport_key": "basketball_nbl"}

@@ -49879,3 +49879,8 @@
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T04:42:39.511277Z", "regions": ["us"], "rows": 1, "sport_key": "basketball_wncaab", "stored": 1}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T04:42:39.511277Z", "regions": ["us"], "rows": 10, "sport_key": "soccer_mexico_ligamx", "stored": 10}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T04:53:36.172425Z", "regions": ["us"], "rows": 1, "sport_key": "basketball_nbl", "stored": 1}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-12-06T11:06:23.953005Z", "observed_utc": "2026-12-06T05:06:23.953005Z", "sport_key": "soccer_england_efl_trophy"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-06T11:06:23.953005Z", "observed_utc": "2026-12-06T05:06:23.953005Z", "sport_key": "soccer_saudi_arabia_pro_league"}
+{"commence_utc": "2026-12-06T07:00:00Z", "event_id": "e5393c7990a6b35fda08024eaac72f51", "kind": "phase", "observed_utc": "2026-12-06T05:06:23.953005Z", "phase": "t2h", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"commence_utc": "2026-12-06T07:00:00Z", "event_id": "0816061f0dc3656169e35cd247c66de2", "kind": "phase", "observed_utc": "2026-12-06T05:06:23.953005Z", "phase": "t2h", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"call_kind": "pregame", "credits": 2, "events": 4, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-06T05:06:23.953005Z", "regions": ["us"], "rows": 50, "sport_key": "soccer_japan_j_league", "stored": 50}
