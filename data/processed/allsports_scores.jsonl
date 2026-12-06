@@ -26564,3 +26564,5 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-06T08:59:52.203092+00:00", "sport_key": "cricket_odi"}
 {"credits": 2, "days_from": 3, "events": 9, "kind": "poll", "observed_utc": "2026-12-06T08:59:52.203092+00:00", "sport_key": "soccer_greece_super_league"}
 {"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-06T08:59:52.203092+00:00", "sport_key": "soccer_spain_copa_del_rey"}
+{"away_score": 90.0, "away_team": "Perth Wildcats", "commence_time": "2026-12-06T06:00:00Z", "completed": true, "event_id": "4447aa1a7b2bdbb974b6104e8786cd0a", "home_score": 89.0, "home_team": "Sydney Kings", "kind": "score", "last_update": "2026-12-06T09:15:40Z", "observed_utc": "2026-12-06T09:15:48.629251+00:00", "outcome": "away", "scores": [{"name": "Sydney Kings", "score": "89"}, {"name": "Perth Wildcats", "score": "90"}], "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-06T09:15:48.629251+00:00", "sport_key": "basketball_nbl"}
