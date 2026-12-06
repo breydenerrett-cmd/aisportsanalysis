@@ -49968,3 +49968,9 @@
 {"events": 0, "kind": "peek", "next_check_utc": "2026-12-06T13:12:47.159584Z", "observed_utc": "2026-12-06T07:12:47.159584Z", "sport_key": "soccer_korea_kleague1"}
 {"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T07:12:47.159584Z", "regions": ["us"], "rows": 45, "sport_key": "soccer_japan_j_league", "stored": 19}
 {"call_kind": "inplay", "credits": 1, "events": 35, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T07:12:47.159584Z", "regions": ["us"], "rows": 307, "sport_key": "basketball_ncaab", "stored": 307}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-06T13:26:09.514124Z", "observed_utc": "2026-12-06T07:26:09.514124Z", "sport_key": "aussierules_afl"}
+{"events": 3, "kind": "peek", "next_check_utc": "2026-12-06T13:26:09.514124Z", "observed_utc": "2026-12-06T07:26:09.514124Z", "sport_key": "cricket_big_bash"}
+{"events": 2, "kind": "peek", "next_check_utc": "2026-12-06T13:26:09.514124Z", "observed_utc": "2026-12-06T07:26:09.514124Z", "sport_key": "cricket_test_match"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-06T13:26:09.514124Z", "observed_utc": "2026-12-06T07:26:09.514124Z", "sport_key": "icehockey_liiga"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-06T13:26:09.514124Z", "observed_utc": "2026-12-06T07:26:09.514124Z", "sport_key": "soccer_england_efl_cup"}
+{"call_kind": "inplay", "credits": 1, "events": 7, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T07:26:09.514124Z", "regions": ["us"], "rows": 20, "sport_key": "soccer_australia_aleague", "stored": 4}
