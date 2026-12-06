@@ -1,0 +1,105 @@
+{
+  "summary": "I pass on all three markets. The books have this as a near coin flip: Houston is a small favourite on the moneyline and the spread sits at two points with both sides priced almost evenly. The teams are close on the numbers too. Pittsburgh has the better points allowed and turnover margin this season, Houston scores more per game, and the season margins per game are similar. Houston also won both meetings the data holds, but that is only two games. Pittsburgh lists Mason Rudolph as its projected quarterback, with seven starts for the team in the data, which is a reason for care, and Houston has five players out against two for Pittsburgh without the data saying how much they matter. The total is the odd one. It was first captured at 43.5 and now sits at 36.5, a big drop. That may reflect information the data does not hold, and weather is missing for an outdoor night game, so I cannot judge it. With nothing here that shows a price is wrong, passing is the honest call.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "HOU",
+      "verdict": "PASS",
+      "price": -124,
+      "book": "fanduel",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books' own de-vigged number has Houston only a little better than even, and the season margins per game for the two teams are close, so the price looks about right.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.5455},
+            {"path": "sections.away.values.form.season_to_date.margin_per_game", "value": 3.6364},
+            {"path": "sections.home.values.form.season_to_date.margin_per_game", "value": 3.1818}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Pittsburgh's projected quarterback has seven starts for the team in the data, and the listing is a projection, so there is more uncertainty on the home side than the price can tell us.",
+          "evidence": [
+            {"path": "sections.home.values.qb.listed_for_this_game.name", "value": "Mason Rudolph"},
+            {"path": "sections.home.values.qb.listed_for_this_game.prior_starts_with_team", "value": 7},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed quarterback change or a key player ruled out on the injury report would make me look again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "PIT +2",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "Both sides of the spread are priced almost evenly by the books, and nothing in the data shows the number of 2 is wrong in points.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.502},
+            {"path": "markets.spread.options[1].fair_probability", "value": 0.498}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The number has come in toward a smaller Houston margin since it was first captured, so the market has already moved toward Pittsburgh, and the injury report lists more players out for Houston than for Pittsburgh without telling us who matters.",
+          "evidence": [
+            {"path": "markets.spread.context.away_number_first_captured", "value": -3.0},
+            {"path": "sections.away.values.injuries.totals.out", "value": 5},
+            {"path": "sections.home.values.injuries.totals.out", "value": 2}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "The number moving off 2 to a key number of 3, or a quarterback change, would make me look at the spread again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Under 36.5",
+      "verdict": "PASS",
+      "price": -108,
+      "book": "williamhill_us",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The total has fallen a long way from where it was first captured, which suggests the market knows something the data does not, and weather is missing for an outdoor game, so I cannot judge the move.",
+          "evidence": [
+            {"path": "markets.total.context.number_first_captured", "value": 43.5},
+            {"path": "markets.total.options[0].line", "value": 36.5},
+            {"path": "missing[1].item", "value": "weather"}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Houston scores more per game than Pittsburgh does and also allows more, while Pittsburgh's yards per play are lower, so the scoring figures do not clearly point one way against a number this low.",
+          "evidence": [
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 25.9091},
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 21.9091},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 18.7273},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 22.2727}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A weather forecast showing conditions that suppress scoring, or a quarterback change, would change how I read the total.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}
