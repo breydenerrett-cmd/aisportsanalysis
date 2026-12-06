@@ -49878,3 +49878,4 @@
 {"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T04:42:39.511277Z", "regions": ["us"], "rows": 88, "sport_key": "basketball_nba", "stored": 85}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T04:42:39.511277Z", "regions": ["us"], "rows": 1, "sport_key": "basketball_wncaab", "stored": 1}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T04:42:39.511277Z", "regions": ["us"], "rows": 10, "sport_key": "soccer_mexico_ligamx", "stored": 10}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T04:53:36.172425Z", "regions": ["us"], "rows": 1, "sport_key": "basketball_nbl", "stored": 1}
