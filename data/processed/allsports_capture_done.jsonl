@@ -49906,3 +49906,13 @@
 {"commence_utc": "2026-12-06T11:30:00Z", "event_id": "aab7dc34f6107e4043deb2dafd478f23", "kind": "phase", "observed_utc": "2026-12-06T05:32:27.235397Z", "phase": "t6h", "rows": 8, "sport_key": "soccer_russia_premier_league"}
 {"call_kind": "pregame", "credits": 2, "events": 3, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-06T05:32:27.235397Z", "regions": ["eu"], "rows": 24, "sport_key": "soccer_russia_premier_league", "stored": 24}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T05:32:27.235397Z", "regions": ["us"], "rows": 1, "sport_key": "basketball_nbl", "stored": 1}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-06T10:30:00Z", "observed_utc": "2026-12-06T05:44:25.741307Z", "sport_key": "cricket_odi"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-06T11:44:25.741307Z", "observed_utc": "2026-12-06T05:44:25.741307Z", "sport_key": "soccer_belgium_first_div"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-06T11:44:25.741307Z", "observed_utc": "2026-12-06T05:44:25.741307Z", "sport_key": "soccer_england_league1"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-06T11:44:25.741307Z", "observed_utc": "2026-12-06T05:44:25.741307Z", "sport_key": "soccer_england_league2"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-06T11:44:25.741307Z", "observed_utc": "2026-12-06T05:44:25.741307Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-06T11:44:25.741307Z", "observed_utc": "2026-12-06T05:44:25.741307Z", "sport_key": "soccer_uefa_europa_conference_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-06T11:44:25.741307Z", "observed_utc": "2026-12-06T05:44:25.741307Z", "sport_key": "soccer_uefa_europa_league"}
+{"events": 8, "kind": "peek", "next_check_utc": "2026-12-06T11:44:25.741307Z", "observed_utc": "2026-12-06T05:44:25.741307Z", "sport_key": "soccer_uefa_nations_league"}
+{"commence_utc": "2026-12-06T06:06:00Z", "event_id": "4447aa1a7b2bdbb974b6104e8786cd0a", "kind": "phase", "observed_utc": "2026-12-06T05:44:25.741307Z", "phase": "t30m", "rows": 3, "sport_key": "basketball_nbl"}
+{"call_kind": "pregame", "credits": 3, "events": 2, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-06T05:44:25.741307Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_nbl", "stored": 3}
