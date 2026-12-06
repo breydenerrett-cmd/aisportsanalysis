@@ -51804,3 +51804,15 @@
 {"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 93175, "credits_used_last": 3, "utc": "2026-12-06T21:38:28.636104Z"}
 {"budget_band": "allsports_props", "caller": "allsports_props.t2h", "credits_remaining": 93170, "credits_used_last": 5, "utc": "2026-12-06T21:38:52.757798Z"}
 {"budget_band": "allsports_props", "caller": "allsports_props.t2h", "credits_remaining": 93165, "credits_used_last": 5, "utc": "2026-12-06T21:38:52.757798Z"}
+{"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 93163, "credits_used_last": 0, "utc": "2026-12-06T21:50:45.050952Z"}
+{"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 93163, "credits_used_last": 0, "utc": "2026-12-06T21:50:47.572251Z"}
+{"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 93163, "credits_used_last": 0, "utc": "2026-12-06T21:50:48.007671Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 93159, "credits_used_last": 3, "utc": "2026-12-06T21:51:53.448642Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 93156, "credits_used_last": 3, "utc": "2026-12-06T21:51:53.448642Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 93155, "credits_used_last": 1, "utc": "2026-12-06T21:51:53.448642Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 93154, "credits_used_last": 1, "utc": "2026-12-06T21:51:53.448642Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 93153, "credits_used_last": 1, "utc": "2026-12-06T21:51:53.448642Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 93152, "credits_used_last": 1, "utc": "2026-12-06T21:51:53.448642Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 93151, "credits_used_last": 1, "utc": "2026-12-06T21:51:53.448642Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 93146, "credits_used_last": 5, "utc": "2026-12-06T21:52:10.894973Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 93141, "credits_used_last": 5, "utc": "2026-12-06T21:52:10.894973Z"}
