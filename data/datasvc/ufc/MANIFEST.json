@@ -1,22 +1,22 @@
 {
  "files": {
   "bouts.jsonl": {
-   "bytes": 1476261,
+   "bytes": 1476344,
    "newest": "2026-12-05T18:00Z",
    "records": 1746,
-   "sha256": "32f7d5dc3944576dea44deb1e8d1789f9831edf576d97f002a51ec543f0fd0d7"
+   "sha256": "5d91e203f1b5af2acb43653994bac9c335f7e29e77a37c39970cdb06ad0ab771"
   },
   "events.jsonl": {
-   "bytes": 81023,
+   "bytes": 81011,
    "newest": "2026-12-05T15:00Z",
    "records": 157,
-   "sha256": "c37c45a6bd48925612e6536d4b3a6d5ce18a6e6d91cf6dabc7bbfc54c175eb3b"
+   "sha256": "ff4c1be9ae1140b90852dafb5dc5f2b874e4b0736aa274a64a4f04c488e0bd57"
   },
   "fight_stats.jsonl": {
-   "bytes": 5904387,
+   "bytes": 5921582,
    "newest": "2026-12-05T18:00Z",
-   "records": 3428,
-   "sha256": "b3b7d6b6da0eccf49dea4bb0ad7f992afb0e8cc3dc60bdacf2eab1ff563ffd40"
+   "records": 3438,
+   "sha256": "2182b78d593628c26e91685752e9a450e1832f72241a35ee7ce1729e12dc0281"
   },
   "fighters.jsonl": {
    "bytes": 612155,
@@ -25,10 +25,10 @@
    "sha256": "9824734113561cc3c2c84492f08e1aaf353de5a1183502e507616b9a4fff1a8d"
   },
   "odds.jsonl": {
-   "bytes": 6323284,
-   "newest": "2026-12-05T18:55:40Z",
-   "records": 4129,
-   "sha256": "dd2b4d84b066a0560cd2bc42713ee3cc801006c91d3b4e50820db3a5149ff2c6"
+   "bytes": 6328345,
+   "newest": "2026-12-06T10:31:30Z",
+   "records": 4133,
+   "sha256": "47d6a13946aa7f1b6b989552f017a6028f81c18106a8c3dd5d6cc33bdf0f58d2"
   },
   "ufccom_profiles.jsonl": {
    "bytes": 1263862,
@@ -37,17 +37,17 @@
    "sha256": "f9d7f7ec8aa1bf8e6c6f556c4a324c4546537888cfff4654f15de97323098267"
   }
  },
- "generated_utc": "2026-12-05T18:55:42Z",
+ "generated_utc": "2026-12-06T10:31:31Z",
  "last_run": {
   "bouts": 42,
   "events": 3,
-  "fight_stats": 18,
+  "fight_stats": 28,
   "fighters": 0,
-  "finished_utc": "2026-12-05T18:55:42Z",
+  "finished_utc": "2026-12-06T10:31:31Z",
   "kind": "update",
-  "odds": 28,
+  "odds": 34,
   "profiles": 0,
-  "started_utc": "2026-12-05T18:54:49Z",
+  "started_utc": "2026-12-06T10:30:31Z",
   "stopped": null
  },
  "last_run_errors": 0
