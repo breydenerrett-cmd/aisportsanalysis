@@ -49941,3 +49941,8 @@
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T06:33:39.682203Z", "regions": ["us"], "rows": 12, "sport_key": "soccer_korea_kleague1", "stored": 12}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T06:33:39.682203Z", "regions": ["us"], "rows": 1, "sport_key": "americanfootball_ncaaf_fcs", "stored": 1}
 {"call_kind": "inplay", "credits": 1, "events": 35, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T06:33:39.682203Z", "regions": ["us"], "rows": 311, "sport_key": "basketball_ncaab", "stored": 311}
+{"events": 0, "kind": "peek", "next_check_utc": "2026-12-06T12:46:38.391337Z", "observed_utc": "2026-12-06T06:46:38.391337Z", "sport_key": "americanfootball_ncaaf_fcs"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-06T12:46:38.391337Z", "observed_utc": "2026-12-06T06:46:38.391337Z", "sport_key": "rugbyleague_nrl"}
+{"events": 3, "kind": "peek", "next_check_utc": "2026-12-06T12:46:38.391337Z", "observed_utc": "2026-12-06T06:46:38.391337Z", "sport_key": "rugbyunion_six_nations"}
+{"events": 16, "kind": "peek", "next_check_utc": "2026-12-06T12:46:38.391337Z", "observed_utc": "2026-12-06T06:46:38.391337Z", "sport_key": "soccer_france_coupe_de_france"}
+{"call_kind": "inplay", "credits": 1, "events": 7, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T06:46:38.391337Z", "regions": ["us"], "rows": 19, "sport_key": "soccer_australia_aleague", "stored": 3}
