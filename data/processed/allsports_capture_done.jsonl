@@ -49916,3 +49916,8 @@
 {"events": 8, "kind": "peek", "next_check_utc": "2026-12-06T11:44:25.741307Z", "observed_utc": "2026-12-06T05:44:25.741307Z", "sport_key": "soccer_uefa_nations_league"}
 {"commence_utc": "2026-12-06T06:06:00Z", "event_id": "4447aa1a7b2bdbb974b6104e8786cd0a", "kind": "phase", "observed_utc": "2026-12-06T05:44:25.741307Z", "phase": "t30m", "rows": 3, "sport_key": "basketball_nbl"}
 {"call_kind": "pregame", "credits": 3, "events": 2, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-06T05:44:25.741307Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_nbl", "stored": 3}
+{"events": 0, "kind": "peek", "next_check_utc": "2026-12-06T11:53:55.674682Z", "observed_utc": "2026-12-06T05:53:55.674682Z", "sport_key": "basketball_wncaab"}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T05:53:55.674682Z", "regions": ["us"], "rows": 12, "sport_key": "soccer_korea_kleague1", "stored": 12}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T05:53:55.674682Z", "regions": ["us"], "rows": 3, "sport_key": "americanfootball_ncaaf_fcs", "stored": 3}
+{"call_kind": "inplay", "credits": 1, "events": 35, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T05:53:55.674682Z", "regions": ["us"], "rows": 289, "sport_key": "basketball_ncaab", "stored": 289}
+{"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-06T05:53:55.674682Z", "regions": ["us"], "rows": 8, "sport_key": "icehockey_ahl", "stored": 8}
