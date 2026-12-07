@@ -27104,3 +27104,13 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-07T08:59:18.416412+00:00", "sport_key": "cricket_odi"}
 {"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-07T08:59:18.416412+00:00", "sport_key": "soccer_greece_super_league"}
 {"credits": 2, "days_from": 3, "events": 16, "kind": "poll", "observed_utc": "2026-12-07T08:59:18.416412+00:00", "sport_key": "soccer_netherlands_eredivisie"}
+{"credits": 2, "days_from": 3, "events": 42, "kind": "poll", "observed_utc": "2026-12-07T11:05:20.875810+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 9, "kind": "poll", "observed_utc": "2026-12-07T11:05:20.875810+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-07T11:05:20.875810+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-07T11:05:20.875810+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-07T11:05:20.875810+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-07T11:05:20.875810+00:00", "sport_key": "soccer_korea_kleague1"}
+{"away_score": null, "away_team": "Sri Lanka", "commence_time": "2026-12-13T08:30:00Z", "completed": false, "event_id": "947d073d5dc46aad70cc355322088006", "home_score": null, "home_team": "India", "kind": "score", "last_update": null, "observed_utc": "2026-12-07T11:05:20.875810+00:00", "outcome": null, "scores": null, "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-07T11:05:20.875810+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-07T11:05:20.875810+00:00", "sport_key": "soccer_greece_super_league"}
+{"credits": 2, "days_from": 3, "events": 16, "kind": "poll", "observed_utc": "2026-12-07T11:05:20.875810+00:00", "sport_key": "soccer_netherlands_eredivisie"}
