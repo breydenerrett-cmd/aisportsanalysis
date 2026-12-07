@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 244441,
-   "newest": "2026-12-06T23:44:52Z",
-   "records": 430,
-   "sha256": "1e8dc10df15f7469b86c4c5ee77e25a569a7c559968d999e99c415ff8c22f206"
+   "bytes": 245015,
+   "newest": "2026-12-07T09:18:01Z",
+   "records": 431,
+   "sha256": "99380b67c7c05c796f8e2b7870e7c0452029228a3363200acda974199c91f685"
   },
   "standings_2026.jsonl": {
    "bytes": 101706,
@@ -26,8 +26,8 @@
    "sha256": "22183a30ac9a10b2605edf12056f3c4bdbdb4f3f72daf08a0bac3eb8ac3a953f"
   }
  },
- "generated_utc": "2026-12-07T06:05:25Z",
+ "generated_utc": "2026-12-07T09:18:04Z",
  "league": "seriea",
- "refreshed_utc": "2026-12-07T06:05:25Z",
+ "refreshed_utc": "2026-12-07T09:18:04Z",
  "title": "Serie A"
 }
