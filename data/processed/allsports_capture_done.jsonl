@@ -51140,3 +51140,4 @@
 {"commence_utc": "2026-12-08T11:30:00Z", "event_id": "0da97ff00aab5214a380b8f0b487e59f", "kind": "phase", "observed_utc": "2026-12-07T11:44:43.728634Z", "phase": "t24h", "rows": 13, "sport_key": "soccer_italy_serie_b"}
 {"call_kind": "pregame", "credits": 2, "events": 20, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-07T11:44:43.728634Z", "regions": ["us"], "rows": 210, "sport_key": "soccer_italy_serie_b", "stored": 61}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T11:44:43.728634Z", "regions": ["au"], "rows": 11, "sport_key": "cricket_odi", "stored": 6}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-12-07T17:54:52.643271Z", "observed_utc": "2026-12-07T11:54:52.643271Z", "sport_key": "soccer_england_efl_trophy"}
