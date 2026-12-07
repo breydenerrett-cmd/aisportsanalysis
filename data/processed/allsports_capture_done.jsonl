@@ -51123,3 +51123,5 @@
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-07T16:11:53.264807Z", "observed_utc": "2026-12-07T10:11:53.264807Z", "sport_key": "soccer_france_ligue_one"}
 {"events": 10, "kind": "peek", "next_check_utc": "2026-12-07T16:11:53.264807Z", "observed_utc": "2026-12-07T10:11:53.264807Z", "sport_key": "soccer_japan_j_league"}
 {"events": 8, "kind": "peek", "next_check_utc": "2026-12-07T16:11:53.264807Z", "observed_utc": "2026-12-07T10:11:53.264807Z", "sport_key": "soccer_netherlands_eredivisie"}
+{"events": 5, "kind": "peek", "next_check_utc": "2026-12-07T16:42:46.790333Z", "observed_utc": "2026-12-07T10:42:46.790333Z", "sport_key": "icehockey_sweden_allsvenskan"}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-07T16:42:46.790333Z", "observed_utc": "2026-12-07T10:42:46.790333Z", "sport_key": "soccer_mexico_ligamx"}
