@@ -1,0 +1,136 @@
+{
+  "summary": "This looks like a game the market has priced about right, so I pass on all three markets. Seattle is the stronger side on defense: it allows 17.7273 points per game and 4.1026 yards per play this season, while Dallas allows 29.25 points and 6.1385 yards per play. Dallas has the better offense, scoring 31.25 points per game to Seattle's 21.8182. Those two facts pull against each other, and the books' fair number for Seattle at the spread of 6 is 0.5075, which is as close to even as it gets, on a number that is also one touchdown. Seattle at -265 is a price I will not back, and Dallas at +231 pays slightly less than the books' own fair number of 0.2982 calls for. On the total of 51.5, Seattle's recent games have been low scoring and Dallas's high scoring, and the number has moved up from 50.5. We cannot see weather for an outdoor night game, both quarterbacks are only projected, and Dallas has five players out, including tight end Jake Ferguson and two receivers, though the report does not tell us how much that matters.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "DAL",
+      "verdict": "PASS",
+      "price": 231,
+      "book": "draftkings",
+      "fair_estimate": 0.29,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "Seattle is the favourite by a wide margin, but its best price is -265, which is past the -200 limit for any bet, so there is nothing to take on that side.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].best.price", "value": -265},
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.7018}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Dallas at +231 implies a probability of 0.3021, a little above the books' own fair number of 0.2982, so the underdog price is not generous enough to take on what we have.",
+          "evidence": [
+            {"path": "markets.moneyline.options[1].best.price", "value": 231},
+            {"path": "markets.moneyline.options[1].fair_probability", "value": 0.2982}
+          ],
+          "derived": [
+            {
+              "value": 0.3021,
+              "unit": "probability",
+              "op": "implied_probability",
+              "inputs": ["markets.moneyline.options[1].best.price"],
+              "note": "Chance implied by Dallas at +231"
+            }
+          ]
+        },
+        {
+          "claim": "Seattle's defense is the clear strength on the season, but Dallas scores far more per game, so the data does not show a reason the favourite price is wrong.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 17.7273},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 29.25},
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 31.25}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": 245,
+      "what_would_change_it": "Dallas at +245 or better would be worth taking by our estimate, as would word that Seattle's projected quarterback will not start.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "SEA -6",
+      "verdict": "PASS",
+      "price": -109,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books' fair number for Seattle at -6 is almost exactly even, and the number has not moved since it was first captured, so the market has not shifted toward either side.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5075},
+            {"path": "markets.spread.context.away_number_first_captured", "value": 6.0}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Seattle's defense (4.1026 yards per play allowed) is much better than Dallas's (6.1385), but Dallas scores 31.25 points per game against Seattle's 21.8182, so the team strengths point both ways and give no reason the number is wrong by points.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.yards_per_play_allowed.value", "value": 4.1026},
+            {"path": "sections.away.values.form.season_to_date.yards_per_play_allowed.value", "value": 6.1385},
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 31.25},
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 21.8182}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Six is one of the scoring key numbers (a touchdown), so laying or taking 6 is a choice about one specific margin, and nothing here argues for it. Dallas also travels west with 11 days since its last game against Seattle's 8, which is a small point either way that we do not try to price.",
+          "evidence": [
+            {"path": "sections.reference.values.key_numbers[1]", "value": 6},
+            {"path": "sections.away.values.rest.days_since_last_game", "value": 11},
+            {"path": "sections.home.values.rest.days_since_last_game", "value": 8}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A move of the number off 6, or a quarterback change on either side, would make us look at the spread again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Over 51.5",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The two teams' recent scoring points in opposite directions: Dallas has scored 37.2 points per game over its last 5 games, Seattle only 18.4. Together they look like the 51.5 line already holds, with no clear lean either way.",
+          "evidence": [
+            {"path": "sections.away.values.form.last_5.points_for_per_game", "value": 37.2},
+            {"path": "sections.home.values.form.last_5.points_for_per_game", "value": 18.4},
+            {"path": "markets.total.options[0].line", "value": 51.5}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The number has moved up from where it was first captured, and the books' fair split between Over and Under is essentially even.",
+          "evidence": [
+            {"path": "markets.total.context.number_first_captured", "value": 50.5},
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5001}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "We cannot see weather for an outdoor night game, and weather matters for a total, so we stay out.",
+          "evidence": [
+            {"path": "missing[1].item", "value": "weather"},
+            {"path": "sections.schedule.values.venue.roof", "value": "outdoors"}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A weather forecast showing strong wind or cold, or a quarterback change on either side, would change how we read this total.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

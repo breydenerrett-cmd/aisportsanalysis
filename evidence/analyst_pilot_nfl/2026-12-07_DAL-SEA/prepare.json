@@ -1,0 +1,23 @@
+{
+  "sport": "nfl",
+  "game_id": "2026_13_DAL_SEA",
+  "date": "2026-12-07",
+  "away": "DAL",
+  "home": "SEA",
+  "kickoff_utc": "2026-12-08T01:15:00Z",
+  "built_at": "2026-12-07T21:40:36Z",
+  "packet_hash": "e834bc00357aa1b10f1aeef5d4716c20779f9da362c955f41b406229ffc8815a",
+  "prompt_version": "analyst_prompt_nfl_v1",
+  "prompt_hash": "8b80fc0cc2622da7497bed03b851d3934b8d687a6ca9c5a17d3eeb2d1c56ea7b",
+  "token_estimate": 9962,
+  "model": "claude-sonnet-5-5",
+  "slots": [
+    "moneyline",
+    "spread",
+    "total"
+  ],
+  "missing_items": 2,
+  "rehearsal": false,
+  "mode": "session_assisted",
+  "packet_source": "nfl_store+odds_multibook"
+}
