@@ -14,10 +14,10 @@
    "sha256": "acb5a082a5001c16bc96cf3bd9dbceb98bf54c60f6549646a916211521894122"
   },
   "team_games_2026.jsonl": {
-   "bytes": 99690,
-   "newest": "2026-12-06T20:40:41Z",
-   "records": 116,
-   "sha256": "147fd1c289ff6c507819e9da85320caede9b0ac51253638be382653beb6cb79c"
+   "bytes": 100548,
+   "newest": "2026-12-07T15:58:51Z",
+   "records": 117,
+   "sha256": "08f0e16101a45a0216ca0abe0ebee6737a2562cc7f7f00857cda3eae884bf940"
   },
   "teams.jsonl": {
    "bytes": 6240,
@@ -26,8 +26,8 @@
    "sha256": "36e121c2bf9112cd7479db3b823207256c0f36f95e2440b85afe3511f67dbc5d"
   }
  },
- "generated_utc": "2026-12-07T12:26:08Z",
+ "generated_utc": "2026-12-07T15:58:52Z",
  "league": "bundesliga",
- "refreshed_utc": "2026-12-07T12:26:08Z",
+ "refreshed_utc": "2026-12-07T15:58:52Z",
  "title": "Bundesliga"
 }
