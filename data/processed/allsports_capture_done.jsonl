@@ -51150,3 +51150,4 @@
 {"events": 49, "kind": "peek", "next_check_utc": "2026-12-07T18:23:23.901756Z", "observed_utc": "2026-12-07T12:23:23.901756Z", "sport_key": "americanfootball_ncaaf"}
 {"events": 6, "kind": "peek", "next_check_utc": "2026-12-07T18:23:23.901756Z", "observed_utc": "2026-12-07T12:23:23.901756Z", "sport_key": "soccer_switzerland_superleague"}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T12:23:23.901756Z", "regions": ["au"], "rows": 11, "sport_key": "cricket_odi", "stored": 5}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T12:58:35.167262Z", "regions": ["au"], "rows": 11, "sport_key": "cricket_odi", "stored": 5}
