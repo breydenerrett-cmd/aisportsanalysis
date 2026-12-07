@@ -51081,3 +51081,5 @@
 {"commence_utc": "2026-12-07T11:30:00Z", "event_id": "9e7f936139e62bddb14a0d83ff11daa3", "kind": "phase", "observed_utc": "2026-12-07T05:30:31.932282Z", "phase": "t6h", "rows": 11, "sport_key": "cricket_odi"}
 {"call_kind": "pregame", "credits": 1, "events": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T05:30:31.932282Z", "regions": ["au"], "rows": 12, "sport_key": "cricket_odi", "stored": 11}
 {"events": 11, "kind": "peek", "next_check_utc": "2026-12-07T11:46:43.951111Z", "observed_utc": "2026-12-07T05:46:43.951111Z", "sport_key": "soccer_england_efl_trophy"}
+{"events": 49, "kind": "peek", "next_check_utc": "2026-12-07T12:21:36.311099Z", "observed_utc": "2026-12-07T06:21:36.311099Z", "sport_key": "americanfootball_ncaaf"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-07T12:21:36.311099Z", "observed_utc": "2026-12-07T06:21:36.311099Z", "sport_key": "soccer_switzerland_superleague"}
