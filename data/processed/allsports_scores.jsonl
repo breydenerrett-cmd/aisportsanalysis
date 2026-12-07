@@ -27138,3 +27138,14 @@
 {"credits": 2, "days_from": 3, "events": 24, "kind": "poll", "observed_utc": "2026-12-07T16:27:08.357481+00:00", "sport_key": "soccer_spain_segunda_division"}
 {"away_score": 1.0, "away_team": "Al-Kholood", "commence_time": "2026-12-07T13:40:00Z", "completed": true, "event_id": "d84bf17ca31482b6b20feaa5aa30a394", "home_score": 1.0, "home_team": "Abha Club", "kind": "score", "last_update": "2026-12-07T17:07:32Z", "observed_utc": "2026-12-07T17:07:48.697108+00:00", "outcome": "draw", "scores": [{"name": "Abha Club", "score": "1"}, {"name": "Al-Kholood", "score": "1"}], "sport_key": "soccer_saudi_arabia_pro_league"}
 {"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-07T17:07:48.697108+00:00", "sport_key": "soccer_saudi_arabia_pro_league"}
+{"credits": 2, "days_from": 3, "events": 42, "kind": "poll", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 9, "kind": "poll", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "sport_key": "soccer_korea_kleague1"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "sport_key": "icehockey_liiga"}
+{"away_score": null, "away_team": "IPK", "commence_time": "2026-12-10T16:30:00Z", "completed": false, "event_id": "52b7336a6c1e15684b8b22bb53dc124f", "home_score": null, "home_team": "Hermes", "kind": "score", "last_update": null, "observed_utc": "2026-12-07T17:36:33.386757+00:00", "outcome": null, "scores": null, "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "sport_key": "cricket_odi"}
+{"away_score": 1.0, "away_team": "Atromitos Athens", "commence_time": "2026-12-07T17:02:00Z", "completed": false, "event_id": "3462be3b074af1dfbf0e92b6ff4bb411", "home_score": 0.0, "home_team": "Panetolikos Agrinio", "kind": "score", "last_update": "2026-12-07T17:36:37Z", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "outcome": "away", "scores": [{"name": "Panetolikos Agrinio", "score": "0"}, {"name": "Atromitos Athens", "score": "1"}], "sport_key": "soccer_greece_super_league"}
+{"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "sport_key": "soccer_greece_super_league"}
+{"credits": 2, "days_from": 3, "events": 16, "kind": "poll", "observed_utc": "2026-12-07T17:36:33.386757+00:00", "sport_key": "soccer_netherlands_eredivisie"}
