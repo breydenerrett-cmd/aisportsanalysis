@@ -51069,3 +51069,10 @@
 {"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T03:29:02.526108Z", "regions": ["us"], "rows": 0, "sport_key": "icehockey_ahl", "stored": 0}
 {"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T03:29:02.526108Z", "regions": ["us"], "rows": 10, "sport_key": "icehockey_pwhl", "stored": 2}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T03:29:02.526108Z", "regions": ["us"], "rows": 4, "sport_key": "soccer_mexico_ligamx", "stored": 4}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-07T10:04:37.938909Z", "observed_utc": "2026-12-07T04:04:37.938909Z", "sport_key": "icehockey_ahl"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-07T10:04:37.938909Z", "observed_utc": "2026-12-07T04:04:37.938909Z", "sport_key": "icehockey_pwhl"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-07T10:04:37.938909Z", "observed_utc": "2026-12-07T04:04:37.938909Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-07T10:04:37.938909Z", "observed_utc": "2026-12-07T04:04:37.938909Z", "sport_key": "soccer_japan_j_league"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-07T10:04:37.938909Z", "observed_utc": "2026-12-07T04:04:37.938909Z", "sport_key": "soccer_netherlands_eredivisie"}
+{"call_kind": "inplay", "credits": 1, "events": 7, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T04:04:37.938909Z", "regions": ["us"], "rows": 63, "sport_key": "basketball_nba", "stored": 44}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T04:04:37.938909Z", "regions": ["us"], "rows": 4, "sport_key": "soccer_mexico_ligamx", "stored": 4}
