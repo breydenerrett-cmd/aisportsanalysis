@@ -51192,3 +51192,7 @@
 {"commence_utc": "2026-12-08T14:00:00Z", "event_id": "ba59a38c920baa3a944056d346f645ba", "kind": "phase", "observed_utc": "2026-12-07T14:06:18.691466Z", "phase": "t24h", "rows": 13, "sport_key": "soccer_italy_serie_b"}
 {"call_kind": "pregame", "credits": 2, "events": 20, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-07T14:06:18.691466Z", "regions": ["us"], "rows": 210, "sport_key": "soccer_italy_serie_b", "stored": 61}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T14:06:18.691466Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_odi", "stored": 5}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-07T20:23:23.470797Z", "observed_utc": "2026-12-07T14:23:23.470797Z", "sport_key": "basketball_nbl"}
+{"events": 2, "kind": "peek", "next_check_utc": "2026-12-07T20:23:23.470797Z", "observed_utc": "2026-12-07T14:23:23.470797Z", "sport_key": "soccer_usa_mls"}
+{"commence_utc": "2026-12-07T20:15:00Z", "event_id": "87f25622dfe85003e75251c017542c00", "kind": "phase", "observed_utc": "2026-12-07T14:23:23.470797Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_portugal_primeira_liga"}
+{"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-07T14:23:23.470797Z", "regions": ["us"], "rows": 81, "sport_key": "soccer_portugal_primeira_liga", "stored": 15}
