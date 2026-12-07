@@ -51175,3 +51175,12 @@
 {"commence_utc": "2026-12-08T00:00:00Z", "event_id": "5db4e918fdf083b3564f567f83acd3fe", "kind": "phase", "observed_utc": "2026-12-07T13:44:20.290180Z", "phase": "t24h", "rows": 2, "sport_key": "basketball_wncaab"}
 {"commence_utc": "2026-12-08T00:00:00Z", "event_id": "8909768d061eeef94881593f5a86700b", "kind": "phase", "observed_utc": "2026-12-07T13:44:20.290180Z", "phase": "t24h", "rows": 4, "sport_key": "basketball_wncaab"}
 {"call_kind": "pregame", "credits": 3, "events": 2, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-07T13:44:20.290180Z", "regions": ["us"], "rows": 6, "sport_key": "basketball_wncaab", "stored": 6}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-07T19:54:09.013404Z", "observed_utc": "2026-12-07T13:54:09.013404Z", "sport_key": "aussierules_afl"}
+{"events": 2, "kind": "peek", "next_check_utc": "2026-12-07T19:54:09.013404Z", "observed_utc": "2026-12-07T13:54:09.013404Z", "sport_key": "cricket_test_match"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-07T15:30:00Z", "observed_utc": "2026-12-07T13:54:09.013404Z", "sport_key": "icehockey_liiga"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-07T19:54:09.013404Z", "observed_utc": "2026-12-07T13:54:09.013404Z", "sport_key": "soccer_england_efl_cup"}
+{"commence_utc": "2026-12-07T19:45:00Z", "event_id": "7423a13fd5f7c8cd199463dafd5a6074", "kind": "phase", "observed_utc": "2026-12-07T13:54:09.013404Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_france_ligue_two"}
+{"call_kind": "pregame", "credits": 2, "events": 8, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-07T13:54:09.013404Z", "regions": ["us"], "rows": 98, "sport_key": "soccer_france_ligue_two", "stored": 15}
+{"commence_utc": "2026-12-07T19:45:00Z", "event_id": "e14f8c52d44db0f33abb0c108145fb09", "kind": "phase", "observed_utc": "2026-12-07T13:54:09.013404Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_italy_serie_a"}
+{"call_kind": "pregame", "credits": 2, "events": 22, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-07T13:54:09.013404Z", "regions": ["us"], "rows": 239, "sport_key": "soccer_italy_serie_a", "stored": 36}
+{"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-07T13:54:09.013404Z", "regions": ["eu"], "rows": 126, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 14}
