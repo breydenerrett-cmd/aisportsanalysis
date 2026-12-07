@@ -7596,3 +7596,4 @@
 {"events": 15, "kind": "peek", "next_check_utc": "2026-12-07T04:44:02.154458Z", "observed_utc": "2026-12-07T01:44:02.154458Z", "sport_key": "americanfootball_nfl"}
 {"commence_utc": "2026-12-07T02:10:00Z", "event_id": "c7bd9abc529347daa96b4268f0fa8c77", "kind": "phase", "observed_utc": "2026-12-07T01:44:02.154458Z", "phase": "t30m", "rows": 874, "sport_key": "basketball_nba", "status": "done"}
 {"books": 9, "credits": 5, "event_id": "c7bd9abc529347daa96b4268f0fa8c77", "family": "NBA", "kind": "call", "markets": ["player_points", "player_rebounds", "player_assists", "player_threes", "player_points_rebounds_assists"], "observed_utc": "2026-12-07T01:44:02.154458Z", "phase": "t30m", "regions": ["us"], "remaining": 92824, "sport_key": "basketball_nba", "stored": 874}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-07T05:38:31.670235Z", "observed_utc": "2026-12-07T02:38:31.670235Z", "sport_key": "basketball_nba"}
