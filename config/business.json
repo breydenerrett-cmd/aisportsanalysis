@@ -131,10 +131,10 @@
     "Thin content: MLB has had no counted pick since 2026-09-26 (fills only, 2 to 4 postseason games a day); NFL has published 11 picks on 4 dates, 1 since 2026-09-21; UFC is ungraded. After the World Series (about Nov 1) only NFL remains. Gates are not being loosened to fill the card; what is sold is the nightly card with labelled fills, the price view and the public record."
   ],
   "today": [
-    "2026-12-08 (8:30 am PT run): NFL 12-07 DAL at SEA brief graded; sample brief now DAL at SEA. No MLB or NFL games today.",
-    "CI green (2:15 pm PT 12-07 push); deploy-prod green, last 11:06 am PT 12-07. Daily-loop still red.",
-    "Production: /health 200; memory 614 MB of 850, peak 838 MB; one restart with no deploy (3:52 pm PT 12-07).",
-    "Site odds 21.6 h old (no deploy-prod run since 11:06 am PT 12-07); capture last succeeded 253 min ago.",
+    "2026-12-08 (1:30 pm PT run): nothing new to grade (NFL 12-07 DAL at SEA already graded; no MLB published). No MLB or NFL games today.",
+    "CI green (9:15 am PT 12-08 push); deploy-prod green, last 11:06 am PT 12-07. Daily-loop still red; a run is in progress now.",
+    "Production: /health 200; memory 638 MB of 850, peak 842 MB; same process since 3:52 pm PT 12-07.",
+    "Site odds 26.6 h old (no deploy-prod run since 11:06 am PT 12-07); capture last succeeded 553 min ago.",
     "Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at."
   ],
   "next_customer_action": "Batch 1 goes out in five small groups, best fit first; group 1 is written and waiting. Log sends and replies with scripts/outreach_batch.py (exact words stay in a private local file). Grant tester spots only to people who bet these sports, will use it and will give feedback (docs/sales/DISCOVERY_GUIDE.md). After five real conversations: stop and synthesise before changing the product.",
