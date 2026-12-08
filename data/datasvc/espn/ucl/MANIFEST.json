@@ -2,22 +2,22 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 228159,
-   "newest": "2026-12-08T12:27:03Z",
-   "records": 404,
-   "sha256": "eddecf5a651717663b12e30e0b697cd6d8b731fe6226d7378130f7e2f3235e77"
+   "bytes": 235039,
+   "newest": "2026-12-08T23:49:47Z",
+   "records": 416,
+   "sha256": "174f2df3837e929567df57101a3a3945b00c7a203be669be978501b757d4ae3c"
   },
   "standings_2026.jsonl": {
-   "bytes": 116408,
-   "newest": "2026-11-26T00:32:05Z",
-   "records": 266,
-   "sha256": "72802202d568618d95ce73251ed2b1d2c32c5c688f8efb8c11d6819398ffae34"
+   "bytes": 130445,
+   "newest": "2026-12-08T23:49:52Z",
+   "records": 298,
+   "sha256": "7c1c505b18a217e858bc315fa8377fc02e1e685dbef8723e1140aae479469af6"
   },
   "team_games_2026.jsonl": {
-   "bytes": 94524,
-   "newest": "2026-11-26T00:32:04Z",
-   "records": 111,
-   "sha256": "77a9dc66888cda818f2f9f34f60047b29ab24aa22c63a7334f2b8fb6c7813e77"
+   "bytes": 109853,
+   "newest": "2026-12-08T23:49:51Z",
+   "records": 129,
+   "sha256": "7874d2f049bc5aad3906451f9752df98b12b819653db4df2047128017a50a5c0"
   },
   "teams.jsonl": {
    "bytes": 12310,
@@ -26,8 +26,8 @@
    "sha256": "54ed546f3d23c7dc4f0fc708dfbab22e517d69558269031c016e2081bd1957e6"
   }
  },
- "generated_utc": "2026-12-08T12:27:05Z",
+ "generated_utc": "2026-12-08T23:49:52Z",
  "league": "ucl",
- "refreshed_utc": "2026-12-08T12:27:05Z",
+ "refreshed_utc": "2026-12-08T23:49:52Z",
  "title": "UEFA Champions League"
 }
