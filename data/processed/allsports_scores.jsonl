@@ -27628,3 +27628,4 @@
 {"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-09T11:04:50.922657+00:00", "sport_key": "soccer_netherlands_eredivisie"}
 {"away_score": 94.0, "away_team": "Adelaide 36ers", "commence_time": "2026-12-09T08:36:00Z", "completed": true, "event_id": "994841302ef041e3412378ba0361a5dc", "home_score": 105.0, "home_team": "Cairns Taipans", "kind": "score", "last_update": "2026-12-09T11:51:26Z", "observed_utc": "2026-12-09T11:51:45.695374+00:00", "outcome": "home", "scores": [{"name": "Cairns Taipans", "score": "105"}, {"name": "Adelaide 36ers", "score": "94"}], "sport_key": "basketball_nbl"}
 {"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-09T11:51:45.695374+00:00", "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-09T12:36:57.528773+00:00", "sport_key": "cricket_test_match"}
