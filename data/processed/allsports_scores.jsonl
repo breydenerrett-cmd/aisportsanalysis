@@ -27618,3 +27618,11 @@
 {"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-09T09:40:48.499866+00:00", "sport_key": "basketball_nbl"}
 {"away_score": null, "away_team": "New Zealand", "commence_time": "2026-12-10T02:20:00Z", "completed": false, "event_id": "0cf97f0a7cee8ef568157562c5e8eb77", "home_score": null, "home_team": "Australia", "kind": "score", "last_update": null, "observed_utc": "2026-12-09T10:26:03.601799+00:00", "outcome": null, "scores": null, "sport_key": "cricket_test_match"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-09T10:26:03.601799+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-09T11:04:50.922657+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 45, "kind": "poll", "observed_utc": "2026-12-09T11:04:50.922657+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-09T11:04:50.922657+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-09T11:04:50.922657+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-09T11:04:50.922657+00:00", "sport_key": "cricket_odi"}
+{"away_score": 1.0, "away_team": "Gwangju FC", "commence_time": "2026-12-09T10:00:00Z", "completed": false, "event_id": "6b005c6f652c952cf103cebe389a3de4", "home_score": 1.0, "home_team": "Seoul E-Land FC", "kind": "score", "last_update": "2026-12-09T11:04:40Z", "observed_utc": "2026-12-09T11:04:50.922657+00:00", "outcome": "draw", "scores": [{"name": "Seoul E-Land FC", "score": "1"}, {"name": "Gwangju FC", "score": "1"}], "sport_key": "soccer_korea_kleague1"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-09T11:04:50.922657+00:00", "sport_key": "soccer_korea_kleague1"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-09T11:04:50.922657+00:00", "sport_key": "soccer_netherlands_eredivisie"}
