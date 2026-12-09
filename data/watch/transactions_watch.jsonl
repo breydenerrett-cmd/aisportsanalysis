@@ -9449,3 +9449,35 @@
 {"fetched_utc": "2026-12-09T17:06:43.656782+00:00", "game_date": "2026-12-09", "poll": true}
 {"fetched_utc": "2026-12-09T18:04:57.085500+00:00", "game_date": "2026-12-09", "poll": true}
 {"fetched_utc": "2026-12-09T19:01:02.949711+00:00", "game_date": "2026-12-09", "poll": true}
+{"fetched_utc": "2026-12-09T20:06:25.359827+00:00", "game_date": "2026-12-09", "poll": true}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Zach Messinger", "player_id": 684725, "team": "COL", "transaction_id": 952227}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Casey Yamauchi", "player_id": 671748, "team": "COL", "transaction_id": 952228}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Oscar Rayo", "player_id": 699325, "team": "COL", "transaction_id": 952229}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Christian Olivo", "player_id": 700840, "team": "COL", "transaction_id": 952230}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Michael Perez", "player_id": 805872, "team": "LAA", "transaction_id": 952235}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Daniel Keaney", "player_id": 806640, "team": "LAA", "transaction_id": 952236}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Carlos P\u00e9rez", "player_id": 542208, "team": "OAK", "transaction_id": 952239}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Gleiner Diaz", "player_id": 699695, "team": "OAK", "transaction_id": 952240}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Anfernny Reyes", "player_id": 703102, "team": "OAK", "transaction_id": 952241}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Tucker Toman", "player_id": 702283, "team": "KC", "transaction_id": 952245}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Jesus Hernandez", "player_id": 698929, "team": "KC", "transaction_id": 952246}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Marques Johnson", "player_id": 688730, "team": "NYM", "transaction_id": 952249}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Jose Gonzalez", "player_id": 806919, "team": "NYM", "transaction_id": 952250}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Tommy McCollum", "player_id": 695294, "team": "NYM", "transaction_id": 952251}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Aaron Shortridge", "player_id": 663336, "team": "NYM", "transaction_id": 952252}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Mark Coley II", "player_id": 696501, "team": "NYM", "transaction_id": 952253}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Danis Correa", "player_id": 672550, "team": "CIN", "transaction_id": 952259}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Tyler Whitaker", "player_id": 696264, "team": "CIN", "transaction_id": 952260}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Jack Hurley", "player_id": 694815, "team": "CIN", "transaction_id": 952261}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Tyler Owens", "player_id": 687074, "team": "SEA", "transaction_id": 952265}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "E.J. Exposito", "player_id": 802991, "team": "SEA", "transaction_id": 952266}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Ryan Ramsey", "player_id": 687547, "team": "SEA", "transaction_id": 952267}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Andy Garriola", "player_id": 696513, "team": "SEA", "transaction_id": 952268}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Jonas Uzcategui", "player_id": 801387, "team": "WSH", "transaction_id": 952273}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "David Bracho", "player_id": 803425, "team": "WSH", "transaction_id": 952274}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "LJ McDonough", "player_id": 690229, "team": "WSH", "transaction_id": 952275}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Matt Pushard", "player_id": 690155, "team": "MIN", "transaction_id": 952279}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Kelly Austin", "player_id": 675502, "team": "MIN", "transaction_id": 952280}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Kyle Luckham", "player_id": 680734, "team": "MIN", "transaction_id": 952281}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Trent Sellers", "player_id": 815587, "team": "MIN", "transaction_id": 952282}
+{"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T20:06:25.359827+00:00", "player": "Chris Meyers", "player_id": 680273, "team": "MIN", "transaction_id": 952283}
