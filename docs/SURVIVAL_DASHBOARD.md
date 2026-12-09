@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-12-08 21:40Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-09 16:41Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-38** |
+| Days until 2026-10-31 | **-39** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,9 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-08 (1:30 pm PT run): nothing new to grade (NFL 12-07 DAL at SEA already graded; no MLB published). No MLB or NFL games today.
-- CI green (9:15 am PT 12-08 push); deploy-prod green, last 11:06 am PT 12-07. Daily-loop still red; a run is in progress now.
-- Production: /health 200; memory 638 MB of 850, peak 842 MB; same process since 3:52 pm PT 12-07.
-- Site odds 26.6 h old (no deploy-prod run since 11:06 am PT 12-07); capture last succeeded 553 min ago.
+- 2026-12-09 (8:30 am PT run): nothing new to grade (NFL 12-07 DAL at SEA already graded; no MLB published). No MLB or NFL games today.
+- CI green (3:16 pm PT 12-08 push). deploy-prod ran green at 8:05 am PT 12-09, first since 11:06 am PT 12-07.
+- Production: /health 200; memory 559 MB of 850, peak 817 MB; restarted 8:07 am PT by that deploy.
+- Site odds 0.6 h old; capture last succeeded 35 min ago. Daily-loop still red: MLB offseason, its freshness check finds no MLB prices for the day.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
