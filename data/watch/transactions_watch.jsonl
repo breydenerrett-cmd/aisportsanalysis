@@ -9512,3 +9512,4 @@
 {"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T21:06:37.367493+00:00", "player": "Walin Castillo", "player_id": 801384, "team": "MIL", "transaction_id": 952344}
 {"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T21:06:37.367493+00:00", "player": "Connor Fenlong", "player_id": 689181, "team": "MIL", "transaction_id": 952345}
 {"category": "other", "date": "2026-12-09", "first_seen_utc": "2026-12-09T21:06:37.367493+00:00", "player": "Brock Jones", "player_id": 677342, "team": "MIL", "transaction_id": 952346}
+{"fetched_utc": "2026-12-09T22:07:27.720374+00:00", "game_date": "2026-12-09", "poll": true}
