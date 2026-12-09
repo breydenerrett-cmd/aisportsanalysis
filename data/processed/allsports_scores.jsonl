@@ -27642,3 +27642,9 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-09T13:25:57.330210+00:00", "sport_key": "soccer_korea_kleague1"}
 {"credits": 2, "days_from": 3, "events": 11, "kind": "poll", "observed_utc": "2026-12-09T13:25:57.330210+00:00", "sport_key": "soccer_netherlands_eredivisie"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-09T14:56:15.132336+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-09T16:05:07.661393+00:00", "sport_key": "icehockey_ahl"}
+{"away_score": null, "away_team": "Mikaela Mayer", "commence_time": "2026-12-24T22:00:00Z", "completed": false, "event_id": "8e2c8bc9dbc6a4f3e541613cd8826d09", "home_score": null, "home_team": "Chantelle Cameron", "kind": "score", "last_update": null, "observed_utc": "2026-12-09T16:05:07.661393+00:00", "outcome": null, "scores": null, "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 47, "kind": "poll", "observed_utc": "2026-12-09T16:05:07.661393+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-09T16:05:07.661393+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-09T16:05:07.661393+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-09T16:05:07.661393+00:00", "sport_key": "cricket_odi"}
