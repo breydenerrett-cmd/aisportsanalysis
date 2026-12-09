@@ -1,6 +1,6 @@
 # LineHound survival dashboard
 
-Generated 2026-12-09 16:41Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-09 21:40Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
@@ -151,9 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-09 (8:30 am PT run): nothing new to grade (NFL 12-07 DAL at SEA already graded; no MLB published). No MLB or NFL games today.
-- CI green (3:16 pm PT 12-08 push). deploy-prod ran green at 8:05 am PT 12-09, first since 11:06 am PT 12-07.
-- Production: /health 200; memory 559 MB of 850, peak 817 MB; restarted 8:07 am PT by that deploy.
-- Site odds 0.6 h old; capture last succeeded 35 min ago. Daily-loop still red: MLB offseason, its freshness check finds no MLB prices for the day.
+- 2026-12-09 (1:30 pm PT run): nothing new to grade (no MLB published 12-08; NFL 12-07 DAL at SEA already graded). No MLB or NFL games today.
+- CI green (9:15 am PT 12-09 push). deploy-prod green hourly; latest 1:09 pm PT 12-09.
+- Production: /health 200; memory 578 MB of 850, peak 833 MB; restarted 1:11 pm PT by that deploy.
+- Site odds 0.5 h old; capture last succeeded 31 min ago. Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
