@@ -27641,3 +27641,4 @@
 {"away_score": 1.0, "away_team": "Gwangju FC", "commence_time": "2026-12-09T10:00:00Z", "completed": true, "event_id": "6b005c6f652c952cf103cebe389a3de4", "home_score": 1.0, "home_team": "Seoul E-Land FC", "kind": "score", "last_update": "2026-12-09T13:25:54Z", "observed_utc": "2026-12-09T13:25:57.330210+00:00", "outcome": "draw", "scores": [{"name": "Seoul E-Land FC", "score": "1"}, {"name": "Gwangju FC", "score": "1"}], "sport_key": "soccer_korea_kleague1"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-09T13:25:57.330210+00:00", "sport_key": "soccer_korea_kleague1"}
 {"credits": 2, "days_from": 3, "events": 11, "kind": "poll", "observed_utc": "2026-12-09T13:25:57.330210+00:00", "sport_key": "soccer_netherlands_eredivisie"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-09T14:56:15.132336+00:00", "sport_key": "cricket_test_match"}
