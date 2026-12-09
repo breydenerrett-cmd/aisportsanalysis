@@ -51991,3 +51991,4 @@
 {"commence_utc": "2026-12-09T08:30:00Z", "event_id": "994841302ef041e3412378ba0361a5dc", "kind": "phase", "observed_utc": "2026-12-09T06:38:43.314887Z", "phase": "t2h", "rows": 3, "sport_key": "basketball_nbl"}
 {"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-09T06:38:43.314887Z", "regions": ["us"], "rows": 12, "sport_key": "basketball_nbl", "stored": 6}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-09T06:38:43.314887Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 5}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-09T07:22:48.786152Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 5}
