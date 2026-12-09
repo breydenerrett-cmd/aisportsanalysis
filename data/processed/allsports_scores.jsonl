@@ -27656,3 +27656,8 @@
 {"away_score": null, "away_team": "CSU Fullerton Titans", "commence_time": "2026-12-11T02:00:00Z", "completed": false, "event_id": "a528f019105cba71fb6a67d56709ce62", "home_score": null, "home_team": "Idaho State Bengals", "kind": "score", "last_update": null, "observed_utc": "2026-12-09T17:07:51.117448+00:00", "outcome": null, "scores": null, "sport_key": "basketball_ncaab"}
 {"credits": 2, "days_from": 3, "events": 131, "kind": "poll", "observed_utc": "2026-12-09T17:07:51.117448+00:00", "sport_key": "basketball_ncaab"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-09T17:07:51.117448+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-09T18:06:02.825074+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-09T18:06:02.825074+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-09T18:06:02.825074+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 47, "kind": "poll", "observed_utc": "2026-12-09T18:06:02.825074+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-09T18:06:02.825074+00:00", "sport_key": "cricket_odi"}
