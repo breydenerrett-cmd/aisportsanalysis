@@ -27597,3 +27597,10 @@
 {"away_score": 55.0, "away_team": "Grambling St Tigers", "commence_time": "2026-12-09T03:01:50Z", "completed": true, "event_id": "93d62f985ba5618a338511308be848c6", "home_score": 120.0, "home_team": "USC Trojans", "kind": "score", "last_update": "2026-12-09T05:55:56Z", "observed_utc": "2026-12-09T05:55:55.952297+00:00", "outcome": "home", "scores": [{"name": "USC Trojans", "score": "120"}, {"name": "Grambling St Tigers", "score": "55"}], "sport_key": "basketball_wncaab"}
 {"credits": 2, "days_from": 3, "events": 46, "kind": "poll", "observed_utc": "2026-12-09T05:55:55.952297+00:00", "sport_key": "basketball_wncaab"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-09T05:55:55.952297+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-09T06:38:47.182293+00:00", "sport_key": "icehockey_ahl"}
+{"away_score": null, "away_team": "Brock Jarvis", "commence_time": "2026-12-12T23:30:00Z", "completed": false, "event_id": "815ba59b8c680a77040ec506bbd0ba40", "home_score": null, "home_team": "Jermell Charlo", "kind": "score", "last_update": null, "observed_utc": "2026-12-09T06:38:47.182293+00:00", "outcome": null, "scores": null, "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 45, "kind": "poll", "observed_utc": "2026-12-09T06:38:47.182293+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-09T06:38:47.182293+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-09T06:38:47.182293+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-09T06:38:47.182293+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-09T06:38:47.182293+00:00", "sport_key": "soccer_netherlands_eredivisie"}
