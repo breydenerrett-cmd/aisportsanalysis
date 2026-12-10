@@ -52636,3 +52636,5 @@
 {"commence_utc": "2026-12-10T08:30:00Z", "event_id": "3dc6f0bf4cab7f316d60ffdd6b72ce71", "kind": "phase", "observed_utc": "2026-12-10T08:06:28.325083Z", "phase": "t30m", "rows": 3, "sport_key": "basketball_nbl"}
 {"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-10T08:06:28.325083Z", "regions": ["us"], "rows": 12, "sport_key": "basketball_nbl", "stored": 6}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T08:06:28.325083Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 4}
+{"events": 8, "kind": "peek", "next_check_utc": "2026-12-10T14:35:03.739797Z", "observed_utc": "2026-12-10T08:35:03.739797Z", "sport_key": "icehockey_liiga"}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-10T14:35:03.739797Z", "observed_utc": "2026-12-10T08:35:03.739797Z", "sport_key": "icehockey_sweden_hockey_league"}
