@@ -27926,3 +27926,7 @@
 {"away_score": null, "away_team": "Neom", "commence_time": "2026-12-16T14:45:00Z", "completed": false, "event_id": "3d7902323a983254952cd6eb8ea963f6", "home_score": null, "home_team": "Al-Shabab", "kind": "score", "last_update": null, "observed_utc": "2026-12-10T13:34:14.657726+00:00", "outcome": null, "scores": null, "sport_key": "soccer_saudi_arabia_pro_league"}
 {"away_score": null, "away_team": "Al-Nassr", "commence_time": "2026-12-16T17:30:00Z", "completed": false, "event_id": "f5a85fcc3536fea2e496c940c45b775b", "home_score": null, "home_team": "Al-Fayha", "kind": "score", "last_update": null, "observed_utc": "2026-12-10T13:34:14.657726+00:00", "outcome": null, "scores": null, "sport_key": "soccer_saudi_arabia_pro_league"}
 {"credits": 2, "days_from": 3, "events": 15, "kind": "poll", "observed_utc": "2026-12-10T13:34:14.657726+00:00", "sport_key": "soccer_saudi_arabia_pro_league"}
+{"credits": 2, "days_from": 3, "events": 14, "kind": "poll", "observed_utc": "2026-12-10T14:47:04.154787+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 8, "kind": "poll", "observed_utc": "2026-12-10T14:47:04.154787+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-10T14:47:04.154787+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-10T14:47:04.154787+00:00", "sport_key": "cricket_test_match"}
