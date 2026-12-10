@@ -27881,3 +27881,5 @@
 {"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-10T04:31:22.553723+00:00", "sport_key": "icehockey_pwhl"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-10T04:31:22.553723+00:00", "sport_key": "cricket_test_match"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-10T04:31:22.553723+00:00", "sport_key": "cricket_odi"}
+{"away_score": 3.0, "away_team": "San Jose Sharks", "commence_time": "2026-12-10T02:49:05Z", "completed": false, "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346", "home_score": 6.0, "home_team": "Los Angeles Kings", "kind": "score", "last_update": "2026-12-10T05:32:04Z", "observed_utc": "2026-12-10T05:32:05.256738+00:00", "outcome": "home", "scores": [{"name": "Los Angeles Kings", "score": "6"}, {"name": "San Jose Sharks", "score": "3"}], "sport_key": "icehockey_nhl"}
+{"credits": 2, "days_from": 3, "events": 28, "kind": "poll", "observed_utc": "2026-12-10T05:32:05.256738+00:00", "sport_key": "icehockey_nhl"}
