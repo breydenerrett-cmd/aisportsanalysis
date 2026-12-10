@@ -52589,3 +52589,5 @@
 {"call_kind": "inplay", "credits": 1, "events": 12, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T05:31:59.905775Z", "regions": ["us"], "rows": 1, "sport_key": "icehockey_ahl", "stored": 1}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T05:31:59.905775Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 4}
 {"call_kind": "inplay", "credits": 1, "events": 12, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T05:31:59.905775Z", "regions": ["us"], "rows": 134, "sport_key": "icehockey_nhl", "stored": 134}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-10T12:03:50.658506Z", "observed_utc": "2026-12-10T06:03:50.658506Z", "sport_key": "icehockey_ahl"}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T06:03:50.658506Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 4}
