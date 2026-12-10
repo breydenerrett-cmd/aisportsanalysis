@@ -9568,3 +9568,5 @@
 {"fetched_utc": "2026-12-10T14:29:28.318042+00:00", "game_date": "2026-12-10", "poll": true}
 {"fetched_utc": "2026-12-10T14:45:32.380554+00:00", "game_date": "2026-12-10", "poll": true}
 {"fetched_utc": "2026-12-10T14:57:36.155657+00:00", "game_date": "2026-12-10", "poll": true}
+{"fetched_utc": "2026-12-10T15:15:50.153023+00:00", "game_date": "2026-12-10", "poll": true}
+{"category": "signed", "date": "2026-12-10", "first_seen_utc": "2026-12-10T15:15:50.153023+00:00", "player": "Jose Galarraga", "player_id": 845290, "team": "ATL", "transaction_id": 952415}
