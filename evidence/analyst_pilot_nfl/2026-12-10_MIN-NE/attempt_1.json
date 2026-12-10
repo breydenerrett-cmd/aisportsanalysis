@@ -1,0 +1,133 @@
+{
+  "summary": "I pass on all three markets. Minnesota is the better team on the season numbers, with a margin of 4.3333 points per game against 0.5 for New England, and it allows 16 points a game against 23. But the moneyline asks -225 for Minnesota, and I do not take anything at -200 or worse. The other side at +203 needs a reason the books are wrong, and what we have gives only a thin one: New England is listed to start Tommy DeVito, who has one prior start with the team, with Drake Maye out, and the price likely already reflects that. The spread of MIN -4.5 has moved from the -5.0 first seen, and the books split it almost evenly, so I see nothing that says the number is wrong. On the total of 40, New England scores 23.5 a game and Minnesota 20.3333, while Minnesota allows fewer points than New England, so the pieces pull both ways. Weather is missing for an outdoor game, and both quarterbacks are projections rather than confirmed starters.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "MIN",
+      "verdict": "PASS",
+      "price": -225,
+      "book": "circasports",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "Minnesota is the stronger side on the season numbers, but the best price on it is -225, which is a price I never take.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].best.price", "value": -225},
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.6741},
+            {"path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.away", "value": 4.3333},
+            {"path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.home", "value": 0.5}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "New England is listed to start Tommy DeVito, who has one prior start with the team, while Drake Maye is out. That is a real reason for care, but the books have had it to price in, and the data gives nothing else that says the underdog price at +203 is wrong.",
+          "evidence": [
+            {"path": "sections.home.values.qb.listed_for_this_game.name", "value": "Tommy DeVito"},
+            {"path": "sections.home.values.qb.listed_for_this_game.prior_starts_with_team", "value": 1},
+            {"path": "sections.home.values.injuries.skill_players_listed[0].report_status", "value": "out"},
+            {"path": "markets.moneyline.options[1].best.price", "value": 203}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Form over the last three games is level between the two sides, so the recent run gives no extra reason to move off the market.",
+          "evidence": [
+            {"path": "sections.away.values.form.last_3.margin_per_game", "value": 0.6667},
+            {"path": "sections.home.values.form.last_3.margin_per_game", "value": 0.6667}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A report that New England has a different starting quarterback than Tommy DeVito, or a Minnesota price better than -200, would make me look at this market again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "MIN -4.5",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The two sides of the spread are priced almost as a coin flip, and the number has moved only a little from where it was first captured, so the market looks about right.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5051},
+            {"path": "markets.spread.options[1].fair_probability", "value": 0.4949},
+            {"path": "markets.spread.context.away_number_first_captured", "value": -5.0}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Minnesota has the better season margin, but the quarterback situation in New England is a lot to weigh and the data does not measure it, so I cannot show the number is wrong in points.",
+          "evidence": [
+            {"path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.diff", "value": -3.8333},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true},
+            {"path": "sections.away.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Both teams are on a short week, and Minnesota travels one time zone east, so rest does not separate them and travel is a small factor.",
+          "evidence": [
+            {"path": "sections.away.values.rest.short_week", "value": true},
+            {"path": "sections.home.values.rest.short_week", "value": true},
+            {"path": "sections.away.values.travel.time_zones_crossed", "value": 1}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A confirmed change at quarterback for either side, or the number moving onto 3 or 6, would make me look at the spread again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Over 40",
+      "verdict": "PASS",
+      "price": -109,
+      "book": "lowvig",
+      "fair_estimate": null,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The over and under are priced almost evenly, and the number sits half a point above where it was first captured, so the market has already moved a little.",
+          "evidence": [
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5026},
+            {"path": "markets.total.options[1].fair_probability", "value": 0.4974},
+            {"path": "markets.total.context.number_first_captured", "value": 39.5}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The scoring numbers point both ways. New England scores more and allows more, while Minnesota scores less and allows fewer, so the total does not lean clearly either way.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 23.5},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 23},
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 20.3333},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 16}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Weather is missing for an outdoor game, and a quarterback change could move this number, so I cannot rest a call on it.",
+          "evidence": [
+            {"path": "sections.schedule.values.venue.roof", "value": "outdoors"},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A weather forecast showing heavy wind or cold, or a confirmed quarterback change, would make me look at the total again.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

@@ -1,0 +1,23 @@
+{
+  "sport": "nfl",
+  "game_id": "2026_14_MIN_NE",
+  "date": "2026-12-10",
+  "away": "MIN",
+  "home": "NE",
+  "kickoff_utc": "2026-12-11T01:15:00Z",
+  "built_at": "2026-12-10T21:41:17Z",
+  "packet_hash": "4cfd9e92455b91ad852c828cb622e2e93e2c5c2a3f196cccda719225c3dbfa85",
+  "prompt_version": "analyst_prompt_nfl_v1",
+  "prompt_hash": "8b80fc0cc2622da7497bed03b851d3934b8d687a6ca9c5a17d3eeb2d1c56ea7b",
+  "token_estimate": 9588,
+  "model": "claude-sonnet-5-5",
+  "slots": [
+    "moneyline",
+    "spread",
+    "total"
+  ],
+  "missing_items": 2,
+  "rehearsal": false,
+  "mode": "session_assisted",
+  "packet_source": "nfl_store+odds_multibook"
+}
