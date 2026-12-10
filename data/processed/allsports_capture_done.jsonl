@@ -52697,3 +52697,5 @@
 {"commence_utc": "2026-12-10T17:45:00Z", "event_id": "0a39ca511dc2a00eddcfdbdef9235655", "kind": "phase", "observed_utc": "2026-12-10T12:10:57.632733Z", "phase": "t6h", "rows": 16, "sport_key": "soccer_uefa_europa_league"}
 {"commence_utc": "2026-12-10T17:45:00Z", "event_id": "d53edd76832cb10e01dc73412241d3f4", "kind": "phase", "observed_utc": "2026-12-10T12:10:57.632733Z", "phase": "t6h", "rows": 16, "sport_key": "soccer_uefa_europa_league"}
 {"call_kind": "pregame", "credits": 2, "events": 18, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-10T12:10:57.632733Z", "regions": ["us"], "rows": 287, "sport_key": "soccer_uefa_europa_league", "stored": 287}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-10T17:00:00Z", "observed_utc": "2026-12-10T12:43:30.394891Z", "sport_key": "icehockey_sweden_allsvenskan"}
+{"call_kind": "inplay", "credits": 1, "events": 14, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T12:43:30.394891Z", "regions": ["eu"], "rows": 155, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 84}
