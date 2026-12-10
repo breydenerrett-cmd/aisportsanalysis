@@ -52648,3 +52648,6 @@
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T09:26:01.108101Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 4}
 {"commence_utc": "2026-12-10T15:30:00Z", "event_id": "3c293caf5f59afaaa0c7c75137297798", "kind": "phase", "observed_utc": "2026-12-10T09:42:57.264225Z", "phase": "t6h", "rows": 10, "sport_key": "soccer_uefa_europa_conference_league"}
 {"call_kind": "pregame", "credits": 2, "events": 18, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-10T09:42:57.264225Z", "regions": ["us"], "rows": 180, "sport_key": "soccer_uefa_europa_conference_league", "stored": 180}
+{"commence_utc": "2026-12-11T02:20:00Z", "event_id": "651972565dcef143cb9bc79e90512916", "kind": "phase", "observed_utc": "2026-12-10T09:59:54.082125Z", "phase": "t24h", "rows": 7, "sport_key": "cricket_test_match"}
+{"call_kind": "pregame", "credits": 1, "events": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T09:59:54.082125Z", "regions": ["au"], "rows": 22, "sport_key": "cricket_test_match", "stored": 11}
+{"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T09:59:54.082125Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_nbl", "stored": 1}
