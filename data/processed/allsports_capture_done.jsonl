@@ -52513,3 +52513,6 @@
 {"call_kind": "pregame", "credits": 3, "events": 12, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-10T01:08:54.819631Z", "regions": ["us"], "rows": 298, "sport_key": "basketball_nba", "stored": 273}
 {"commence_utc": "2026-12-11T01:05:00Z", "event_id": "b8d7b3c5d3fff011ffa0db565e8f8af9", "kind": "phase", "observed_utc": "2026-12-10T01:08:54.819631Z", "phase": "t24h", "rows": 4, "sport_key": "boxing_boxing"}
 {"call_kind": "pregame", "credits": 1, "events": 47, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-10T01:08:54.819631Z", "regions": ["us"], "rows": 185, "sport_key": "boxing_boxing", "stored": 30}
+{"commence_utc": "2026-12-11T01:10:00Z", "event_id": "947a00c94af0d88d060932f54c5feddc", "kind": "phase", "observed_utc": "2026-12-10T01:25:24.393661Z", "phase": "t24h", "rows": 30, "sport_key": "basketball_nba"}
+{"commence_utc": "2026-12-11T01:10:00Z", "event_id": "90fc937b955e4c01e41b871f73b867df", "kind": "phase", "observed_utc": "2026-12-10T01:25:24.393661Z", "phase": "t24h", "rows": 30, "sport_key": "basketball_nba"}
+{"call_kind": "pregame", "credits": 3, "events": 13, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-10T01:25:24.393661Z", "regions": ["us"], "rows": 327, "sport_key": "basketball_nba", "stored": 302}
