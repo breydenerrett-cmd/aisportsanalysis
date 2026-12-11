@@ -2,16 +2,16 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2027.jsonl": {
-   "bytes": 2029270,
-   "newest": "2026-12-11T11:10:44Z",
-   "records": 3387,
-   "sha256": "bd552494958640d32e3684ded310a868aaa85d25ec783a85c387042b621ec285"
+   "bytes": 2031746,
+   "newest": "2026-12-11T15:03:58Z",
+   "records": 3391,
+   "sha256": "6e0dffa08e199984fdc8332da37fc4acfcdcb482de4af78965a147edca12d84d"
   },
   "injuries.jsonl": {
-   "bytes": 902758,
-   "newest": "2026-12-11T04:02:33Z",
-   "records": 2915,
-   "sha256": "31167367203afbd96b29aefa38b416bc358cdce153eaaef0c2ee0753b31a01ef"
+   "bytes": 912544,
+   "newest": "2026-12-11T15:04:00Z",
+   "records": 2941,
+   "sha256": "163cb08210d187458b1631160ac30f67e9c28dcdce7798ca6be89668d4549272"
   },
   "player_games_2027.jsonl": {
    "bytes": 13491308,
@@ -44,8 +44,8 @@
    "sha256": "1928b4b55c69e86bf9792f0aed91f29809a2b352a10785add1ef223599ec7cf6"
   }
  },
- "generated_utc": "2026-12-11T11:10:47Z",
+ "generated_utc": "2026-12-11T15:04:01Z",
  "league": "nhl",
- "refreshed_utc": "2026-12-11T11:10:46Z",
+ "refreshed_utc": "2026-12-11T15:04:00Z",
  "title": "NHL"
 }
