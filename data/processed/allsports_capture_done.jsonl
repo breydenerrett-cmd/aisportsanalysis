@@ -53424,3 +53424,10 @@
 {"call_kind": "inplay", "credits": 1, "events": 20, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-11T04:46:45.273997Z", "regions": ["us"], "rows": 133, "sport_key": "basketball_ncaab", "stored": 112}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-11T04:46:45.273997Z", "regions": ["us"], "rows": 1, "sport_key": "basketball_wncaab", "stored": 1}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-11T04:46:45.273997Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 4}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-11T11:10:11.707998Z", "observed_utc": "2026-12-11T05:10:11.707998Z", "sport_key": "soccer_italy_serie_b"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-11T11:10:11.707998Z", "observed_utc": "2026-12-11T05:10:11.707998Z", "sport_key": "soccer_uefa_champs_league"}
+{"commence_utc": "2026-12-12T05:00:00Z", "event_id": "ddd5770192db747d81516a247fedcbb8", "kind": "phase", "observed_utc": "2026-12-11T05:10:11.707998Z", "phase": "t24h", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"commence_utc": "2026-12-12T05:00:00Z", "event_id": "09eefccab6488b0c99f60cfcfef7c6f9", "kind": "phase", "observed_utc": "2026-12-11T05:10:11.707998Z", "phase": "t24h", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-11T05:10:11.707998Z", "regions": ["us"], "rows": 130, "sport_key": "soccer_japan_j_league", "stored": 39}
+{"commence_utc": "2026-12-12T05:00:00Z", "event_id": "2661b4e79227db0b8dc757ab7f156ec9", "kind": "phase", "observed_utc": "2026-12-11T05:10:11.707998Z", "phase": "t24h", "rows": 6, "sport_key": "soccer_korea_kleague1"}
+{"call_kind": "pregame", "credits": 2, "events": 1, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-11T05:10:11.707998Z", "regions": ["us"], "rows": 6, "sport_key": "soccer_korea_kleague1", "stored": 6}
