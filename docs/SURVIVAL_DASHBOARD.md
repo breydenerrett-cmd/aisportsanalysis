@@ -1,6 +1,6 @@
 # LineHound survival dashboard
 
-Generated 2026-12-11 16:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-11 21:40Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
@@ -151,10 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-11 (8:30 am PT run): graded NFL 12-10 MIN at NE (three passes recorded); sample brief now points at it.
-- No MLB games through 12-18; no NFL game today. Next NFL slate Sun 12-13 (13 games), MNF PIT at JAX 12-14.
-- CI green (2:16 pm PT 12-10 push). deploy-prod green; latest 8:12 am PT 12-11.
-- Production: /health 200; memory 369 MB of 850; restarted 8:36 am PT, 14 min after a deploy finished (49 unexplained by the watch's rule).
-- Site odds 0.5 h old; capture last succeeded 29 min ago. Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
+- 2026-12-11 (1:30 pm PT run): no brief due; no MLB games through 12-18, no NFL game today.
+- Sample brief on prod now serves graded NFL 12-10 MIN at NE.
+- CI green (10:52 am PT 12-11 push). deploy-prod green; latest 1:05 pm PT 12-11.
+- Production: /health 200; memory 443 MB of 850 (peak 704); restarted 1:27 pm PT, about 12 min after a deploy finished (50 unexplained by the watch's rule).
+- Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
