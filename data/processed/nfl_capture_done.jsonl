@@ -1079,3 +1079,4 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-11T00:15:29.074742Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-11T00:40:59.350629Z", "phase": "refresh"}
 {"game_id": "2026_14_MIN_NE", "observed_utc": "2026-12-11T01:10:24.766849Z", "phase": "t30m"}
+{"game_id": "2026_14_BUF_GB", "observed_utc": "2026-12-11T01:43:17.609689Z", "phase": "t72h"}
