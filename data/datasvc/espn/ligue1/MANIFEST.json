@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 192989,
-   "newest": "2026-12-10T22:10:15Z",
-   "records": 340,
-   "sha256": "bb4e1076ab87188236212e5a2281f62cfd415187f97025335ddf1278327b3c1c"
+   "bytes": 194673,
+   "newest": "2026-12-11T01:11:17Z",
+   "records": 343,
+   "sha256": "813f0e0d55db3388e0b3aa64fe240ab3109c3f8fd2e401febe7c93ee1f4dc982"
   },
   "standings_2026.jsonl": {
    "bytes": 98143,
@@ -26,8 +26,8 @@
    "sha256": "ca00410ccb3ed6fe7d987ec9eec7751148b99c6f09298290642c8dc2aa235e60"
   }
  },
- "generated_utc": "2026-12-10T22:10:16Z",
+ "generated_utc": "2026-12-11T01:11:17Z",
  "league": "ligue1",
- "refreshed_utc": "2026-12-10T22:10:16Z",
+ "refreshed_utc": "2026-12-11T01:11:17Z",
  "title": "Ligue 1"
 }
