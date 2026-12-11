@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-12-10 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-11 16:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-40** |
+| Days until 2026-10-31 | **-41** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,10 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-10 (1:30 pm PT run): NFL brief published for TNF MIN at NE (kickoff 5:15 pm PT): passes on moneyline, spread and total; one model reading, checker clean on attempt 1.
-- Nothing new to grade (no MLB published 12-09; NFL 12-07 DAL at SEA already graded). No MLB games.
-- CI green (9:16 am PT 12-10 push). deploy-prod green; latest 6:04 am PT 12-10.
-- Production: /health 200; memory 571 MB of 850, peak 832 MB; restarted 11:08 am PT with no deploy nearby (48 unexplained total).
-- Site odds 7.6 h old; capture last succeeded 25 min ago. Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
+- 2026-12-11 (8:30 am PT run): graded NFL 12-10 MIN at NE (three passes recorded); sample brief now points at it.
+- No MLB games through 12-18; no NFL game today. Next NFL slate Sun 12-13 (13 games), MNF PIT at JAX 12-14.
+- CI green (2:16 pm PT 12-10 push). deploy-prod green; latest 8:12 am PT 12-11.
+- Production: /health 200; memory 369 MB of 850; restarted 8:36 am PT, 14 min after a deploy finished (49 unexplained by the watch's rule).
+- Site odds 0.5 h old; capture last succeeded 29 min ago. Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 

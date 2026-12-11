@@ -131,11 +131,11 @@
     "Thin content: MLB has had no counted pick since 2026-09-26 (fills only, 2 to 4 postseason games a day); NFL has published 11 picks on 4 dates, 1 since 2026-09-21; UFC is ungraded. After the World Series (about Nov 1) only NFL remains. Gates are not being loosened to fill the card; what is sold is the nightly card with labelled fills, the price view and the public record."
   ],
   "today": [
-    "2026-12-10 (1:30 pm PT run): NFL brief published for TNF MIN at NE (kickoff 5:15 pm PT): passes on moneyline, spread and total; one model reading, checker clean on attempt 1.",
-    "Nothing new to grade (no MLB published 12-09; NFL 12-07 DAL at SEA already graded). No MLB games.",
-    "CI green (9:16 am PT 12-10 push). deploy-prod green; latest 6:04 am PT 12-10.",
-    "Production: /health 200; memory 571 MB of 850, peak 832 MB; restarted 11:08 am PT with no deploy nearby (48 unexplained total).",
-    "Site odds 7.6 h old; capture last succeeded 25 min ago. Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.",
+    "2026-12-11 (8:30 am PT run): graded NFL 12-10 MIN at NE (three passes recorded); sample brief now points at it.",
+    "No MLB games through 12-18; no NFL game today. Next NFL slate Sun 12-13 (13 games), MNF PIT at JAX 12-14.",
+    "CI green (2:16 pm PT 12-10 push). deploy-prod green; latest 8:12 am PT 12-11.",
+    "Production: /health 200; memory 369 MB of 850; restarted 8:36 am PT, 14 min after a deploy finished (49 unexplained by the watch's rule).",
+    "Site odds 0.5 h old; capture last succeeded 29 min ago. Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.",
     "Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at."
   ],
   "next_customer_action": "Batch 1 goes out in five small groups, best fit first; group 1 is written and waiting. Log sends and replies with scripts/outreach_batch.py (exact words stay in a private local file). Grant tester spots only to people who bet these sports, will use it and will give feedback (docs/sales/DISCOVERY_GUIDE.md). After five real conversations: stop and synthesise before changing the product.",
