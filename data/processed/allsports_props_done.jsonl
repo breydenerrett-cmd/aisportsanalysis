@@ -7965,3 +7965,4 @@
 {"commence_utc": "2026-12-12T03:14:00Z", "event_id": "095c22fcdc6cd93b03694aac1bb73274", "kind": "phase", "observed_utc": "2026-12-12T03:04:17.683506Z", "phase": "t30m", "rows": 724, "sport_key": "icehockey_nhl", "status": "done"}
 {"books": 8, "credits": 5, "event_id": "095c22fcdc6cd93b03694aac1bb73274", "family": "NHL", "kind": "call", "markets": ["player_points", "player_assists", "player_shots_on_goal", "player_goal_scorer_anytime", "player_total_saves"], "observed_utc": "2026-12-12T03:04:17.683506Z", "phase": "t30m", "regions": ["us"], "remaining": 89426, "sport_key": "icehockey_nhl", "stored": 724}
 {"events": 14, "kind": "peek", "next_check_utc": "2026-12-12T07:01:42.554570Z", "observed_utc": "2026-12-12T04:01:42.554570Z", "sport_key": "icehockey_nhl"}
+{"events": 49, "kind": "peek", "next_check_utc": "2026-12-12T08:08:07.210924Z", "observed_utc": "2026-12-12T05:08:07.210924Z", "sport_key": "americanfootball_ncaaf"}
