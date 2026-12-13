@@ -131,10 +131,10 @@
     "Thin content: MLB has had no counted pick since 2026-09-26 (fills only, 2 to 4 postseason games a day); NFL has published 11 picks on 4 dates, 1 since 2026-09-21; UFC is ungraded. After the World Series (about Nov 1) only NFL remains. Gates are not being loosened to fill the card; what is sold is the nightly card with labelled fills, the price view and the public record."
   ],
   "today": [
-    "2026-12-13 (8:30 am PT run): NFL briefs published for KC at CIN, IND at PHI, TB at BAL (10:00 am PT kickoffs); all three calls are passes.",
-    "Sample brief on prod serves graded NFL 12-10 MIN at NE (newest graded); today's briefs grade after the games.",
-    "CI green (2:15 pm PT 12-12 push). deploy-prod green (last three runs, newest 7:01 am PT).",
-    "Production: /health 200; memory 695 MB of 850 (peak 757); restarted 8:16 am PT, about an hour after the last deploy finished (53 unexplained by the watch's rule).",
+    "2026-12-13 (1:30 pm PT run): NFL brief published for BUF at GB (5:20 pm PT); all three calls are passes. Morning briefs KC at CIN, IND at PHI, TB at BAL graded.",
+    "Sample brief points at graded NFL 12-13 KC at CIN; prod picks it up after the next deploy.",
+    "CI green (9:15 am PT push). deploy-prod green (last three runs, newest 1:12 pm PT).",
+    "Production: /health 200; memory 298 MB of 850 (peak 637); restarted 1:34 pm PT, about 12 min after the last deploy finished (54 unexplained by the watch's rule).",
     "Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.",
     "Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at."
   ],

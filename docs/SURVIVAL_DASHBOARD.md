@@ -1,6 +1,6 @@
 # LineHound survival dashboard
 
-Generated 2026-12-13 16:43Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-13 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
@@ -151,10 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-13 (8:30 am PT run): NFL briefs published for KC at CIN, IND at PHI, TB at BAL (10:00 am PT kickoffs); all three calls are passes.
-- Sample brief on prod serves graded NFL 12-10 MIN at NE (newest graded); today's briefs grade after the games.
-- CI green (2:15 pm PT 12-12 push). deploy-prod green (last three runs, newest 7:01 am PT).
-- Production: /health 200; memory 695 MB of 850 (peak 757); restarted 8:16 am PT, about an hour after the last deploy finished (53 unexplained by the watch's rule).
+- 2026-12-13 (1:30 pm PT run): NFL brief published for BUF at GB (5:20 pm PT); all three calls are passes. Morning briefs KC at CIN, IND at PHI, TB at BAL graded.
+- Sample brief points at graded NFL 12-13 KC at CIN; prod picks it up after the next deploy.
+- CI green (9:15 am PT push). deploy-prod green (last three runs, newest 1:12 pm PT).
+- Production: /health 200; memory 298 MB of 850 (peak 637); restarted 1:34 pm PT, about 12 min after the last deploy finished (54 unexplained by the watch's rule).
 - Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
