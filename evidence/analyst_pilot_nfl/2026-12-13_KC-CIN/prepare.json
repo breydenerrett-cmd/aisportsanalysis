@@ -1,0 +1,23 @@
+{
+  "sport": "nfl",
+  "game_id": "2026_14_KC_CIN",
+  "date": "2026-12-13",
+  "away": "KC",
+  "home": "CIN",
+  "kickoff_utc": "2026-12-13T18:00:00Z",
+  "built_at": "2026-12-13T16:41:35Z",
+  "packet_hash": "e7afc2db28491bfb64ec842bfd9e6526f7d5cc450f61919df60ffc3856d2149a",
+  "prompt_version": "analyst_prompt_nfl_v1",
+  "prompt_hash": "8b80fc0cc2622da7497bed03b851d3934b8d687a6ca9c5a17d3eeb2d1c56ea7b",
+  "token_estimate": 9685,
+  "model": "claude-sonnet-5-5",
+  "slots": [
+    "moneyline",
+    "spread",
+    "total"
+  ],
+  "missing_items": 2,
+  "rehearsal": false,
+  "mode": "session_assisted",
+  "packet_source": "nfl_store+odds_multibook"
+}

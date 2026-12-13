@@ -1,0 +1,143 @@
+{
+  "summary": "The books make Philadelphia the home favourite, with a de-vigged win probability of 0.5848, and the spread sits right on the key number of 3. On the season figures the two teams are close to even: Philadelphia scores 20.3333 points a game and Indianapolis 20.0833, Philadelphia allows 26.1667 and Indianapolis 27.5833, and both have a negative turnover margin. Indianapolis comes off a bye with 14 days since its last game against 7 for Philadelphia, but its last 5 games look worse. Philadelphia has 19 players on the injury report with 5 out, and both teams list a tight end as out, though we cannot measure how much any of that matters. Both quarterbacks are only the schedule's projection, and Philadelphia's has 5 prior starts in the data. Weather for this outdoor game is missing. I see nothing that shows any of the numbers is wrong, so I pass on the moneyline, the spread and the total of 41.5. The prices already hold what we can see, and the missing weather and unconfirmed quarterbacks are reasons for care.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "PHI",
+      "verdict": "PASS",
+      "price": -150,
+      "book": "circasports",
+      "fair_estimate": 0.58,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books already price Philadelphia as the likelier winner, with a de-vigged probability of 0.5848 and a best price of -150. Indianapolis is 0.4152 with a best price of 135. Nothing in the data shows that split is wrong.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.5848},
+            {"path": "markets.moneyline.options[0].best.price", "value": -150},
+            {"path": "markets.moneyline.options[1].fair_probability", "value": 0.4152},
+            {"path": "markets.moneyline.options[1].best.price", "value": 135}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Season margins are close and both negative: Philadelphia at -5.8333 points per game and Indianapolis at -7.5, a home-minus-away difference of 1.6667. That is a small edge for the home side, which the price already holds.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.margin_per_game", "value": -5.8333},
+            {"path": "sections.away.values.form.season_to_date.margin_per_game", "value": -7.5},
+            {"path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.diff", "value": 1.6667}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Indianapolis has 14 days since its last game after a bye while Philadelphia has 7, and both quarterbacks are only projected, Philadelphia's with 5 prior starts in the data. That is enough uncertainty to leave the underdog price alone at 135 without a clearer reason to disagree with the books.",
+          "evidence": [
+            {"path": "sections.away.values.rest.days_since_last_game", "value": 14},
+            {"path": "sections.home.values.rest.days_since_last_game", "value": 7},
+            {"path": "sections.home.values.qb.listed_for_this_game.prior_starts_in_store", "value": 5},
+            {"path": "sections.home.values.qb.listed_for_this_game.projected", "value": true}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": -138,
+      "what_would_change_it": "A confirmed quarterback change for either side, or Philadelphia moving to -138 or better, would put this back in play.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "IND +3",
+      "verdict": "PASS",
+      "price": -113,
+      "book": "lowvig",
+      "fair_estimate": 0.51,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The spread is a near coin flip by design: Indianapolis +3 has a de-vigged probability of 0.5141. The number has not moved from where it was first captured, and it sits on the key number of 3, where a field goal decides the cover.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5141},
+            {"path": "markets.spread.options[0].line", "value": 3},
+            {"path": "markets.spread.context.away_number_first_captured", "value": 3},
+            {"path": "sections.reference.values.key_numbers", "value": "[3,6,7,10,14]"}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Form points both ways. Over the last 3 games Philadelphia's margin is 1 per game against -8.3333 for Indianapolis, but over the last 5 it is -4.4 against -12.8 and over the season -5.8333 against -7.5. Windows this short are noisy, so none of them shows the number is wrong in points.",
+          "evidence": [
+            {"path": "sections.home.values.form.last_3.margin_per_game", "value": 1},
+            {"path": "sections.away.values.form.last_3.margin_per_game", "value": -8.3333},
+            {"path": "sections.home.values.form.last_5.margin_per_game", "value": -4.4},
+            {"path": "sections.away.values.form.last_5.margin_per_game", "value": -12.8}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Philadelphia lists 19 players on the injury report with 5 out, including tight end Dallas Goedert, against 7 listed and 2 out for Indianapolis. The data does not measure how important any of them is, and the quarterbacks are only projected, so the injury picture cannot move the number by itself.",
+          "evidence": [
+            {"path": "sections.home.values.injuries.totals.listed", "value": 19},
+            {"path": "sections.home.values.injuries.totals.out", "value": 5},
+            {"path": "sections.away.values.injuries.totals.listed", "value": 7},
+            {"path": "sections.away.values.injuries.totals.out", "value": 2}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": -104,
+      "what_would_change_it": "Indianapolis +3 at -104 or better, or the number moving off 3, would change the call.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Over 41.5",
+      "verdict": "PASS",
+      "price": -110,
+      "book": "mybookieag",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The scoring figures sit in the same area as the number and point neither way clearly. Philadelphia scores 20.3333 and allows 26.1667 per game, Indianapolis scores 20.0833 and allows 27.5833, and the books split the two sides almost evenly at 0.504 for the Over and 0.496 for the Under.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 20.3333},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 26.1667},
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 20.0833},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 27.5833},
+            {"path": "markets.total.options[0].fair_probability", "value": 0.504}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Yards per play and turnovers are mixed. Both offences are weak at 4.5405 for Philadelphia and 4.6151 for Indianapolis, which argues for fewer points, while both defences allow more (5.4121 and 6), which argues for more. Both teams have a negative turnover margin. The price already holds this tug of war.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.yards_per_play.value", "value": 4.5405},
+            {"path": "sections.away.values.form.season_to_date.yards_per_play.value", "value": 4.6151},
+            {"path": "sections.home.values.form.season_to_date.yards_per_play_allowed.value", "value": 5.4121},
+            {"path": "sections.away.values.form.season_to_date.yards_per_play_allowed.value", "value": 6},
+            {"path": "sections.home.values.form.season_to_date.turnover_margin.value", "value": -0.4167},
+            {"path": "sections.away.values.form.season_to_date.turnover_margin.value", "value": -1}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The total was first captured at 42.5 and now sits at 41.5, so it has moved down. The game is outdoors on grass and we cannot see any weather, and both quarterbacks are only projected, so a total that wind or a quarterback change could move is a reason for care.",
+          "evidence": [
+            {"path": "markets.total.context.number_first_captured", "value": 42.5},
+            {"path": "markets.total.options[0].line", "value": 41.5},
+            {"path": "sections.schedule.values.venue.roof", "value": "outdoors"},
+            {"path": "missing[1].item", "value": "weather"}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": 100,
+      "what_would_change_it": "A weather report showing strong wind or a confirmed quarterback change would flip it, or the Over at 100 or better.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

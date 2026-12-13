@@ -1,0 +1,155 @@
+{
+ "summary": "The market looks about right here, so I pass on all three. Baltimore is home with 14 days of rest, but it has lost seven straight, lost all of its last five, and allowed 30.6 points per game in that stretch, with Jacoby Brissett listed at quarterback and only two prior starts with the team. Tampa Bay is 4 and 8 but has a season points margin of 0.3333 per game against Baltimore's -4.5833. Those facts lean Tampa Bay, yet Baltimore's season yards per play of 5.6473 beats Tampa Bay's 4.9803, so the numbers disagree. The spread is 2.5, just under the key number 3, and the books' fair probabilities of 0.5017 and 0.4983 are a coin flip. On the total, 43.5 sits against scoring of 22.0833 and 21.9167 points per game for the two sides, and weather is missing for an outdoor game. Nothing shows a clear reason the number is wrong.",
+ "calls": [
+  {
+   "slot_id": "moneyline",
+   "market": "moneyline",
+   "selection": "BAL",
+   "verdict": "PASS",
+   "price": -134,
+   "book": "williamhill_us",
+   "fair_estimate": null,
+   "confidence": "low",
+   "reasons": [
+    {
+     "claim": "Baltimore has lost seven straight and its last five, which argues against laying a price on it.",
+     "evidence": [
+      {
+       "path": "sections.home.values.streak.length",
+       "value": 7
+      },
+      {
+       "path": "sections.home.values.form.last_5.losses",
+       "value": 5
+      }
+     ],
+     "derived": []
+    },
+    {
+     "claim": "Baltimore has a better season yards per play than Tampa Bay, so the form and the underlying numbers conflict and the books' fair probability for Baltimore is hard to dispute.",
+     "evidence": [
+      {
+       "path": "sections.home.values.form.season_to_date.yards_per_play.value",
+       "value": 5.6473
+      },
+      {
+       "path": "sections.away.values.form.season_to_date.yards_per_play.value",
+       "value": 4.9803
+      },
+      {
+       "path": "markets.moneyline.options[0].fair_probability",
+       "value": 0.5526
+      }
+     ],
+     "derived": []
+    }
+   ],
+   "pass_price": null,
+   "what_would_change_it": "A confirmed quarterback change for either team, or Tampa Bay moving to a price where its fair probability of 0.4474 is clearly beaten, would flip this.",
+   "case_against": null
+  },
+  {
+   "slot_id": "spread",
+   "market": "spread",
+   "selection": "TB +2.5",
+   "verdict": "PASS",
+   "price": -105,
+   "book": "circasports",
+   "fair_estimate": null,
+   "confidence": "low",
+   "reasons": [
+    {
+     "claim": "The two sides of the spread are priced as a coin flip, and the number has sat close to where it was first captured at 2.5.",
+     "evidence": [
+      {
+       "path": "markets.spread.options[0].fair_probability",
+       "value": 0.5017
+      },
+      {
+       "path": "markets.spread.options[1].fair_probability",
+       "value": 0.4983
+      },
+      {
+       "path": "markets.spread.context.away_number_first_captured",
+       "value": 2.5
+      }
+     ],
+     "derived": []
+    },
+    {
+     "claim": "Tampa Bay has the better season margin, but Baltimore has the better season yards per play and two weeks of rest, so there is no clear reason the number is off in points.",
+     "evidence": [
+      {
+       "path": "sections.away.values.form.season_to_date.margin_per_game",
+       "value": 0.3333
+      },
+      {
+       "path": "sections.home.values.form.season_to_date.margin_per_game",
+       "value": -4.5833
+      },
+      {
+       "path": "sections.home.values.rest.days_since_last_game",
+       "value": 14
+      }
+     ],
+     "derived": []
+    }
+   ],
+   "pass_price": null,
+   "what_would_change_it": "Tampa Bay getting a number at or above 3, the listed key number, or a change at quarterback for Baltimore would make me reconsider.",
+   "case_against": null
+  },
+  {
+   "slot_id": "total",
+   "market": "total",
+   "selection": "Under 43.5",
+   "verdict": "PASS",
+   "price": -105,
+   "book": "bovada",
+   "fair_estimate": null,
+   "confidence": "low",
+   "reasons": [
+    {
+     "claim": "Both teams score about the same per game on the season, and the total is priced as a coin flip, so the price already holds the scoring.",
+     "evidence": [
+      {
+       "path": "sections.home.values.form.season_to_date.points_for_per_game",
+       "value": 22.0833
+      },
+      {
+       "path": "sections.away.values.form.season_to_date.points_for_per_game",
+       "value": 21.9167
+      },
+      {
+       "path": "markets.total.options[0].fair_probability",
+       "value": 0.5006
+      }
+     ],
+     "derived": []
+    },
+    {
+     "claim": "Weather for an outdoor game is not in the data, and recent form points both ways, with Baltimore allowing 30.6 per game over five games.",
+     "evidence": [
+      {
+       "path": "sections.home.values.form.last_5.points_against_per_game",
+       "value": 30.6
+      },
+      {
+       "path": "sections.away.values.form.last_5.points_against_per_game",
+       "value": 21.6
+      },
+      {
+       "path": "sections.schedule.values.venue.roof",
+       "value": "outdoors"
+      }
+     ],
+     "derived": []
+    }
+   ],
+   "pass_price": null,
+   "what_would_change_it": "A weather forecast showing heavy wind or cold, or a quarterback change, would move the total enough to reconsider.",
+   "case_against": null
+  }
+ ],
+ "summary_derived": []
+}

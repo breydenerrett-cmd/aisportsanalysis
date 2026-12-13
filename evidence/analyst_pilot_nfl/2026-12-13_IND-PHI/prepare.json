@@ -1,0 +1,23 @@
+{
+  "sport": "nfl",
+  "game_id": "2026_14_IND_PHI",
+  "date": "2026-12-13",
+  "away": "IND",
+  "home": "PHI",
+  "kickoff_utc": "2026-12-13T18:00:00Z",
+  "built_at": "2026-12-13T16:41:37Z",
+  "packet_hash": "2ae4e79b9cbc62f98ea7cec8b7f4100aaff9bbb7e75ca5f166e556f3d62def4f",
+  "prompt_version": "analyst_prompt_nfl_v1",
+  "prompt_hash": "8b80fc0cc2622da7497bed03b851d3934b8d687a6ca9c5a17d3eeb2d1c56ea7b",
+  "token_estimate": 9805,
+  "model": "claude-sonnet-5-5",
+  "slots": [
+    "moneyline",
+    "spread",
+    "total"
+  ],
+  "missing_items": 2,
+  "rehearsal": false,
+  "mode": "session_assisted",
+  "packet_source": "nfl_store+odds_multibook"
+}

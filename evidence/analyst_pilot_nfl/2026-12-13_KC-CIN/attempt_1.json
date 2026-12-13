@@ -1,0 +1,127 @@
+{
+  "summary": "I pass on every market. The books have Kansas City as a modest favourite, with a fair probability of 0.5555 on the moneyline, and the numbers in the data lean the same way: Kansas City allows 15.5 points per game on the season against 20.9167 for Cincinnati, and its recent margin per game is better. But the spread sits at KC -2.5, half a point off the key number 3, and nothing we have shows that number is wrong by a point or more. The total of 49.5 is where it was first captured, and both teams' scoring and defence are already in it. Joe Burrow is listed as limited with an ankle and no report status, and both quarterbacks are only projections. Weather is missing for an outdoor game, so I cannot see wind or cold. Kansas City comes off 10 days of rest and crosses 1 time zone, which is not enough to move a number this close to a coin flip. With the prices this tight and the data this thin on what separates the sides, passing is the honest call.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "KC",
+      "verdict": "PASS",
+      "price": -131,
+      "book": "mybookieag",
+      "fair_estimate": 0.55,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books' own de-vigged number already makes Kansas City a modest favourite, so the price has the lean priced in.",
+          "evidence": [
+            {"path": "markets.moneyline.options[0].fair_probability", "value": 0.5555}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Kansas City allows fewer points per game on the season than Cincinnati, which supports the lean but is already visible to the market.",
+          "evidence": [
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 15.5},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 20.9167}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Cincinnati's quarterback is listed as limited with an ankle and no report status, and the quarterback for the game is only a projection, so the winner is hard to price off the numbers alone.",
+          "evidence": [
+            {"path": "sections.home.values.injuries.skill_players_listed[0].injury", "value": "Ankle"},
+            {"path": "sections.home.values.injuries.skill_players_listed[0].practice_status", "value": "limited"}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": -122,
+      "what_would_change_it": "Kansas City at -122 or better, or a report that Cincinnati's quarterback is ruled out, would change this call.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "KC -2.5",
+      "verdict": "PASS",
+      "price": -105,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The two sides of the spread are priced as a coin flip by the books' own de-vigged numbers, and the data does not show the number is wrong in points.",
+          "evidence": [
+            {"path": "markets.spread.options[0].fair_probability", "value": 0.5049},
+            {"path": "markets.spread.options[1].fair_probability", "value": 0.4951}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The number was first captured at 1.5 for Kansas City and has moved to 2.5, so the market has already moved toward Kansas City, to half a point off the key number 3.",
+          "evidence": [
+            {"path": "markets.spread.context.away_number_first_captured", "value": 1.5},
+            {"path": "markets.spread.options[0].line", "value": -2.5},
+            {"path": "sections.reference.values.key_numbers[0]", "value": 3}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Kansas City's recent form is strong but rests on a small window, and the season-long margins for the two teams are closer than the last 3 games suggest.",
+          "evidence": [
+            {"path": "sections.away.values.form.last_3.margin_per_game", "value": 10.3333},
+            {"path": "sections.away.values.form.season_to_date.margin_per_game", "value": 9.3333},
+            {"path": "sections.home.values.form.season_to_date.margin_per_game", "value": 6.3333}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": 100,
+      "what_would_change_it": "A quarterback change or a player ruled out on the injury report that moves the number off 2.5 would make me reconsider.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Under 49.5",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The total is sitting where it was first captured, and the books' own de-vigged numbers put the Under and Over level, so the price looks right.",
+          "evidence": [
+            {"path": "markets.total.context.number_first_captured", "value": 49.5},
+            {"path": "markets.total.options[0].fair_probability", "value": 0.5005},
+            {"path": "markets.total.options[1].fair_probability", "value": 0.4995}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The scoring figures point both ways: Cincinnati scores more per game than Kansas City, while Kansas City allows fewer points per game than Cincinnati, and the number already holds both.",
+          "evidence": [
+            {"path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 27.25},
+            {"path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 24.8333},
+            {"path": "sections.away.values.form.season_to_date.points_against_per_game", "value": 15.5},
+            {"path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 20.9167}
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Weather is missing for an outdoor game and Cincinnati's quarterback is listed as limited, either of which could move a total, so I cannot lean on a side.",
+          "evidence": [
+            {"path": "missing[1].item", "value": "weather"},
+            {"path": "sections.schedule.values.venue.roof", "value": "outdoors"}
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": 100,
+      "what_would_change_it": "A weather forecast showing heavy wind or cold, or a quarterback ruled out, that moves the number off 49.5 would change this call.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}
