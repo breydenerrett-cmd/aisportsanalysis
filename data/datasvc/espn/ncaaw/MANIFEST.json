@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2027.jsonl": {
-   "bytes": 3670798,
-   "newest": "2026-12-13T02:38:19Z",
-   "records": 6278,
-   "sha256": "cfb593ecafdc4976d06b9d4f2cc4e57155dde56cb0705a141c6622c7b424257d"
+   "bytes": 3681568,
+   "newest": "2026-12-13T15:00:16Z",
+   "records": 6295,
+   "sha256": "e9254d9412e763259ba76bc851b654dfd0d5ab5d3b1b4485f03afa95d64fde2b"
   },
   "standings_2026.jsonl": {
    "bytes": 218899,
@@ -32,8 +32,8 @@
    "sha256": "9fc64db3b51ad8a0892d5ac1c32dbe1289d9c88cf9e49a3ee1c5508b79f9f5e8"
   }
  },
- "generated_utc": "2026-12-13T11:55:00Z",
+ "generated_utc": "2026-12-13T15:00:23Z",
  "league": "ncaaw",
- "refreshed_utc": "2026-12-13T11:55:00Z",
+ "refreshed_utc": "2026-12-13T15:00:23Z",
  "title": "NCAA women's basketball (D1)"
 }
