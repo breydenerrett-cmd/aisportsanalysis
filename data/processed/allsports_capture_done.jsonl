@@ -55880,3 +55880,5 @@
 {"events": 17, "kind": "peek", "next_check_utc": "2026-12-13T11:59:47.610048Z", "observed_utc": "2026-12-13T05:59:47.610048Z", "sport_key": "boxing_boxing"}
 {"call_kind": "inplay", "credits": 1, "events": 30, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-13T05:59:47.610048Z", "regions": ["us"], "rows": 201, "sport_key": "basketball_ncaab", "stored": 201}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-13T05:59:47.610048Z", "regions": ["au"], "rows": 12, "sport_key": "cricket_test_match", "stored": 3}
+{"commence_utc": "2026-12-13T08:00:00Z", "event_id": "7913ef691a7527e4272843f724b16066", "kind": "phase", "observed_utc": "2026-12-13T06:10:01.105827Z", "phase": "t2h", "rows": 12, "sport_key": "soccer_australia_aleague"}
+{"call_kind": "pregame", "credits": 2, "events": 7, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-13T06:10:01.105827Z", "regions": ["us"], "rows": 30, "sport_key": "soccer_australia_aleague", "stored": 12}
