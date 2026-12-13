@@ -29741,3 +29741,12 @@
 {"away_score": 1.0, "away_team": "AS Roma", "commence_time": "2026-12-13T11:32:00Z", "completed": false, "event_id": "e13b3fcbc90c658c72551d15ac24dbff", "home_score": 1.0, "home_team": "Lazio", "kind": "score", "last_update": "2026-12-13T12:37:09Z", "observed_utc": "2026-12-13T12:37:17.014930+00:00", "outcome": "draw", "scores": [{"name": "Lazio", "score": "1"}, {"name": "AS Roma", "score": "1"}], "sport_key": "soccer_italy_serie_a"}
 {"credits": 2, "days_from": 3, "events": 20, "kind": "poll", "observed_utc": "2026-12-13T12:37:17.014930+00:00", "sport_key": "soccer_italy_serie_a"}
 {"errors": [], "events": 4, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-13T13:00:29.964211Z", "source": "espn_mma", "unmatched": 4, "unmatched_ids": ["a749b8e396e6b32c84358e66a34266d9", "2689887a46c7f3112bbd1a5abc34b973", "56f5df9c85bd6d84fd7a9063efc4e581", "579d237070d5d36330194867176cb694"], "void": 0, "written": 0}
+{"credits": 2, "days_from": 3, "events": 18, "kind": "poll", "observed_utc": "2026-12-13T13:20:00.135915+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 10, "kind": "poll", "observed_utc": "2026-12-13T13:20:00.135915+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-13T13:20:00.135915+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-13T13:20:00.135915+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-13T13:20:00.135915+00:00", "sport_key": "icehockey_pwhl"}
+{"away_score": null, "away_team": "New Zealand", "commence_time": "2026-12-17T00:30:00Z", "completed": false, "event_id": "28a98e754a51146ab58b2bdd1a14b842", "home_score": null, "home_team": "Australia", "kind": "score", "last_update": null, "observed_utc": "2026-12-13T13:20:00.135915+00:00", "outcome": null, "scores": null, "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-13T13:20:00.135915+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-13T13:20:00.135915+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-13T13:20:00.135915+00:00", "sport_key": "cricket_big_bash"}
