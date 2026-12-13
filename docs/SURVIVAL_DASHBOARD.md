@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-12-12 21:41Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-13 16:43Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-42** |
+| Days until 2026-10-31 | **-43** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,10 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-12 (1:30 pm PT run): no brief due; no MLB or NFL game today. Next NFL briefs Sunday 12-13.
-- Sample brief on prod serves graded NFL 12-10 MIN at NE (still the newest graded brief).
-- CI green (9:15 am PT 12-12 push). deploy-prod failed 11:13 am and 12:12 pm PT (Fly registry 502, health check timeout); 1:06 pm PT deploy green.
-- Production: /health 200; memory 459 MB of 850 (peak 649); restarted 1:28 pm PT, about 12 min after a deploy finished (52 unexplained by the watch's rule).
+- 2026-12-13 (8:30 am PT run): NFL briefs published for KC at CIN, IND at PHI, TB at BAL (10:00 am PT kickoffs); all three calls are passes.
+- Sample brief on prod serves graded NFL 12-10 MIN at NE (newest graded); today's briefs grade after the games.
+- CI green (2:15 pm PT 12-12 push). deploy-prod green (last three runs, newest 7:01 am PT).
+- Production: /health 200; memory 695 MB of 850 (peak 757); restarted 8:16 am PT, about an hour after the last deploy finished (53 unexplained by the watch's rule).
 - Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
