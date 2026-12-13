@@ -55876,3 +55876,7 @@
 {"call_kind": "pregame", "credits": 2, "events": 12, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-13T05:42:36.293873Z", "regions": ["us"], "rows": 103, "sport_key": "soccer_japan_j_league", "stored": 66}
 {"commence_utc": "2026-12-13T11:30:00Z", "event_id": "e13b3fcbc90c658c72551d15ac24dbff", "kind": "phase", "observed_utc": "2026-12-13T05:42:36.293873Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_italy_serie_a"}
 {"call_kind": "pregame", "credits": 2, "events": 16, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-13T05:42:36.293873Z", "regions": ["us"], "rows": 206, "sport_key": "soccer_italy_serie_a", "stored": 89}
+{"events": 48, "kind": "peek", "next_check_utc": "2026-12-13T11:59:47.610048Z", "observed_utc": "2026-12-13T05:59:47.610048Z", "sport_key": "americanfootball_ncaaf"}
+{"events": 17, "kind": "peek", "next_check_utc": "2026-12-13T11:59:47.610048Z", "observed_utc": "2026-12-13T05:59:47.610048Z", "sport_key": "boxing_boxing"}
+{"call_kind": "inplay", "credits": 1, "events": 30, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-13T05:59:47.610048Z", "regions": ["us"], "rows": 201, "sport_key": "basketball_ncaab", "stored": 201}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-13T05:59:47.610048Z", "regions": ["au"], "rows": 12, "sport_key": "cricket_test_match", "stored": 3}
