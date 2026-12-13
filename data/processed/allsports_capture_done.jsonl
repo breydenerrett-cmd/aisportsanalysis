@@ -55868,3 +55868,11 @@
 {"events": 2, "kind": "peek", "next_check_utc": "2026-12-13T11:29:13.130958Z", "observed_utc": "2026-12-13T05:29:13.130958Z", "sport_key": "soccer_italy_coppa_italia"}
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-13T11:29:13.130958Z", "observed_utc": "2026-12-13T05:29:13.130958Z", "sport_key": "soccer_uefa_europa_conference_league"}
 {"events": 8, "kind": "peek", "next_check_utc": "2026-12-13T11:29:13.130958Z", "observed_utc": "2026-12-13T05:29:13.130958Z", "sport_key": "soccer_uefa_nations_league"}
+{"commence_utc": "2026-12-13T06:00:00Z", "event_id": "67c9f8499e6ada7cf4ccac9810a98238", "kind": "phase", "observed_utc": "2026-12-13T05:42:36.293873Z", "phase": "t30m", "rows": 3, "sport_key": "basketball_nbl"}
+{"call_kind": "pregame", "credits": 3, "events": 2, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-13T05:42:36.293873Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_nbl", "stored": 3}
+{"commence_utc": "2026-12-13T06:00:00Z", "event_id": "94aad591d2ad258595da052911bb88ad", "kind": "phase", "observed_utc": "2026-12-13T05:42:36.293873Z", "phase": "t30m", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"commence_utc": "2026-12-13T06:00:00Z", "event_id": "60ff02dcb9daad99db30a493eadac083", "kind": "phase", "observed_utc": "2026-12-13T05:42:36.293873Z", "phase": "t30m", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"commence_utc": "2026-12-13T06:00:00Z", "event_id": "91dba94279f4d21b3c8ad3abdf5bcad5", "kind": "phase", "observed_utc": "2026-12-13T05:42:36.293873Z", "phase": "t30m", "rows": 13, "sport_key": "soccer_japan_j_league"}
+{"call_kind": "pregame", "credits": 2, "events": 12, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-13T05:42:36.293873Z", "regions": ["us"], "rows": 103, "sport_key": "soccer_japan_j_league", "stored": 66}
+{"commence_utc": "2026-12-13T11:30:00Z", "event_id": "e13b3fcbc90c658c72551d15ac24dbff", "kind": "phase", "observed_utc": "2026-12-13T05:42:36.293873Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_italy_serie_a"}
+{"call_kind": "pregame", "credits": 2, "events": 16, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-13T05:42:36.293873Z", "regions": ["us"], "rows": 206, "sport_key": "soccer_italy_serie_a", "stored": 89}
