@@ -1134,3 +1134,6 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-13T18:19:49.791545Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-13T18:44:56.682794Z", "phase": "refresh"}
 {"game_id": "2026_14_LAC_LV", "observed_utc": "2026-12-13T19:15:10.476740Z", "phase": "t2h"}
+{"game_id": "2026_14_NYG_SEA", "observed_utc": "2026-12-13T19:43:25.119787Z", "phase": "t2h"}
+{"game_id": "2026_14_LA_SF", "observed_utc": "2026-12-13T19:43:25.119787Z", "phase": "t2h"}
+{"game_id": "2026_14_BUF_GB", "observed_utc": "2026-12-13T19:43:25.119787Z", "phase": "t6h"}
