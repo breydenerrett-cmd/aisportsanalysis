@@ -14,10 +14,10 @@
    "sha256": "fae929b106731cb3130bdc4e274b89f3aef1e8f42fbb9cc420ca5cf7ced2b90e"
   },
   "team_games_2026.jsonl": {
-   "bytes": 119693,
-   "newest": "2026-12-13T21:47:26Z",
-   "records": 140,
-   "sha256": "4a849e4a925d9fb86eb967f938459e588c0dab0c667691b686095e469c9c905b"
+   "bytes": 121404,
+   "newest": "2026-12-14T17:16:38Z",
+   "records": 142,
+   "sha256": "ec683f4612a31bbf79e7675b11543a0f1078504508fb804f7930cfcda081b13a"
   },
   "teams.jsonl": {
    "bytes": 5840,
@@ -26,8 +26,8 @@
    "sha256": "ca00410ccb3ed6fe7d987ec9eec7751148b99c6f09298290642c8dc2aa235e60"
   }
  },
- "generated_utc": "2026-12-14T13:55:28Z",
+ "generated_utc": "2026-12-14T17:16:39Z",
  "league": "ligue1",
- "refreshed_utc": "2026-12-14T13:55:28Z",
+ "refreshed_utc": "2026-12-14T17:16:39Z",
  "title": "Ligue 1"
 }
