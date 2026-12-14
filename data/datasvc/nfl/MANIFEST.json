@@ -22,10 +22,10 @@
  },
  "files": {
   "games.jsonl": {
-   "bytes": 1790021,
-   "newest": "2026-12-13T18:00:00Z",
+   "bytes": 1789926,
+   "newest": "2026-12-13T21:25:00Z",
    "records": 1696,
-   "sha256": "27b5bd28dad2155d6e9b9c8edbdd16613b17c0774396ec6fcb0721f237dd0d7f"
+   "sha256": "02c9899c9f6acf9ef79d2f33ac5d9248780052b25c8e0e8c8bb5e62247fba489"
   },
   "injuries.jsonl": {
    "bytes": 9618132,
@@ -34,21 +34,21 @@
    "sha256": "b5ed84f3c6d9728b36d1db5c5ae711621ae48bd7e7c9734df83212ba77e69590"
   },
   "player_games.jsonl": {
-   "bytes": 10570772,
-   "newest": "2026-12-11T01:15:00Z",
-   "records": 17111,
-   "sha256": "e78185716bd9b598a99c6b81e9c5ed77565c44425a97ce07f5f748ac7344785f"
+   "bytes": 10746373,
+   "newest": "2026-12-13T21:25:00Z",
+   "records": 17395,
+   "sha256": "e46471dc592d3d5310df51ec81e4ed2e98f86baf7978d2faa23a5b19a03e2a25"
   },
   "team_games.jsonl": {
-   "bytes": 3343048,
-   "newest": "2026-12-13T18:00:00Z",
+   "bytes": 3342305,
+   "newest": "2026-12-13T21:25:00Z",
    "records": 3392,
-   "sha256": "74d2bb3bc8c970caa3378dd0bb2f8c53ce119e22c3a5aca0ea9fd81762cff167"
+   "sha256": "f93ba964a68d3a01f7d6f9fb63178249ec87d960455bbd44dd1e939731f350b2"
   }
  },
- "generated_utc": "2026-12-13T21:41:21Z",
+ "generated_utc": "2026-12-14T02:00:23Z",
  "last_run": {
-  "finished_utc": "2026-12-13T21:41:21Z",
+  "finished_utc": "2026-12-14T02:00:23Z",
   "games": 30,
   "injuries": 0,
   "kind": "update",
@@ -62,22 +62,22 @@
     },
     "player_stats": {
      "dropped_no_player_id": 14,
-     "dropped_not_offense": 9019,
-     "kept": 4422,
-     "rows": 13455
+     "dropped_not_offense": 9560,
+     "kept": 4706,
+     "rows": 14280
     },
     "team_games": 544,
-    "team_stats_rows": 388,
+    "team_stats_rows": 412,
     "team_stats_unmatched": []
    }
   },
-  "player_games": 0,
+  "player_games": 284,
   "seasons": [
    2026
   ],
-  "started_utc": "2026-12-13T21:41:16Z",
+  "started_utc": "2026-12-14T02:00:20Z",
   "stopped": null,
-  "team_games": 18
+  "team_games": 24
  },
  "last_run_errors": 0,
  "sources": {

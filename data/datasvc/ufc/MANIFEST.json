@@ -1,22 +1,22 @@
 {
  "files": {
   "bouts.jsonl": {
-   "bytes": 1478957,
-   "newest": "2026-12-13T00:00Z",
+   "bytes": 1479050,
+   "newest": "2026-12-13T02:00Z",
    "records": 1749,
-   "sha256": "39dddd7aedbfd23581d4160f877162423465c4ff154d5fbc77e2112513030149"
+   "sha256": "fc7650f448bae1e885c227bcd44432166ca1816f16ac22480560392a3a4404ac"
   },
   "events.jsonl": {
-   "bytes": 81054,
+   "bytes": 81042,
    "newest": "2026-12-12T22:00Z",
    "records": 157,
-   "sha256": "3a5b225e6e603299e626fcc6a0f7d3b997125ac367bac2d15b18d8e9a3ae1bd6"
+   "sha256": "7dd30b4937cc39257f0b9d80b70da8d2927174787bbd25ecb21137eebe41f50a"
   },
   "fight_stats.jsonl": {
-   "bytes": 5945621,
-   "newest": "2026-12-13T00:00Z",
-   "records": 3452,
-   "sha256": "97b6395d1ca12a5341f97298a34dd6ad4cd26543dc3d96ac16c5647a5dff4e3a"
+   "bytes": 5966202,
+   "newest": "2026-12-13T02:00Z",
+   "records": 3464,
+   "sha256": "15a32de4774c74e9ccdc12a1afd2c9e1ee3b0500283c087076ebb3dbfdf232cc"
   },
   "fighters.jsonl": {
    "bytes": 612155,
@@ -25,10 +25,10 @@
    "sha256": "9824734113561cc3c2c84492f08e1aaf353de5a1183502e507616b9a4fff1a8d"
   },
   "odds.jsonl": {
-   "bytes": 6349239,
-   "newest": "2026-12-13T01:54:48Z",
+   "bytes": 6349794,
+   "newest": "2026-12-14T02:00:14Z",
    "records": 4138,
-   "sha256": "1a67c734fe731b50cc247d12d9edf68207ed80347ac721a96dcd40ec47dae2a9"
+   "sha256": "db33e757fbe381d78698980d1028bd37c98e5c6096a2393fc4fce8c5d43777ac"
   },
   "ufccom_profiles.jsonl": {
    "bytes": 1263862,
@@ -37,17 +37,17 @@
    "sha256": "f9d7f7ec8aa1bf8e6c6f556c4a324c4546537888cfff4654f15de97323098267"
   }
  },
- "generated_utc": "2026-12-13T01:54:48Z",
+ "generated_utc": "2026-12-14T02:00:20Z",
  "last_run": {
   "bouts": 42,
   "events": 3,
-  "fight_stats": 42,
+  "fight_stats": 54,
   "fighters": 0,
-  "finished_utc": "2026-12-13T01:54:48Z",
+  "finished_utc": "2026-12-14T02:00:20Z",
   "kind": "update",
-  "odds": 37,
+  "odds": 39,
   "profiles": 0,
-  "started_utc": "2026-12-13T01:53:42Z",
+  "started_utc": "2026-12-14T01:59:11Z",
   "stopped": null
  },
  "last_run_errors": 0
