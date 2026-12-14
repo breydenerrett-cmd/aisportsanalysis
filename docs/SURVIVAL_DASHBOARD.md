@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-12-13 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-14 16:41Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-43** |
+| Days until 2026-10-31 | **-44** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -70,8 +70,8 @@ Read from `docs/sales/outreach_queue.csv`, people only. A forum thread is a publ
 - **MLB previous** (Our first card rule; 2026-09-10..2026-09-22): n=230: 151-79, +7.98u, ROI +3.5%
   - game: n=113: 73-40, +7.61u, ROI +6.7%
   - prop: n=117: 78-39, +0.38u, ROI +0.3%
-- **NFL current** (Our NFL value rule; 2026-09-27..2026-11-26): n=7: 3-4, -0.35u (too few for a rate)
-  - game: n=7: 3-4, -0.35u (too few for a rate)
+- **NFL current** (Our NFL value rule; 2026-09-27..2026-12-13): n=8: 3-5, -1.35u (too few for a rate)
+  - game: n=8: 3-5, -1.35u (too few for a rate)
 - **NFL previous** (Our first NFL rule; 2026-09-17..2026-09-21): n=10: 7-3, -0.26u (too few for a rate)
   - game: n=10: 7-3, -0.26u (too few for a rate)
 - **MMA current** (Our UFC card; 2026-09-22..2026-10-03): n=9: 8-1, +4.80u (too few for a rate)
@@ -151,10 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-13 (1:30 pm PT run): NFL brief published for BUF at GB (5:20 pm PT); all three calls are passes. Morning briefs KC at CIN, IND at PHI, TB at BAL graded.
-- Sample brief points at graded NFL 12-13 KC at CIN; prod picks it up after the next deploy.
-- CI green (9:15 am PT push). deploy-prod green (last three runs, newest 1:12 pm PT).
-- Production: /health 200; memory 298 MB of 850 (peak 637); restarted 1:34 pm PT, about 12 min after the last deploy finished (54 unexplained by the watch's rule).
+- 2026-12-14 (8:30 am PT run): NFL SNF BUF at GB graded (all three calls passes); NFL 12-13 complete (4 briefs).
+- Sample brief points at graded BUF at GB 12-13; prod serves KC at CIN until the next deploy.
+- CI green (2:15 pm PT 12-13 push). deploy-prod green (last three runs, newest 7:01 am PT).
+- Production: /health 200; memory 618 MB of 850, peak 842; restarted 7:02 am PT by a deploy (54 unexplained so far).
 - Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
