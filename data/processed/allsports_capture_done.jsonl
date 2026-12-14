@@ -57074,3 +57074,12 @@
 {"events": 12, "kind": "peek", "next_check_utc": "2026-12-14T21:52:27.727347Z", "observed_utc": "2026-12-14T15:52:27.727347Z", "sport_key": "soccer_japan_j_league"}
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-14T21:52:27.727347Z", "observed_utc": "2026-12-14T15:52:27.727347Z", "sport_key": "soccer_netherlands_eredivisie"}
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-14T21:52:27.727347Z", "observed_utc": "2026-12-14T15:52:27.727347Z", "sport_key": "soccer_uefa_champs_league_women"}
+{"commence_utc": "2026-12-14T16:30:00Z", "event_id": "1ba93c0497ed5ebd4300fb0438b05214", "kind": "phase", "observed_utc": "2026-12-14T16:21:38.790702Z", "phase": "t30m", "rows": 6, "sport_key": "icehockey_liiga"}
+{"call_kind": "pregame", "credits": 3, "events": 6, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T16:21:38.790702Z", "regions": ["us"], "rows": 36, "sport_key": "icehockey_liiga", "stored": 18}
+{"commence_utc": "2026-12-14T17:00:00Z", "event_id": "a49ec311a7de09c9c80a2448b642b041", "kind": "phase", "observed_utc": "2026-12-14T16:21:38.790702Z", "phase": "t24h", "rows": 3, "sport_key": "basketball_wncaab"}
+{"commence_utc": "2026-12-14T17:00:00Z", "event_id": "a49ec311a7de09c9c80a2448b642b041", "kind": "phase", "observed_utc": "2026-12-14T16:21:38.790702Z", "phase": "t6h", "rows": 3, "sport_key": "basketball_wncaab"}
+{"commence_utc": "2026-12-14T17:00:00Z", "event_id": "a49ec311a7de09c9c80a2448b642b041", "kind": "phase", "observed_utc": "2026-12-14T16:21:38.790702Z", "phase": "t2h", "rows": 3, "sport_key": "basketball_wncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T16:21:38.790702Z", "regions": ["us"], "rows": 20, "sport_key": "basketball_wncaab", "stored": 20}
+{"commence_utc": "2026-12-14T18:00:00Z", "event_id": "7c5fde1cdc8e1f1e9437d7e5f9a8bb12", "kind": "phase", "observed_utc": "2026-12-14T16:21:38.790702Z", "phase": "t2h", "rows": 15, "sport_key": "soccer_poland_ekstraklasa"}
+{"call_kind": "pregame", "credits": 2, "events": 3, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T16:21:38.790702Z", "regions": ["us"], "rows": 37, "sport_key": "soccer_poland_ekstraklasa", "stored": 15}
+{"call_kind": "inplay", "credits": 1, "events": 11, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T16:21:38.790702Z", "regions": ["us"], "rows": 93, "sport_key": "basketball_ncaab", "stored": 93}
