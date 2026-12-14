@@ -57029,3 +57029,5 @@
 {"events": 7, "kind": "peek", "next_check_utc": "2026-12-14T19:28:24.320437Z", "observed_utc": "2026-12-14T13:28:24.320437Z", "sport_key": "icehockey_sweden_hockey_league"}
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-14T13:58:24.320437Z", "observed_utc": "2026-12-14T13:28:24.320437Z", "sport_key": "soccer_saudi_arabia_pro_league"}
 {"events": 12, "kind": "peek", "next_check_utc": "2026-12-14T17:00:00Z", "observed_utc": "2026-12-14T13:28:24.320437Z", "sport_key": "soccer_spain_copa_del_rey"}
+{"commence_utc": "2026-12-14T19:30:00Z", "event_id": "eff2ab2479ee721c1adb512cfe297f9a", "kind": "phase", "observed_utc": "2026-12-14T13:41:34.220756Z", "phase": "t6h", "rows": 11, "sport_key": "soccer_spain_segunda_division"}
+{"call_kind": "pregame", "credits": 2, "events": 12, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T13:41:34.220756Z", "regions": ["us"], "rows": 116, "sport_key": "soccer_spain_segunda_division", "stored": 11}
