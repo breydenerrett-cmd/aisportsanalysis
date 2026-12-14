@@ -56936,3 +56936,4 @@
 {"events": 0, "kind": "peek", "next_check_utc": "2026-12-14T10:25:15.813085Z", "observed_utc": "2026-12-14T04:25:15.813085Z", "sport_key": "soccer_mexico_ligamx"}
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-14T10:25:15.813085Z", "observed_utc": "2026-12-14T04:25:15.813085Z", "sport_key": "soccer_uefa_champs_league"}
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-14T10:25:15.813085Z", "observed_utc": "2026-12-14T04:25:15.813085Z", "sport_key": "soccer_uefa_europa_league"}
+{"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T04:39:44.547854Z", "regions": ["us"], "rows": 59, "sport_key": "basketball_nba", "stored": 59}
