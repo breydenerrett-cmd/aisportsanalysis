@@ -56977,3 +56977,7 @@
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-14T15:06:05.861720Z", "observed_utc": "2026-12-14T09:06:05.861720Z", "sport_key": "soccer_germany_bundesliga"}
 {"events": 20, "kind": "peek", "next_check_utc": "2026-12-14T15:06:05.861720Z", "observed_utc": "2026-12-14T09:06:05.861720Z", "sport_key": "soccer_germany_liga3"}
 {"events": 10, "kind": "peek", "next_check_utc": "2026-12-14T15:06:05.861720Z", "observed_utc": "2026-12-14T09:06:05.861720Z", "sport_key": "soccer_italy_serie_b"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-14T15:35:51.731787Z", "observed_utc": "2026-12-14T09:35:51.731787Z", "sport_key": "soccer_germany_bundesliga2"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-14T15:35:51.731787Z", "observed_utc": "2026-12-14T09:35:51.731787Z", "sport_key": "soccer_japan_j_league"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-14T15:35:51.731787Z", "observed_utc": "2026-12-14T09:35:51.731787Z", "sport_key": "soccer_netherlands_eredivisie"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-14T15:35:51.731787Z", "observed_utc": "2026-12-14T09:35:51.731787Z", "sport_key": "soccer_uefa_champs_league_women"}
