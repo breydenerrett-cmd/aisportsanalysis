@@ -57004,3 +57004,15 @@
 {"call_kind": "pregame", "credits": 2, "events": 22, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T11:42:01.260842Z", "regions": ["us"], "rows": 195, "sport_key": "soccer_italy_serie_a", "stored": 36}
 {"commence_utc": "2026-12-14T18:00:00Z", "event_id": "7c5fde1cdc8e1f1e9437d7e5f9a8bb12", "kind": "phase", "observed_utc": "2026-12-14T12:11:34.674730Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_poland_ekstraklasa"}
 {"call_kind": "pregame", "credits": 2, "events": 3, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T12:11:34.674730Z", "regions": ["us"], "rows": 37, "sport_key": "soccer_poland_ekstraklasa", "stored": 15}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "aussierules_afl"}
+{"events": 14, "kind": "peek", "next_check_utc": "2026-12-14T16:00:00Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "basketball_euroleague"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "rugbyleague_nrl"}
+{"events": 3, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "rugbyunion_six_nations"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "soccer_england_efl_cup"}
+{"events": 15, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "soccer_england_league1"}
+{"events": 13, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "soccer_england_league2"}
+{"events": 0, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "soccer_france_coupe_de_france"}
+{"events": 2, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "soccer_italy_coppa_italia"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "soccer_switzerland_superleague"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "soccer_uefa_europa_conference_league"}
+{"events": 8, "kind": "peek", "next_check_utc": "2026-12-14T18:28:37.473432Z", "observed_utc": "2026-12-14T12:28:37.473432Z", "sport_key": "soccer_uefa_nations_league"}
