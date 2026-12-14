@@ -30356,3 +30356,14 @@
 {"away_score": null, "away_team": "Estoril", "commence_time": "2026-12-22T20:45:00Z", "completed": false, "event_id": "4f1841a9aef77583f8479fb1c91b014b", "home_score": null, "home_team": "Sporting Lisbon", "kind": "score", "last_update": null, "observed_utc": "2026-12-14T21:42:07.848776+00:00", "outcome": null, "scores": null, "sport_key": "soccer_portugal_primeira_liga"}
 {"credits": 2, "days_from": 3, "events": 17, "kind": "poll", "observed_utc": "2026-12-14T21:42:07.848776+00:00", "sport_key": "soccer_portugal_primeira_liga"}
 {"errors": [], "events": 2, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-14T21:42:09.456727Z", "source": "espn_mma", "unmatched": 2, "unmatched_ids": ["56f5df9c85bd6d84fd7a9063efc4e581", "579d237070d5d36330194867176cb694"], "void": 0, "written": 0}
+{"credits": 2, "days_from": 3, "events": 11, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 18, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "cricket_odi"}
+{"away_score": 4.0, "away_team": "Buffalo Sabres", "commence_time": "2026-12-14T19:09:15Z", "completed": true, "event_id": "ab2c2eacc35e29d9a522b0a69d0a8f3b", "home_score": 3.0, "home_team": "Ottawa Senators", "kind": "score", "last_update": "2026-12-14T22:40:19Z", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "outcome": "away", "scores": [{"name": "Ottawa Senators", "score": "3"}, {"name": "Buffalo Sabres", "score": "4"}], "sport_key": "icehockey_nhl"}
+{"credits": 2, "days_from": 3, "events": 37, "kind": "poll", "observed_utc": "2026-12-14T22:40:32.300538+00:00", "sport_key": "icehockey_nhl"}
