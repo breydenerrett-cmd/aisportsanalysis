@@ -56996,3 +56996,9 @@
 {"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T11:00:43.135873Z", "regions": ["us"], "rows": 81, "sport_key": "soccer_greece_super_league", "stored": 13}
 {"commence_utc": "2026-12-14T17:00:00Z", "event_id": "8d9df539be577e09b30caf4c40cf429b", "kind": "phase", "observed_utc": "2026-12-14T11:00:43.135873Z", "phase": "t6h", "rows": 13, "sport_key": "soccer_turkey_super_league"}
 {"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T11:00:43.135873Z", "regions": ["us"], "rows": 87, "sport_key": "soccer_turkey_super_league", "stored": 13}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-14T17:42:01.260842Z", "observed_utc": "2026-12-14T11:42:01.260842Z", "sport_key": "icehockey_mestis"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-14T17:42:01.260842Z", "observed_utc": "2026-12-14T11:42:01.260842Z", "sport_key": "soccer_germany_dfb_pokal"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-14T17:42:01.260842Z", "observed_utc": "2026-12-14T11:42:01.260842Z", "sport_key": "soccer_spl"}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-14T17:42:01.260842Z", "observed_utc": "2026-12-14T11:42:01.260842Z", "sport_key": "soccer_usa_mls"}
+{"commence_utc": "2026-12-14T17:30:00Z", "event_id": "782e788027c3b83404872cc28710d661", "kind": "phase", "observed_utc": "2026-12-14T11:42:01.260842Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_italy_serie_a"}
+{"call_kind": "pregame", "credits": 2, "events": 22, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T11:42:01.260842Z", "regions": ["us"], "rows": 195, "sport_key": "soccer_italy_serie_a", "stored": 36}
