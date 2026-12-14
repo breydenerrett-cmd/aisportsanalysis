@@ -30234,3 +30234,13 @@
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-14T13:41:38.273001+00:00", "sport_key": "cricket_big_bash"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-14T13:41:38.273001+00:00", "sport_key": "cricket_odi"}
 {"errors": [], "events": 2, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-14T14:37:53.219571Z", "source": "espn_mma", "unmatched": 2, "unmatched_ids": ["56f5df9c85bd6d84fd7a9063efc4e581", "579d237070d5d36330194867176cb694"], "void": 0, "written": 0}
+{"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-14T15:52:30.994986+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 18, "kind": "poll", "observed_utc": "2026-12-14T15:52:30.994986+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-14T15:52:30.994986+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-14T15:52:30.994986+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-14T15:52:30.994986+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-14T15:52:30.994986+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-14T15:52:30.994986+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-14T15:52:30.994986+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-14T15:52:30.994986+00:00", "sport_key": "cricket_odi"}
+{"errors": [], "events": 2, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-14T15:52:36.837344Z", "source": "espn_mma", "unmatched": 2, "unmatched_ids": ["56f5df9c85bd6d84fd7a9063efc4e581", "579d237070d5d36330194867176cb694"], "void": 0, "written": 0}
