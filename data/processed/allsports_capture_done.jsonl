@@ -56981,3 +56981,5 @@
 {"events": 12, "kind": "peek", "next_check_utc": "2026-12-14T15:35:51.731787Z", "observed_utc": "2026-12-14T09:35:51.731787Z", "sport_key": "soccer_japan_j_league"}
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-14T15:35:51.731787Z", "observed_utc": "2026-12-14T09:35:51.731787Z", "sport_key": "soccer_netherlands_eredivisie"}
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-14T15:35:51.731787Z", "observed_utc": "2026-12-14T09:35:51.731787Z", "sport_key": "soccer_uefa_champs_league_women"}
+{"commence_utc": "2026-12-14T16:00:00Z", "event_id": "ade0901d6061c1bd87c96db1f08147af", "kind": "phase", "observed_utc": "2026-12-14T10:22:31.844632Z", "phase": "t6h", "rows": 30, "sport_key": "basketball_ncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 11, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T10:22:31.844632Z", "regions": ["us"], "rows": 313, "sport_key": "basketball_ncaab", "stored": 313}
