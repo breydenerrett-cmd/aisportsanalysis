@@ -57250,3 +57250,5 @@
 {"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T20:18:14.003437Z", "regions": ["us"], "rows": 53, "sport_key": "soccer_portugal_primeira_liga", "stored": 8}
 {"call_kind": "inplay", "credits": 1, "events": 21, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T20:18:14.003437Z", "regions": ["us"], "rows": 132, "sport_key": "soccer_spain_la_liga", "stored": 5}
 {"call_kind": "inplay", "credits": 1, "events": 12, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T20:18:14.003437Z", "regions": ["us"], "rows": 74, "sport_key": "soccer_spain_segunda_division", "stored": 5}
+{"commence_utc": "2026-12-15T00:10:00Z", "event_id": "c4649c4ee56efffa22f0aad2beac71dc", "kind": "phase", "observed_utc": "2026-12-14T20:45:28.354275Z", "phase": "lock180", "rows": 36, "sport_key": "icehockey_nhl"}
+{"call_kind": "pregame", "credits": 3, "events": 16, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T20:45:28.354275Z", "regions": ["us"], "rows": 447, "sport_key": "icehockey_nhl", "stored": 447}
