@@ -56989,3 +56989,10 @@
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-14T16:33:01.820566Z", "observed_utc": "2026-12-14T10:33:01.820566Z", "sport_key": "soccer_uefa_europa_league"}
 {"commence_utc": "2026-12-14T16:30:00Z", "event_id": "1ba93c0497ed5ebd4300fb0438b05214", "kind": "phase", "observed_utc": "2026-12-14T10:33:01.820566Z", "phase": "t6h", "rows": 6, "sport_key": "icehockey_liiga"}
 {"call_kind": "pregame", "credits": 3, "events": 6, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T10:33:01.820566Z", "regions": ["us"], "rows": 36, "sport_key": "icehockey_liiga", "stored": 18}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-14T17:00:43.135873Z", "observed_utc": "2026-12-14T11:00:43.135873Z", "sport_key": "cricket_odi"}
+{"commence_utc": "2026-12-14T17:00:00Z", "event_id": "ffe5acf14de6464d0d863c750f77103c", "kind": "phase", "observed_utc": "2026-12-14T11:00:43.135873Z", "phase": "t6h", "rows": 14, "sport_key": "soccer_germany_bundesliga_women"}
+{"call_kind": "pregame", "credits": 2, "events": 1, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T11:00:43.135873Z", "regions": ["eu"], "rows": 14, "sport_key": "soccer_germany_bundesliga_women", "stored": 14}
+{"commence_utc": "2026-12-14T17:00:00Z", "event_id": "c6f3d0ef3df7322d2f0ef392a84a9138", "kind": "phase", "observed_utc": "2026-12-14T11:00:43.135873Z", "phase": "t6h", "rows": 13, "sport_key": "soccer_greece_super_league"}
+{"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T11:00:43.135873Z", "regions": ["us"], "rows": 81, "sport_key": "soccer_greece_super_league", "stored": 13}
+{"commence_utc": "2026-12-14T17:00:00Z", "event_id": "8d9df539be577e09b30caf4c40cf429b", "kind": "phase", "observed_utc": "2026-12-14T11:00:43.135873Z", "phase": "t6h", "rows": 13, "sport_key": "soccer_turkey_super_league"}
+{"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T11:00:43.135873Z", "regions": ["us"], "rows": 87, "sport_key": "soccer_turkey_super_league", "stored": 13}
