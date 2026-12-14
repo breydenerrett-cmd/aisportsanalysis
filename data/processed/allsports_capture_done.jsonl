@@ -56926,3 +56926,5 @@
 {"commence_utc": "2026-12-15T03:10:00Z", "event_id": "7ba233f382e63016355e276684b26426", "kind": "phase", "observed_utc": "2026-12-14T03:26:52.781629Z", "phase": "t24h", "rows": 36, "sport_key": "icehockey_nhl"}
 {"call_kind": "pregame", "credits": 3, "events": 6, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T03:26:52.781629Z", "regions": ["us"], "rows": 196, "sport_key": "icehockey_nhl", "stored": 196}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T03:26:52.781629Z", "regions": ["us"], "rows": 4, "sport_key": "soccer_mexico_ligamx", "stored": 4}
+{"commence_utc": "2026-12-15T03:30:00Z", "event_id": "072b374e72502901943a62be9914c08d", "kind": "phase", "observed_utc": "2026-12-14T03:43:53.221135Z", "phase": "t24h", "rows": 1, "sport_key": "cricket_international_t20"}
+{"call_kind": "pregame", "credits": 1, "events": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T03:43:53.221135Z", "regions": ["us"], "rows": 1, "sport_key": "cricket_international_t20", "stored": 1}
