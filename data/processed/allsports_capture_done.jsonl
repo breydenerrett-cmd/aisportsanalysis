@@ -56944,3 +56944,7 @@
 {"call_kind": "pregame", "credits": 3, "events": 10, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T04:53:41.851169Z", "regions": ["us"], "rows": 221, "sport_key": "basketball_nba", "stored": 221}
 {"commence_utc": "2026-12-15T02:10:00Z", "event_id": "522e09623b9c203304b3d3d82d727fd4", "kind": "phase", "observed_utc": "2026-12-14T05:21:05.822705Z", "phase": "t24h", "rows": 18, "sport_key": "basketball_nba"}
 {"call_kind": "pregame", "credits": 3, "events": 11, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T05:21:05.822705Z", "regions": ["us"], "rows": 281, "sport_key": "basketball_nba", "stored": 281}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-14T11:38:02.488064Z", "observed_utc": "2026-12-14T05:38:02.488064Z", "sport_key": "icehockey_mestis"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-14T11:38:02.488064Z", "observed_utc": "2026-12-14T05:38:02.488064Z", "sport_key": "soccer_germany_dfb_pokal"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-14T11:38:02.488064Z", "observed_utc": "2026-12-14T05:38:02.488064Z", "sport_key": "soccer_spl"}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-14T11:38:02.488064Z", "observed_utc": "2026-12-14T05:38:02.488064Z", "sport_key": "soccer_usa_mls"}
