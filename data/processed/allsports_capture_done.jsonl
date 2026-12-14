@@ -56968,3 +56968,5 @@
 {"events": 7, "kind": "peek", "next_check_utc": "2026-12-14T13:21:21.285747Z", "observed_utc": "2026-12-14T07:21:21.285747Z", "sport_key": "icehockey_sweden_hockey_league"}
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-14T13:21:21.285747Z", "observed_utc": "2026-12-14T07:21:21.285747Z", "sport_key": "soccer_saudi_arabia_pro_league"}
 {"events": 1, "kind": "peek", "next_check_utc": "2026-12-14T13:21:21.285747Z", "observed_utc": "2026-12-14T07:21:21.285747Z", "sport_key": "soccer_spain_copa_del_rey"}
+{"commence_utc": "2026-12-15T08:15:00Z", "event_id": "354f7c285b74d670261dc358d9591222", "kind": "phase", "observed_utc": "2026-12-14T08:17:31.559145Z", "phase": "t24h", "rows": 9, "sport_key": "cricket_big_bash"}
+{"call_kind": "pregame", "credits": 1, "events": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T08:17:31.559145Z", "regions": ["au"], "rows": 20, "sport_key": "cricket_big_bash", "stored": 9}
