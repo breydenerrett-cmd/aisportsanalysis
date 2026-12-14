@@ -57327,3 +57327,11 @@
 {"call_kind": "pregame", "credits": 3, "events": 15, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T23:04:30.520906Z", "regions": ["us"], "rows": 456, "sport_key": "icehockey_nhl", "stored": 456}
 {"commence_utc": "2026-12-15T23:00:00Z", "event_id": "8a40d0329e1294fd429bb8fb430c9979", "kind": "phase", "observed_utc": "2026-12-14T23:04:30.520906Z", "phase": "t24h", "rows": 18, "sport_key": "basketball_ncaab"}
 {"call_kind": "pregame", "credits": 3, "events": 45, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T23:04:30.520906Z", "regions": ["us"], "rows": 961, "sport_key": "basketball_ncaab", "stored": 961}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-15T05:18:18.855464Z", "observed_utc": "2026-12-14T23:18:18.855464Z", "sport_key": "cricket_odi"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-15T05:18:18.855464Z", "observed_utc": "2026-12-14T23:18:18.855464Z", "sport_key": "handball_germany_bundesliga"}
+{"commence_utc": "2026-12-15T01:10:00Z", "event_id": "c4840ea749393e514e5c22fa27b3ee75", "kind": "phase", "observed_utc": "2026-12-14T23:18:18.855464Z", "phase": "t2h", "rows": 35, "sport_key": "basketball_nba"}
+{"commence_utc": "2026-12-15T01:10:00Z", "event_id": "c1a10c3775ac149135effcb2e95d48e8", "kind": "phase", "observed_utc": "2026-12-14T23:18:18.855464Z", "phase": "t2h", "rows": 36, "sport_key": "basketball_nba"}
+{"commence_utc": "2026-12-15T01:10:00Z", "event_id": "288428111619a0d62ffbfe45224bf9f9", "kind": "phase", "observed_utc": "2026-12-14T23:18:18.855464Z", "phase": "t2h", "rows": 36, "sport_key": "basketball_nba"}
+{"call_kind": "pregame", "credits": 3, "events": 11, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-14T23:18:18.855464Z", "regions": ["us"], "rows": 391, "sport_key": "basketball_nba", "stored": 391}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T23:18:18.855464Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_wncaab", "stored": 3}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-14T23:18:18.855464Z", "regions": ["us"], "rows": 2, "sport_key": "soccer_chile_campeonato", "stored": 2}
