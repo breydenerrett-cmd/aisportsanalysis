@@ -57002,3 +57002,5 @@
 {"events": 1, "kind": "peek", "next_check_utc": "2026-12-14T17:42:01.260842Z", "observed_utc": "2026-12-14T11:42:01.260842Z", "sport_key": "soccer_usa_mls"}
 {"commence_utc": "2026-12-14T17:30:00Z", "event_id": "782e788027c3b83404872cc28710d661", "kind": "phase", "observed_utc": "2026-12-14T11:42:01.260842Z", "phase": "t6h", "rows": 18, "sport_key": "soccer_italy_serie_a"}
 {"call_kind": "pregame", "credits": 2, "events": 22, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T11:42:01.260842Z", "regions": ["us"], "rows": 195, "sport_key": "soccer_italy_serie_a", "stored": 36}
+{"commence_utc": "2026-12-14T18:00:00Z", "event_id": "7c5fde1cdc8e1f1e9437d7e5f9a8bb12", "kind": "phase", "observed_utc": "2026-12-14T12:11:34.674730Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_poland_ekstraklasa"}
+{"call_kind": "pregame", "credits": 2, "events": 3, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-14T12:11:34.674730Z", "regions": ["us"], "rows": 37, "sport_key": "soccer_poland_ekstraklasa", "stored": 15}
