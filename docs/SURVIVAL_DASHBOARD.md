@@ -1,6 +1,6 @@
 # LineHound survival dashboard
 
-Generated 2026-12-14 16:41Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-14 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
@@ -151,10 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-14 (8:30 am PT run): NFL SNF BUF at GB graded (all three calls passes); NFL 12-13 complete (4 briefs).
-- Sample brief points at graded BUF at GB 12-13; prod serves KC at CIN until the next deploy.
-- CI green (2:15 pm PT 12-13 push). deploy-prod green (last three runs, newest 7:01 am PT).
-- Production: /health 200; memory 618 MB of 850, peak 842; restarted 7:02 am PT by a deploy (54 unexplained so far).
+- 2026-12-14 (1:30 pm PT run): NFL MNF PIT at JAX brief published (attempt 1 clean, three passes); kickoff 5:15 pm PT.
+- Sample brief points at graded BUF at GB 12-13; prod serves it.
+- CI green (9:15 am PT 12-14 push). deploy-prod green (last three runs, newest 10:14 am PT).
+- Production: /health 200; memory 616 MB of 850, peak 845; restart 10:54 am PT not near a deploy (55 unexplained so far).
 - Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 

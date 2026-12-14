@@ -1,0 +1,127 @@
+{
+  "summary": "Jacksonville is the better team on the season numbers, with the larger scoring output and the better yards per play, and the books price that in. The moneyline on Jacksonville sits at -250 at best, which is outside what I will ever take, and the Pittsburgh side at 230 gets the books' own 0.3 win probability, so I see no reason the number is wrong and I pass. On the spread, the line has come in from 6.5 to 6 on Pittsburgh's side. The season margin gap between the teams is 6.75 points, which lines up with a number of 6, while the last three games point the other way, with Jacksonville at a negative margin per game and Pittsburgh at a positive one. Those windows are only three games, so I pass. The total opened at 42.5 and now sits at 37.5. Both teams score more per game than that number would suggest on the season, but a drop that large probably reflects information we do not have, and we cannot see weather for an outdoor night game. That missing input is the reason I pass on the total too. The market looks about right everywhere.",
+  "calls": [
+    {
+      "slot_id": "moneyline",
+      "market": "moneyline",
+      "selection": "JAX",
+      "verdict": "PASS",
+      "price": -250,
+      "book": "bovada",
+      "fair_estimate": 0.7,
+      "confidence": "medium",
+      "reasons": [
+        {
+          "claim": "Jacksonville is the clear favourite, but the best price is -250, which is too expensive to take under any circumstances.",
+          "evidence": [
+            { "path": "markets.moneyline.options[0].best.price", "value": -250 },
+            { "path": "markets.moneyline.options[0].fair_probability", "value": 0.7 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The Pittsburgh side pays 230 at best and the books' own fair probability for Pittsburgh is 0.3. Nothing in the data shows the market misjudging that win chance, so there is no case for the underdog either.",
+          "evidence": [
+            { "path": "markets.moneyline.options[1].best.price", "value": 230 },
+            { "path": "markets.moneyline.options[1].fair_probability", "value": 0.3 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Jacksonville's season margin per game is well ahead of Pittsburgh's, which fits the books making them the favourite.",
+          "evidence": [
+            { "path": "sections.home.values.form.season_to_date.margin_per_game", "value": 9.9167 },
+            { "path": "sections.away.values.form.season_to_date.margin_per_game", "value": 3.1667 }
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A change to the projected starting quarterback on either side would make me reassess the winner, though I would still not take Jacksonville at this price.",
+      "case_against": null
+    },
+    {
+      "slot_id": "spread",
+      "market": "spread",
+      "selection": "PIT +6",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "williamhill_us",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The books' fair probability on Pittsburgh at plus 6 is close to a coin flip, so the number looks well set.",
+          "evidence": [
+            { "path": "markets.spread.options[0].fair_probability", "value": 0.5052 },
+            { "path": "markets.spread.options[1].fair_probability", "value": 0.4948 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The season margin gap between the teams is 6.75 points in Jacksonville's favour, close to the number of 6, so the price already holds the season picture.",
+          "evidence": [
+            { "path": "sections.matchup.values.differentials.form_season_to_date_margin_per_game.diff", "value": 6.75 },
+            { "path": "markets.spread.options[0].line", "value": 6.0 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "The last three games point the other way, with Pittsburgh ahead on margin per game, but a window of three games is noise and I do not lean on it. The number has also moved in from 6.5 to 6, and 6 is a key number.",
+          "evidence": [
+            { "path": "sections.matchup.values.differentials.form_last_3_margin_per_game.away", "value": 7.3333 },
+            { "path": "sections.matchup.values.differentials.form_last_3_margin_per_game.home", "value": -2 },
+            { "path": "markets.spread.context.away_number_first_captured", "value": 6.5 },
+            { "path": "sections.reference.values.key_numbers[2]", "value": 7 }
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A quarterback change for either team, or a key skill player moving to out on the injury report, would be a reason to look at the number again.",
+      "case_against": null
+    },
+    {
+      "slot_id": "total",
+      "market": "total",
+      "selection": "Over 37.5",
+      "verdict": "PASS",
+      "price": -107,
+      "book": "lowvig",
+      "fair_estimate": 0.5,
+      "confidence": "low",
+      "reasons": [
+        {
+          "claim": "The total was first captured at 42.5 and now sits at 37.5. That is a big move, and we cannot see what drove it, so the market probably knows something we do not.",
+          "evidence": [
+            { "path": "markets.total.context.number_first_captured", "value": 42.5 },
+            { "path": "markets.total.options[0].line", "value": 37.5 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "Jacksonville scores 27.75 points per game and Pittsburgh scores 21.1667 on the season, while each side allows about 18, which would argue for more scoring than the number asks for. Pittsburgh's last three games allow far less, and the form windows disagree.",
+          "evidence": [
+            { "path": "sections.home.values.form.season_to_date.points_for_per_game", "value": 27.75 },
+            { "path": "sections.away.values.form.season_to_date.points_for_per_game", "value": 21.1667 },
+            { "path": "sections.home.values.form.season_to_date.points_against_per_game", "value": 17.8333 },
+            { "path": "sections.away.values.form.last_3.points_against_per_game", "value": 11.3333 }
+          ],
+          "derived": []
+        },
+        {
+          "claim": "This is an outdoor night game and we have no weather forecast. A low total is exactly where weather would matter, so a call on either side rests on something we cannot see.",
+          "evidence": [
+            { "path": "missing[1].item", "value": "weather" },
+            { "path": "sections.schedule.values.venue.roof", "value": "outdoors" }
+          ],
+          "derived": []
+        }
+      ],
+      "pass_price": null,
+      "what_would_change_it": "A weather forecast showing calm conditions, or a quarterback change on either side, would move me off the pass.",
+      "case_against": null
+    }
+  ],
+  "summary_derived": []
+}

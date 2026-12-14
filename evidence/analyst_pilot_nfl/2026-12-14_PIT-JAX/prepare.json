@@ -1,0 +1,23 @@
+{
+  "sport": "nfl",
+  "game_id": "2026_14_PIT_JAX",
+  "date": "2026-12-14",
+  "away": "PIT",
+  "home": "JAX",
+  "kickoff_utc": "2026-12-15T01:15:00Z",
+  "built_at": "2026-12-14T21:41:47Z",
+  "packet_hash": "cc4c035dde99e379bcb29012e8136bf76a9badb275449ed30889ab9aa0bc24bf",
+  "prompt_version": "analyst_prompt_nfl_v1",
+  "prompt_hash": "8b80fc0cc2622da7497bed03b851d3934b8d687a6ca9c5a17d3eeb2d1c56ea7b",
+  "token_estimate": 9925,
+  "model": "claude-sonnet-5-5",
+  "slots": [
+    "moneyline",
+    "spread",
+    "total"
+  ],
+  "missing_items": 2,
+  "rehearsal": false,
+  "mode": "session_assisted",
+  "packet_source": "nfl_store+odds_multibook"
+}
