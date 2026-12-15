@@ -8404,3 +8404,7 @@
 {"events": 2, "kind": "peek", "next_check_utc": "2026-12-15T17:02:48.900790Z", "observed_utc": "2026-12-15T14:02:48.900790Z", "sport_key": "basketball_nba"}
 {"events": 11, "kind": "peek", "next_check_utc": "2026-12-15T17:02:48.900790Z", "observed_utc": "2026-12-15T14:02:48.900790Z", "sport_key": "icehockey_nhl"}
 {"events": 16, "kind": "peek", "next_check_utc": "2026-12-15T19:12:45.260547Z", "observed_utc": "2026-12-15T16:12:45.260547Z", "sport_key": "americanfootball_nfl"}
+{"events": 2, "kind": "peek", "next_check_utc": "2026-12-15T18:11:00Z", "observed_utc": "2026-12-15T17:04:44.338126Z", "sport_key": "basketball_nba"}
+{"events": 15, "kind": "peek", "next_check_utc": "2026-12-15T17:34:44.338126Z", "observed_utc": "2026-12-15T17:04:44.338126Z", "sport_key": "icehockey_nhl"}
+{"commence_utc": "2026-12-15T22:30:00Z", "event_id": "2b9c57781640f89a366cb84deb8ca152", "kind": "phase", "observed_utc": "2026-12-15T17:04:44.338126Z", "phase": "t6h", "rows": 245, "sport_key": "americanfootball_ncaaf", "status": "done"}
+{"books": 7, "credits": 4, "event_id": "2b9c57781640f89a366cb84deb8ca152", "family": "NCAAF", "kind": "call", "markets": ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_anytime_td"], "observed_utc": "2026-12-15T17:04:44.338126Z", "phase": "t6h", "regions": ["us"], "remaining": 84774, "sport_key": "americanfootball_ncaaf", "stored": 245}
