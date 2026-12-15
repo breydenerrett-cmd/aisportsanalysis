@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-12-14 21:42Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-15 16:40Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-44** |
+| Days until 2026-10-31 | **-45** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,10 +151,10 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-14 (1:30 pm PT run): NFL MNF PIT at JAX brief published (attempt 1 clean, three passes); kickoff 5:15 pm PT.
-- Sample brief points at graded BUF at GB 12-13; prod serves it.
-- CI green (9:15 am PT 12-14 push). deploy-prod green (last three runs, newest 10:14 am PT).
-- Production: /health 200; memory 616 MB of 850, peak 845; restart 10:54 am PT not near a deploy (55 unexplained so far).
-- Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.
+- 2026-12-15 (8:30 am PT run): NFL MNF PIT at JAX 12-14 graded; ledgers verify ok (NFL 116 rows, MLB 20).
+- Sample brief now points at graded PIT at JAX 12-14 (prod serves it after the next deploy).
+- No brief today: MLB offseason, no NFL game Tuesday. Next: Sat 12-19 CHI at BUF and SEA at PHI.
+- CI green (2:16 pm PT 12-14 push). deploy-prod green (last three, newest 8:13 am PT).
+- Production: /health 200; memory 595 MB of 850, peak 834; restart 8:15 am PT was a deploy. Daily-loop still red (MLB offseason freshness check).
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 

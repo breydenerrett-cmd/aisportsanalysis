@@ -131,11 +131,11 @@
     "Thin content: MLB has had no counted pick since 2026-09-26 (fills only, 2 to 4 postseason games a day); NFL has published 11 picks on 4 dates, 1 since 2026-09-21; UFC is ungraded. After the World Series (about Nov 1) only NFL remains. Gates are not being loosened to fill the card; what is sold is the nightly card with labelled fills, the price view and the public record."
   ],
   "today": [
-    "2026-12-14 (1:30 pm PT run): NFL MNF PIT at JAX brief published (attempt 1 clean, three passes); kickoff 5:15 pm PT.",
-    "Sample brief points at graded BUF at GB 12-13; prod serves it.",
-    "CI green (9:15 am PT 12-14 push). deploy-prod green (last three runs, newest 10:14 am PT).",
-    "Production: /health 200; memory 616 MB of 850, peak 845; restart 10:54 am PT not near a deploy (55 unexplained so far).",
-    "Daily-loop still red: MLB offseason, its freshness check finds no MLB prices.",
+    "2026-12-15 (8:30 am PT run): NFL MNF PIT at JAX 12-14 graded; ledgers verify ok (NFL 116 rows, MLB 20).",
+    "Sample brief now points at graded PIT at JAX 12-14 (prod serves it after the next deploy).",
+    "No brief today: MLB offseason, no NFL game Tuesday. Next: Sat 12-19 CHI at BUF and SEA at PHI.",
+    "CI green (2:16 pm PT 12-14 push). deploy-prod green (last three, newest 8:13 am PT).",
+    "Production: /health 200; memory 595 MB of 850, peak 834; restart 8:15 am PT was a deploy. Daily-loop still red (MLB offseason freshness check).",
     "Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at."
   ],
   "next_customer_action": "Batch 1 goes out in five small groups, best fit first; group 1 is written and waiting. Log sends and replies with scripts/outreach_batch.py (exact words stay in a private local file). Grant tester spots only to people who bet these sports, will use it and will give feedback (docs/sales/DISCOVERY_GUIDE.md). After five real conversations: stop and synthesise before changing the product.",
