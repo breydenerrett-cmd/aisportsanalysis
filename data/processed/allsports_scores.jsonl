@@ -30495,3 +30495,15 @@
 {"away_score": 2.0, "away_team": "Vancouver Canucks", "commence_time": "2026-12-15T03:12:05Z", "completed": true, "event_id": "7ba233f382e63016355e276684b26426", "home_score": 5.0, "home_team": "San Jose Sharks", "kind": "score", "last_update": "2026-12-15T06:08:30Z", "observed_utc": "2026-12-15T06:08:41.006762+00:00", "outcome": "home", "scores": [{"name": "San Jose Sharks", "score": "5"}, {"name": "Vancouver Canucks", "score": "2"}], "sport_key": "icehockey_nhl"}
 {"credits": 2, "days_from": 3, "events": 33, "kind": "poll", "observed_utc": "2026-12-15T06:08:41.006762+00:00", "sport_key": "icehockey_nhl"}
 {"errors": [], "events": 2, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-15T06:08:43.329300Z", "source": "espn_mma", "unmatched": 2, "unmatched_ids": ["56f5df9c85bd6d84fd7a9063efc4e581", "579d237070d5d36330194867176cb694"], "void": 0, "written": 0}
+{"credits": 2, "days_from": 3, "events": 11, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 18, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "icehockey_mestis"}
+{"away_score": null, "away_team": "Bahrain", "commence_time": "2026-12-15T07:30:00Z", "completed": false, "event_id": "0f75611c0cf666d60d13e183c42acf91", "home_score": null, "home_team": "Bhutan", "kind": "score", "last_update": null, "observed_utc": "2026-12-15T08:04:16.839185+00:00", "outcome": null, "scores": null, "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "cricket_test_match"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-15T08:04:16.839185+00:00", "sport_key": "soccer_chile_campeonato"}
+{"errors": [], "events": 2, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-15T08:04:21.825143Z", "source": "espn_mma", "unmatched": 2, "unmatched_ids": ["56f5df9c85bd6d84fd7a9063efc4e581", "579d237070d5d36330194867176cb694"], "void": 0, "written": 0}
