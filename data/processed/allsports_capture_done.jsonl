@@ -57512,3 +57512,10 @@
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-15T05:08:34.472419Z", "regions": ["us"], "rows": 27, "sport_key": "basketball_nba", "stored": 27}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-15T05:08:34.472419Z", "regions": ["us"], "rows": 1, "sport_key": "cricket_international_t20", "stored": 1}
 {"call_kind": "inplay", "credits": 1, "events": 12, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-15T05:08:34.472419Z", "regions": ["us"], "rows": 137, "sport_key": "icehockey_nhl", "stored": 137}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-15T07:30:00Z", "observed_utc": "2026-12-15T06:08:36.426085Z", "sport_key": "cricket_odi"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-15T12:08:36.426085Z", "observed_utc": "2026-12-15T06:08:36.426085Z", "sport_key": "handball_germany_bundesliga"}
+{"events": 2, "kind": "peek", "next_check_utc": "2026-12-15T12:08:36.426085Z", "observed_utc": "2026-12-15T06:08:36.426085Z", "sport_key": "icehockey_mestis"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-15T12:08:36.426085Z", "observed_utc": "2026-12-15T06:08:36.426085Z", "sport_key": "soccer_germany_dfb_pokal"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-15T12:08:36.426085Z", "observed_utc": "2026-12-15T06:08:36.426085Z", "sport_key": "soccer_spl"}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-15T12:08:36.426085Z", "observed_utc": "2026-12-15T06:08:36.426085Z", "sport_key": "soccer_usa_mls"}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-15T06:08:36.426085Z", "regions": ["us"], "rows": 1, "sport_key": "cricket_international_t20", "stored": 1}
