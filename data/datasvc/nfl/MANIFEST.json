@@ -22,10 +22,10 @@
  },
  "files": {
   "games.jsonl": {
-   "bytes": 1789920,
-   "newest": "2026-12-14T01:20:00Z",
+   "bytes": 1789909,
+   "newest": "2026-12-15T01:15:00Z",
    "records": 1696,
-   "sha256": "1ebfd735c47f2aef9e1b3ed80c307a5fe06ca3b49e616bce6b4d81db9f41aea4"
+   "sha256": "39f3ab49156a05bba60ca3f3538f17031211aaa0d27444e0b4b5b7b175a1b21e"
   },
   "injuries.jsonl": {
    "bytes": 9618132,
@@ -34,22 +34,22 @@
    "sha256": "b5ed84f3c6d9728b36d1db5c5ae711621ae48bd7e7c9734df83212ba77e69590"
   },
   "player_games.jsonl": {
-   "bytes": 10761167,
-   "newest": "2026-12-14T01:20:00Z",
-   "records": 17419,
-   "sha256": "4883977f3059cc2c0c41efef06a520a7e4b327d48bc2a0dbb210048babd91733"
+   "bytes": 10775426,
+   "newest": "2026-12-15T01:15:00Z",
+   "records": 17442,
+   "sha256": "0e88cbe1646c91b14af59c2d68f7fb3e9ab7a71784b4c59647f1908096549dfb"
   },
   "team_games.jsonl": {
-   "bytes": 3342228,
-   "newest": "2026-12-14T01:20:00Z",
+   "bytes": 3342146,
+   "newest": "2026-12-15T01:15:00Z",
    "records": 3392,
-   "sha256": "46d8eecbb946b441aa5f2668caff3e057e4843184d99e57646e231541521d796"
+   "sha256": "d05d13fe87e9455214d87b1305331ab054a4e442bd80f9207bbbdf90e3283d60"
   }
  },
- "generated_utc": "2026-12-14T21:41:46Z",
+ "generated_utc": "2026-12-15T07:31:27Z",
  "last_run": {
-  "finished_utc": "2026-12-14T21:41:46Z",
-  "games": 19,
+  "finished_utc": "2026-12-15T07:31:27Z",
+  "games": 15,
   "injuries": 0,
   "kind": "update",
   "missing_files": [],
@@ -62,22 +62,22 @@
     },
     "player_stats": {
      "dropped_no_player_id": 14,
-     "dropped_not_offense": 9605,
-     "kept": 4730,
-     "rows": 14349
+     "dropped_not_offense": 9652,
+     "kept": 4753,
+     "rows": 14419
     },
     "team_games": 544,
-    "team_stats_rows": 414,
+    "team_stats_rows": 416,
     "team_stats_unmatched": []
    }
   },
-  "player_games": 0,
+  "player_games": 23,
   "seasons": [
    2026
   ],
-  "started_utc": "2026-12-14T21:41:40Z",
+  "started_utc": "2026-12-15T07:31:23Z",
   "stopped": null,
-  "team_games": 4
+  "team_games": 2
  },
  "last_run_errors": 0,
  "sources": {
