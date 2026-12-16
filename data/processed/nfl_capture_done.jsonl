@@ -1161,3 +1161,4 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-15T00:17:34.971786Z", "phase": "refresh"}
 {"game_id": "2026_14_PIT_JAX", "observed_utc": "2026-12-15T00:54:48.465704Z", "phase": "t30m"}
 {"game_id": "2026_15_SF_LAC", "observed_utc": "2026-12-15T01:25:23.093962Z", "phase": "t72h"}
+{"game_id": "2026_15_SEA_PHI", "observed_utc": "2026-12-16T22:08:47.594711Z", "phase": "t72h"}
