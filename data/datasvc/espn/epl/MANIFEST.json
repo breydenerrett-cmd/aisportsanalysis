@@ -14,10 +14,10 @@
    "sha256": "8936ba2a14c70c594c391209a40721fceb7a1ea25ade9b1fd300345990888074"
   },
   "players.jsonl": {
-   "bytes": 183200,
-   "newest": "2026-12-09T06:40:31Z",
-   "records": 732,
-   "sha256": "15723bddcefc397a3d466e75d6bc9ec66cde7e67d09b5b9f8db63fc38e90189b"
+   "bytes": 186437,
+   "newest": "2026-12-16T08:10:26Z",
+   "records": 746,
+   "sha256": "bfc55a52b2f0b73c259f548b25538ce9e50268329f84f064f5871788771e4580"
   },
   "standings_2026.jsonl": {
    "bytes": 135218,
@@ -38,8 +38,8 @@
    "sha256": "31a822285c09938918e5febc59a007bab97be4672232d2910da1b694ee3a9cc4"
   }
  },
- "generated_utc": "2026-12-16T04:10:16Z",
+ "generated_utc": "2026-12-16T08:10:27Z",
  "league": "epl",
- "refreshed_utc": "2026-12-16T04:10:16Z",
+ "refreshed_utc": "2026-12-16T08:10:27Z",
  "title": "English Premier League"
 }
