@@ -8500,3 +8500,5 @@
 {"events": 4, "kind": "peek", "next_check_utc": "2026-12-16T16:09:05.887088Z", "observed_utc": "2026-12-16T13:09:05.887088Z", "sport_key": "icehockey_nhl"}
 {"events": 32, "kind": "peek", "next_check_utc": "2026-12-16T18:06:14.237442Z", "observed_utc": "2026-12-16T15:06:14.237442Z", "sport_key": "americanfootball_nfl"}
 {"events": 13, "kind": "peek", "next_check_utc": "2026-12-16T17:10:00Z", "observed_utc": "2026-12-16T15:06:14.237442Z", "sport_key": "basketball_nba"}
+{"events": 45, "kind": "peek", "next_check_utc": "2026-12-16T17:43:48.308838Z", "observed_utc": "2026-12-16T17:13:48.308838Z", "sport_key": "americanfootball_ncaaf"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-16T17:43:48.308838Z", "observed_utc": "2026-12-16T17:13:48.308838Z", "sport_key": "icehockey_nhl"}
