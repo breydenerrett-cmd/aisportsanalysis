@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2027.jsonl": {
-   "bytes": 10187360,
-   "newest": "2026-12-15T20:09:17Z",
-   "records": 16456,
-   "sha256": "cf18f68c7a632303077d7d77a3568d12fd18871d5adb8b69043b29fa9498d8f4"
+   "bytes": 10260590,
+   "newest": "2026-12-16T00:10:40Z",
+   "records": 16579,
+   "sha256": "7fc50b4246c7be7f9bc9142b16636418bf7ddac5b6b1afb5065b3694c961d49f"
   },
   "standings_2026.jsonl": {
    "bytes": 219996,
@@ -14,16 +14,16 @@
    "sha256": "e8b41bb0b657aa1da67660224f471abf0b7555b6702ff3ac4c6a2eb1ae560be9"
   },
   "standings_2027.jsonl": {
-   "bytes": 2832500,
-   "newest": "2026-12-15T20:09:40Z",
-   "records": 4825,
-   "sha256": "495274730292e1274ec3a0bb11f918079998db9d082b654ed4b65d3c50f50307"
+   "bytes": 2836038,
+   "newest": "2026-12-16T00:10:46Z",
+   "records": 4831,
+   "sha256": "7ec6c0601f8fc2c62364f923a1125f26c5af9f91ab6006db6db92b460aaab87d"
   },
   "team_games_2027.jsonl": {
-   "bytes": 4235672,
-   "newest": "2026-12-15T20:09:39Z",
-   "records": 4766,
-   "sha256": "7f5f495ce1d30163755b8601fc4f38c54024bc4d18cd4c1c9330bdfbfcd4a1f3"
+   "bytes": 4241038,
+   "newest": "2026-12-16T00:10:45Z",
+   "records": 4772,
+   "sha256": "7ab1b3c3c9ef3da455c4a4b321b82b6e78d1eb5dd12da94b0df3061b1a6ce38a"
   },
   "teams.jsonl": {
    "bytes": 311864,
@@ -32,8 +32,8 @@
    "sha256": "a6ed3267a6e8cf7974b9f80d5af89a237540947ef98353c36c0ffcd2d7566f4b"
   }
  },
- "generated_utc": "2026-12-15T20:09:40Z",
+ "generated_utc": "2026-12-16T00:10:46Z",
  "league": "ncaab",
- "refreshed_utc": "2026-12-15T20:09:40Z",
+ "refreshed_utc": "2026-12-16T00:10:46Z",
  "title": "NCAA men's basketball (D1)"
 }

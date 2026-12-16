@@ -9821,3 +9821,7 @@
 {"fetched_utc": "2026-12-15T21:12:16.295493+00:00", "game_date": "2026-12-15", "poll": true}
 {"fetched_utc": "2026-12-15T22:05:29.783055+00:00", "game_date": "2026-12-15", "poll": true}
 {"fetched_utc": "2026-12-15T23:00:42.096988+00:00", "game_date": "2026-12-15", "poll": true}
+{"fetched_utc": "2026-12-16T00:08:11.290778+00:00", "game_date": "2026-12-15", "poll": true}
+{"category": "signed", "date": "2026-12-15", "first_seen_utc": "2026-12-16T00:08:11.290778+00:00", "player": "Alexis D\u00edaz", "player_id": 664747, "team": "BOS", "transaction_id": 952735}
+{"category": "signed", "date": "2026-12-15", "first_seen_utc": "2026-12-16T00:08:11.290778+00:00", "player": "Matt O'Neill", "player_id": 690841, "team": "CHC", "transaction_id": 952736}
+{"category": "other", "date": "2026-12-15", "first_seen_utc": "2026-12-16T00:08:11.290778+00:00", "player": "Cody Laweryson", "player_id": 689520, "team": "MIL", "transaction_id": 952776}
