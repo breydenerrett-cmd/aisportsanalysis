@@ -30935,3 +30935,9 @@
 {"away_score": 3.0, "away_team": "Washington Capitals", "commence_time": "2026-12-16T02:48:38Z", "completed": true, "event_id": "87892bead4d633eba4f3d36524f1e420", "home_score": 1.0, "home_team": "Dallas Stars", "kind": "score", "last_update": "2026-12-16T08:08:57Z", "observed_utc": "2026-12-16T08:09:03.460955+00:00", "outcome": "away", "scores": [{"name": "Dallas Stars", "score": "1"}, {"name": "Washington Capitals", "score": "3"}], "sport_key": "icehockey_nhl"}
 {"credits": 2, "days_from": 3, "events": 24, "kind": "poll", "observed_utc": "2026-12-16T08:09:03.460955+00:00", "sport_key": "icehockey_nhl"}
 {"errors": [], "events": 2, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-16T08:09:05.777875Z", "source": "espn_mma", "unmatched": 2, "unmatched_ids": ["56f5df9c85bd6d84fd7a9063efc4e581", "579d237070d5d36330194867176cb694"], "void": 0, "written": 0}
+{"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-16T09:10:55.788833+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-16T09:10:55.788833+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-16T09:10:55.788833+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-16T09:10:55.788833+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-16T09:10:55.788833+00:00", "sport_key": "cricket_big_bash"}
+{"errors": [], "events": 2, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-16T09:10:58.015342Z", "source": "espn_mma", "unmatched": 2, "unmatched_ids": ["56f5df9c85bd6d84fd7a9063efc4e581", "579d237070d5d36330194867176cb694"], "void": 0, "written": 0}
