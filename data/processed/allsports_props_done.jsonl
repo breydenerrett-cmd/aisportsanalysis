@@ -8488,3 +8488,5 @@
 {"commence_utc": "2026-12-16T04:15:00Z", "event_id": "bade1318616ed803656414ff90a37fb5", "kind": "phase", "observed_utc": "2026-12-16T04:09:00.306486Z", "phase": "t30m", "rows": 1223, "sport_key": "basketball_nba", "status": "done"}
 {"books": 9, "credits": 5, "event_id": "bade1318616ed803656414ff90a37fb5", "family": "NBA", "kind": "call", "markets": ["player_points", "player_rebounds", "player_assists", "player_threes", "player_points_rebounds_assists"], "observed_utc": "2026-12-16T04:09:00.306486Z", "phase": "t30m", "regions": ["us"], "remaining": 84277, "sport_key": "basketball_nba", "stored": 1223}
 {"events": 12, "kind": "peek", "next_check_utc": "2026-12-16T08:06:18.966981Z", "observed_utc": "2026-12-16T05:06:18.966981Z", "sport_key": "basketball_nba"}
+{"events": 45, "kind": "peek", "next_check_utc": "2026-12-16T09:06:35.818618Z", "observed_utc": "2026-12-16T06:06:35.818618Z", "sport_key": "americanfootball_ncaaf"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-16T09:06:35.818618Z", "observed_utc": "2026-12-16T06:06:35.818618Z", "sport_key": "icehockey_nhl"}
