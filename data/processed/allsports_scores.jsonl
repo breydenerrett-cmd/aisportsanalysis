@@ -30941,3 +30941,5 @@
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-16T09:10:55.788833+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-16T09:10:55.788833+00:00", "sport_key": "cricket_big_bash"}
 {"errors": [], "events": 2, "family": "MMA", "graded": 0, "kind": "free_poll", "matched": 0, "observed_utc": "2026-12-16T09:10:58.015342Z", "source": "espn_mma", "unmatched": 2, "unmatched_ids": ["56f5df9c85bd6d84fd7a9063efc4e581", "579d237070d5d36330194867176cb694"], "void": 0, "written": 0}
+{"away_score": null, "away_team": "Sri Lanka", "commence_time": "2026-12-16T08:31:00Z", "completed": false, "event_id": "f634659a8482c7a86b5992094aa8f381", "home_score": null, "home_team": "India", "kind": "score", "last_update": null, "observed_utc": "2026-12-16T10:10:01.880378+00:00", "outcome": null, "scores": null, "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-16T10:10:01.880378+00:00", "sport_key": "cricket_odi"}
