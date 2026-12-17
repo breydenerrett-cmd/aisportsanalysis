@@ -58990,3 +58990,4 @@
 {"commence_utc": "2026-12-17T19:00:00Z", "event_id": "f8821ff1f7b5f6b0db786c525cd06754", "kind": "phase", "observed_utc": "2026-12-17T13:02:42.613446Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_poland_ekstraklasa"}
 {"call_kind": "pregame", "credits": 2, "events": 1, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-17T13:02:42.613446Z", "regions": ["us"], "rows": 15, "sport_key": "soccer_poland_ekstraklasa", "stored": 15}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T13:02:42.613446Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_test_match", "stored": 11}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T13:44:38.744887Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_test_match", "stored": 11}
