@@ -9930,3 +9930,6 @@
 {"fetched_utc": "2026-12-17T21:44:48.705274+00:00", "game_date": "2026-12-17", "poll": true}
 {"fetched_utc": "2026-12-17T21:58:24.021594+00:00", "game_date": "2026-12-17", "poll": true}
 {"fetched_utc": "2026-12-17T22:15:27.866745+00:00", "game_date": "2026-12-17", "poll": true}
+{"fetched_utc": "2026-12-17T22:30:14.939015+00:00", "game_date": "2026-12-17", "poll": true}
+{"category": "signed", "date": "2026-12-17", "first_seen_utc": "2026-12-17T22:30:14.939015+00:00", "player": "Diego Cruz", "player_id": 833361, "team": "BAL", "transaction_id": 952936}
+{"category": "signed", "date": "2026-12-17", "first_seen_utc": "2026-12-17T22:30:14.939015+00:00", "player": "Frandy Almonte", "player_id": 845429, "team": "CIN", "transaction_id": 952939}
