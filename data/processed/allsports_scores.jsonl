@@ -31422,3 +31422,12 @@
 {"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-17T14:50:55.987582+00:00", "sport_key": "icehockey_mestis"}
 {"away_score": 2.0, "away_team": "Al-Ittihad", "commence_time": "2026-12-17T14:45:00Z", "completed": false, "event_id": "8be5c07b8fbafa3b87b636b099cef26b", "home_score": 0.0, "home_team": "Al-Riyadh", "kind": "score", "last_update": "2026-12-17T15:58:43Z", "observed_utc": "2026-12-17T15:58:55.223461+00:00", "outcome": "away", "scores": [{"name": "Al-Riyadh", "score": "0"}, {"name": "Al-Ittihad", "score": "2"}], "sport_key": "soccer_saudi_arabia_pro_league"}
 {"credits": 2, "days_from": 3, "events": 10, "kind": "poll", "observed_utc": "2026-12-17T15:58:55.223461+00:00", "sport_key": "soccer_saudi_arabia_pro_league"}
+{"credits": 2, "days_from": 3, "events": 15, "kind": "poll", "observed_utc": "2026-12-17T16:58:14.131559+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 8, "kind": "poll", "observed_utc": "2026-12-17T16:58:14.131559+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-17T16:58:14.131559+00:00", "sport_key": "cricket_big_bash"}
+{"away_score": null, "away_team": "England", "commence_time": "2026-12-18T08:00:00Z", "completed": false, "event_id": "9ecca0785c4b48fc2301fa593ab9c626", "home_score": null, "home_team": "South Africa", "kind": "score", "last_update": null, "observed_utc": "2026-12-17T16:58:14.131559+00:00", "outcome": null, "scores": null, "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-17T16:58:14.131559+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-17T16:58:14.131559+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-17T16:58:14.131559+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-17T16:58:14.131559+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-17T16:58:14.131559+00:00", "sport_key": "icehockey_mestis"}
