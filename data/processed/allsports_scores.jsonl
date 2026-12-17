@@ -31399,3 +31399,5 @@
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "cricket_odi"}
 {"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "icehockey_mestis"}
+{"away_score": 70.0, "away_team": "Cairns Taipans", "commence_time": "2026-12-17T08:36:00Z", "completed": true, "event_id": "5d59e38bfb2375733cd72dc047142fd4", "home_score": 97.0, "home_team": "Sydney Kings", "kind": "score", "last_update": "2026-12-17T11:35:28Z", "observed_utc": "2026-12-17T11:35:29.858362+00:00", "outcome": "home", "scores": [{"name": "Sydney Kings", "score": "97"}, {"name": "Cairns Taipans", "score": "70"}], "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-17T11:35:29.858362+00:00", "sport_key": "basketball_nbl"}
