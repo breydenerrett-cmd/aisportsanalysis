@@ -58886,3 +58886,11 @@
 {"call_kind": "pregame", "credits": 1, "events": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T06:14:05.380747Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_test_match", "stored": 11}
 {"commence_utc": "2026-12-17T08:15:00Z", "event_id": "c321a7c62a1a8111da41a2e41f96e327", "kind": "phase", "observed_utc": "2026-12-17T06:28:21.591750Z", "phase": "t2h", "rows": 8, "sport_key": "cricket_big_bash"}
 {"call_kind": "pregame", "credits": 1, "events": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T06:28:21.591750Z", "regions": ["au"], "rows": 27, "sport_key": "cricket_big_bash", "stored": 16}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-17T12:39:00.597559Z", "observed_utc": "2026-12-17T06:39:00.597559Z", "sport_key": "soccer_belgium_first_div"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-17T12:39:00.597559Z", "observed_utc": "2026-12-17T06:39:00.597559Z", "sport_key": "soccer_germany_bundesliga"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-17T12:39:00.597559Z", "observed_utc": "2026-12-17T06:39:00.597559Z", "sport_key": "soccer_germany_liga3"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-17T12:39:00.597559Z", "observed_utc": "2026-12-17T06:39:00.597559Z", "sport_key": "soccer_italy_serie_b"}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-12-17T12:39:00.597559Z", "observed_utc": "2026-12-17T06:39:00.597559Z", "sport_key": "soccer_spain_segunda_division"}
+{"commence_utc": "2026-12-17T08:30:00Z", "event_id": "5d59e38bfb2375733cd72dc047142fd4", "kind": "phase", "observed_utc": "2026-12-17T06:39:00.597559Z", "phase": "t2h", "rows": 3, "sport_key": "basketball_nbl"}
+{"commence_utc": "2026-12-18T06:30:00Z", "event_id": "d37ea7df860bdcc8f3b077b2239db136", "kind": "phase", "observed_utc": "2026-12-17T06:39:00.597559Z", "phase": "t24h", "rows": 3, "sport_key": "basketball_nbl"}
+{"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-17T06:39:00.597559Z", "regions": ["us"], "rows": 12, "sport_key": "basketball_nbl", "stored": 6}
