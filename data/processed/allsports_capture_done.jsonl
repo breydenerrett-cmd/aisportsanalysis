@@ -59351,3 +59351,4 @@
 {"call_kind": "inplay", "credits": 1, "events": 7, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T21:31:48.962037Z", "regions": ["us"], "rows": 53, "sport_key": "basketball_euroleague", "stored": 53}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T21:31:48.962037Z", "regions": ["us"], "rows": 0, "sport_key": "soccer_england_efl_cup", "stored": 0}
 {"call_kind": "inplay", "credits": 1, "events": 12, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T21:31:48.962037Z", "regions": ["us"], "rows": 113, "sport_key": "soccer_england_league2", "stored": 5}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-18T03:46:02.759538Z", "observed_utc": "2026-12-17T21:46:02.759538Z", "sport_key": "cricket_odi"}
