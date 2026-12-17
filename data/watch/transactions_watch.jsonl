@@ -9935,3 +9935,4 @@
 {"category": "signed", "date": "2026-12-17", "first_seen_utc": "2026-12-17T22:30:14.939015+00:00", "player": "Frandy Almonte", "player_id": 845429, "team": "CIN", "transaction_id": 952939}
 {"fetched_utc": "2026-12-17T22:56:07.120922+00:00", "game_date": "2026-12-17", "poll": true}
 {"category": "signed", "date": "2026-12-17", "first_seen_utc": "2026-12-17T22:56:07.120922+00:00", "player": "Juandi Nunez", "player_id": 845430, "team": "NYM", "transaction_id": 952945}
+{"fetched_utc": "2026-12-17T23:13:24.844462+00:00", "game_date": "2026-12-17", "poll": true}

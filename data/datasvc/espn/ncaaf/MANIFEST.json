@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 4743545,
-   "newest": "2026-12-17T20:11:41Z",
-   "records": 7511,
-   "sha256": "346c660b5bc73bbe5df6faf8e531748d6640713d79fd23985c464693eaf90096"
+   "bytes": 4747611,
+   "newest": "2026-12-17T23:15:41Z",
+   "records": 7517,
+   "sha256": "1890691e1adfc86da9ae041c58838ef42b63e05a4685bdbec5c787e74ca2f09d"
   },
   "injuries.jsonl": {
    "bytes": 944,
@@ -26,14 +26,14 @@
    "sha256": "1e49a1943fb4b357d931d221ef4b5ff9a838e9c2af181a5b593c31ee46cf5808"
   },
   "teams.jsonl": {
-   "bytes": 247325,
-   "newest": "2026-12-10T21:14:39Z",
-   "records": 772,
-   "sha256": "c3c21a370abfc3919b86a9c3f13d6770cd33ae68953430882a0fd02ef13013a1"
+   "bytes": 248972,
+   "newest": "2026-12-17T23:15:39Z",
+   "records": 777,
+   "sha256": "4ff26152c98c1eabc881b88e8d390aabc3f9053740869234989dea2fb58aa43e"
   }
  },
- "generated_utc": "2026-12-17T20:11:43Z",
+ "generated_utc": "2026-12-17T23:15:43Z",
  "league": "ncaaf",
- "refreshed_utc": "2026-12-17T20:11:43Z",
+ "refreshed_utc": "2026-12-17T23:15:43Z",
  "title": "NCAA football (FBS)"
 }
