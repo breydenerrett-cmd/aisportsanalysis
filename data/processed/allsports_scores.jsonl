@@ -31391,3 +31391,11 @@
 {"away_score": 28.0, "away_team": "Cairns Taipans", "commence_time": "2026-12-17T08:36:00Z", "completed": false, "event_id": "5d59e38bfb2375733cd72dc047142fd4", "home_score": 56.0, "home_team": "Sydney Kings", "kind": "score", "last_update": "2026-12-17T09:31:07Z", "observed_utc": "2026-12-17T09:31:20.419579+00:00", "outcome": "home", "scores": [{"name": "Sydney Kings", "score": "56"}, {"name": "Cairns Taipans", "score": "28"}], "sport_key": "basketball_nbl"}
 {"away_score": null, "away_team": "Melbourne United", "commence_time": "2026-12-20T04:06:00Z", "completed": false, "event_id": "72d0236386de33dbe880be7460ad6d77", "home_score": null, "home_team": "Illawarra Hawks", "kind": "score", "last_update": null, "observed_utc": "2026-12-17T09:31:20.419579+00:00", "outcome": null, "scores": null, "sport_key": "basketball_nbl"}
 {"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-17T09:31:20.419579+00:00", "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 15, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 8, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-17T10:36:54.077463+00:00", "sport_key": "icehockey_mestis"}

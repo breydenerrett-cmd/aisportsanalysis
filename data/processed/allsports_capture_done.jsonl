@@ -58946,3 +58946,10 @@
 {"events": 6, "kind": "peek", "next_check_utc": "2026-12-17T16:18:53.186883Z", "observed_utc": "2026-12-17T10:18:53.186883Z", "sport_key": "soccer_switzerland_superleague"}
 {"events": 8, "kind": "peek", "next_check_utc": "2026-12-17T16:18:53.186883Z", "observed_utc": "2026-12-17T10:18:53.186883Z", "sport_key": "soccer_uefa_nations_league"}
 {"events": 1, "kind": "peek", "next_check_utc": "2026-12-17T16:18:53.186883Z", "observed_utc": "2026-12-17T10:18:53.186883Z", "sport_key": "soccer_usa_mls"}
+{"commence_utc": "2026-12-17T16:30:00Z", "event_id": "b719059f4bf56519709c9725f1677297", "kind": "phase", "observed_utc": "2026-12-17T10:36:47.771732Z", "phase": "t6h", "rows": 6, "sport_key": "icehockey_liiga"}
+{"commence_utc": "2026-12-17T16:30:00Z", "event_id": "a426caed18c1480862e5f5e2e01f8a48", "kind": "phase", "observed_utc": "2026-12-17T10:36:47.771732Z", "phase": "t6h", "rows": 6, "sport_key": "icehockey_liiga"}
+{"call_kind": "pregame", "credits": 3, "events": 8, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-17T10:36:47.771732Z", "regions": ["us"], "rows": 48, "sport_key": "icehockey_liiga", "stored": 48}
+{"commence_utc": "2026-12-17T16:30:00Z", "event_id": "edc9df3eea34a4b50434d6a8ff68ddc1", "kind": "phase", "observed_utc": "2026-12-17T10:36:47.771732Z", "phase": "t6h", "rows": 3, "sport_key": "icehockey_mestis"}
+{"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-17T10:36:47.771732Z", "regions": ["us"], "rows": 3, "sport_key": "icehockey_mestis", "stored": 3}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T10:36:47.771732Z", "regions": ["au"], "rows": 22, "sport_key": "cricket_big_bash", "stored": 11}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T10:36:47.771732Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_test_match", "stored": 11}
