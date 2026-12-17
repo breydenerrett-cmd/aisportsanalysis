@@ -58831,3 +58831,8 @@
 {"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 8, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T03:04:46.469655Z", "regions": ["us"], "rows": 45, "sport_key": "basketball_nba", "stored": 45}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T03:04:46.469655Z", "regions": ["us"], "rows": 8, "sport_key": "basketball_wncaab", "stored": 8}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T03:04:46.469655Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_test_match", "stored": 11}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-17T09:22:25.691065Z", "observed_utc": "2026-12-17T03:22:25.691065Z", "sport_key": "cricket_odi"}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-17T09:22:25.691065Z", "observed_utc": "2026-12-17T03:22:25.691065Z", "sport_key": "icehockey_sweden_allsvenskan"}
+{"call_kind": "inplay", "credits": 1, "events": 15, "events_live": 5, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T03:22:25.691065Z", "regions": ["us"], "rows": 3, "sport_key": "icehockey_ahl", "stored": 3}
+{"call_kind": "inplay", "credits": 1, "events": 12, "events_live": 4, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T03:22:25.691065Z", "regions": ["us"], "rows": 115, "sport_key": "icehockey_nhl", "stored": 115}
+{"call_kind": "inplay", "credits": 1, "events": 45, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T03:22:25.691065Z", "regions": ["us"], "rows": 310, "sport_key": "americanfootball_ncaaf", "stored": 1}
