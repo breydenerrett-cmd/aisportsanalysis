@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 258834,
-   "newest": "2026-12-17T17:16:47Z",
-   "records": 455,
-   "sha256": "8f499381f4f1cee32bf278dd235f8b15988ebb25a3e7bd4f21ae73a05b697a38"
+   "bytes": 259383,
+   "newest": "2026-12-17T20:42:44Z",
+   "records": 456,
+   "sha256": "2733c7e5ba126dcff81ba52131275605afa51a61c89a66fe100992df107c9893"
   },
   "standings_2026.jsonl": {
    "bytes": 125373,
@@ -26,8 +26,8 @@
    "sha256": "6ab9c94da745cdafcb8857703920a1f4f9330bec177d98ee4180ba29628d8246"
   }
  },
- "generated_utc": "2026-12-17T17:16:48Z",
+ "generated_utc": "2026-12-17T20:42:44Z",
  "league": "laliga",
- "refreshed_utc": "2026-12-17T17:16:48Z",
+ "refreshed_utc": "2026-12-17T20:42:44Z",
  "title": "La Liga"
 }

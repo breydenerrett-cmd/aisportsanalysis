@@ -31461,3 +31461,4 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-17T19:08:57.985632+00:00", "sport_key": "cricket_odi"}
 {"away_score": 1.0, "away_team": "Lech Pozna\u0144", "commence_time": "2026-12-17T19:00:00Z", "completed": false, "event_id": "f8821ff1f7b5f6b0db786c525cd06754", "home_score": 0.0, "home_team": "Wis\u0142a P\u0142ock", "kind": "score", "last_update": "2026-12-17T20:11:17Z", "observed_utc": "2026-12-17T20:11:26.483950+00:00", "outcome": "away", "scores": [{"name": "Wis\u0142a P\u0142ock", "score": "0"}, {"name": "Lech Pozna\u0144", "score": "1"}], "sport_key": "soccer_poland_ekstraklasa"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-17T20:11:26.483950+00:00", "sport_key": "soccer_poland_ekstraklasa"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-17T20:42:09.117735+00:00", "sport_key": "soccer_norway_eliteserien"}
