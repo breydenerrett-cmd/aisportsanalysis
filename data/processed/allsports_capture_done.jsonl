@@ -58957,3 +58957,8 @@
 {"call_kind": "pregame", "credits": 2, "events": 1, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-17T11:07:49.879577Z", "regions": ["us"], "rows": 8, "sport_key": "soccer_norway_eliteserien", "stored": 8}
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T11:07:49.879577Z", "regions": ["au"], "rows": 22, "sport_key": "cricket_big_bash", "stored": 11}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T11:07:49.879577Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_test_match", "stored": 11}
+{"events": 2, "kind": "peek", "next_check_utc": "2026-12-17T17:53:01.616242Z", "observed_utc": "2026-12-17T11:53:01.616242Z", "sport_key": "americanfootball_ncaaf_fcs"}
+{"events": 25, "kind": "peek", "next_check_utc": "2026-12-17T17:53:01.616242Z", "observed_utc": "2026-12-17T11:53:01.616242Z", "sport_key": "boxing_boxing"}
+{"events": 13, "kind": "peek", "next_check_utc": "2026-12-17T17:53:01.616242Z", "observed_utc": "2026-12-17T11:53:01.616242Z", "sport_key": "soccer_england_league1"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-17T16:00:00Z", "observed_utc": "2026-12-17T11:53:01.616242Z", "sport_key": "soccer_turkey_super_league"}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-17T11:53:01.616242Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_test_match", "stored": 11}
