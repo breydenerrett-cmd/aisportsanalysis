@@ -31737,3 +31737,4 @@
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-18T14:02:41.588659+00:00", "sport_key": "soccer_norway_eliteserien"}
 {"away_score": 3.0, "away_team": "Diriyah Club", "commence_time": "2026-12-18T13:00:00Z", "completed": false, "event_id": "d0a65caff1589d6a80ace525aa25abba", "home_score": 0.0, "home_team": "Al-Khaleej", "kind": "score", "last_update": "2026-12-18T14:02:45Z", "observed_utc": "2026-12-18T14:02:41.588659+00:00", "outcome": "away", "scores": [{"name": "Al-Khaleej", "score": "0"}, {"name": "Diriyah Club", "score": "3"}], "sport_key": "soccer_saudi_arabia_pro_league"}
 {"credits": 2, "days_from": 3, "events": 9, "kind": "poll", "observed_utc": "2026-12-18T14:02:41.588659+00:00", "sport_key": "soccer_saudi_arabia_pro_league"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-18T15:08:05.858731+00:00", "sport_key": "basketball_nbl"}
