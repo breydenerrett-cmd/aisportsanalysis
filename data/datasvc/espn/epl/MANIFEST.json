@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 343123,
-   "newest": "2026-12-18T20:03:21Z",
-   "records": 583,
-   "sha256": "1b2409dbb28116e6415526f7ada3613fd5761dd65996eb4e7cd81be2fd4fd11e"
+   "bytes": 344273,
+   "newest": "2026-12-18T23:16:24Z",
+   "records": 585,
+   "sha256": "90de29ecdedae30dbe7748fdbe9b74dd20dfd01bef06d254dcd9feaf6cbec4b8"
   },
   "player_games_2026.jsonl": {
    "bytes": 3438724,
@@ -38,8 +38,8 @@
    "sha256": "31a822285c09938918e5febc59a007bab97be4672232d2910da1b694ee3a9cc4"
   }
  },
- "generated_utc": "2026-12-18T20:03:22Z",
+ "generated_utc": "2026-12-18T23:16:25Z",
  "league": "epl",
- "refreshed_utc": "2026-12-18T20:03:22Z",
+ "refreshed_utc": "2026-12-18T23:16:25Z",
  "title": "English Premier League"
 }
