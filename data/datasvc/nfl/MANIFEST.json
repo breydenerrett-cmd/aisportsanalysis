@@ -22,61 +22,61 @@
  },
  "files": {
   "games.jsonl": {
-   "bytes": 1789883,
-   "newest": "2026-12-15T01:15:00Z",
+   "bytes": 1790505,
+   "newest": "2026-12-18T01:15:00Z",
    "records": 1696,
-   "sha256": "0572c8766b44d467f2ea2425c1f58473a8b15ede9e1240de2536ab1552bc03e4"
+   "sha256": "b2a35b49e62bae47bb1dadb5d3878bba3c2568df3164b68976ef236449f6f0c0"
   },
   "injuries.jsonl": {
-   "bytes": 9714396,
-   "newest": "2026-12-17T16:28:52Z",
-   "records": 20980,
-   "sha256": "8b8bccee64553929d641925b45c61682e27f53206249ab91890799c0821bf56b"
+   "bytes": 9734745,
+   "newest": "2026-12-18T16:30:10Z",
+   "records": 21025,
+   "sha256": "d9ff92ff4159eca0733e79fb07c4e7362ee25926430cd4bbc08fdd8fabcdbaa3"
   },
   "player_games.jsonl": {
-   "bytes": 10775426,
-   "newest": "2026-12-15T01:15:00Z",
-   "records": 17442,
-   "sha256": "0e88cbe1646c91b14af59c2d68f7fb3e9ab7a71784b4c59647f1908096549dfb"
+   "bytes": 10789043,
+   "newest": "2026-12-18T01:15:00Z",
+   "records": 17464,
+   "sha256": "7a59f43aad572de834ff928568b99b44498e505d7380eff35fabaf06c3598ad9"
   },
   "team_games.jsonl": {
-   "bytes": 3342146,
-   "newest": "2026-12-15T01:15:00Z",
+   "bytes": 3342660,
+   "newest": "2026-12-18T01:15:00Z",
    "records": 3392,
-   "sha256": "d05d13fe87e9455214d87b1305331ab054a4e442bd80f9207bbbdf90e3283d60"
+   "sha256": "e574027fdc33d769448eef4f203a44143c8d0997bdbf30b2170362abb69b2857"
   }
  },
- "generated_utc": "2026-12-17T16:28:53Z",
+ "generated_utc": "2026-12-18T16:30:11Z",
  "last_run": {
-  "finished_utc": "2026-12-17T16:28:53Z",
-  "games": 30,
-  "injuries": 183,
+  "finished_utc": "2026-12-18T16:30:10Z",
+  "games": 32,
+  "injuries": 87,
   "kind": "update",
   "missing_files": [],
   "per_season": {
    "2026": {
     "injuries": {
-     "dropped_full_participation_only": 2120,
-     "kept": 2669,
-     "rows": 4789
+     "dropped_full_participation_only": 2166,
+     "kept": 2678,
+     "rows": 4844
     },
     "player_stats": {
-     "dropped_not_offense": 9652,
-     "kept": 4753,
-     "rows": 14405
+     "dropped_not_offense": 9701,
+     "kept": 4775,
+     "rows": 14476
     },
     "team_games": 544,
-    "team_stats_rows": 416,
+    "team_stats_rows": 418,
     "team_stats_unmatched": []
    }
   },
-  "player_games": 0,
+  "player_games": 22,
   "seasons": [
    2026
   ],
-  "started_utc": "2026-12-17T16:28:50Z",
+  "started_utc": "2026-12-18T16:30:07Z",
   "stopped": null,
-  "team_games": 0
+  "team_games": 34
  },
  "last_run_errors": 0,
  "sources": {
