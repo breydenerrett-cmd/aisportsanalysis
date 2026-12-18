@@ -8,10 +8,10 @@
    "sha256": "3c26c14670e19f1fb2f68dd613654ea116f019f803d0df5e8432d01ef336854f"
   },
   "injuries.jsonl": {
-   "bytes": 1071254,
-   "newest": "2026-12-18T06:05:23Z",
-   "records": 3485,
-   "sha256": "f7c099c2579655fc1987bd4294f59e3c85b5efd946b0ef2f1242542b04879031"
+   "bytes": 1071628,
+   "newest": "2026-12-18T09:10:00Z",
+   "records": 3486,
+   "sha256": "023e747c1bcf67b92b4bf3b457b25e37a3575b11970860d9246598e0382ea23a"
   },
   "player_games_2027.jsonl": {
    "bytes": 14844402,
@@ -44,8 +44,8 @@
    "sha256": "1928b4b55c69e86bf9792f0aed91f29809a2b352a10785add1ef223599ec7cf6"
   }
  },
- "generated_utc": "2026-12-18T06:05:23Z",
+ "generated_utc": "2026-12-18T09:10:00Z",
  "league": "nhl",
- "refreshed_utc": "2026-12-18T06:05:23Z",
+ "refreshed_utc": "2026-12-18T09:10:00Z",
  "title": "NHL"
 }
