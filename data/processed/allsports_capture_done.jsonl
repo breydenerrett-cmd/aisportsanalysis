@@ -59616,3 +59616,6 @@
 {"commence_utc": "2026-12-19T07:00:00Z", "event_id": "d701da46e13624730b687db6c46451ec", "kind": "phase", "observed_utc": "2026-12-18T07:09:25.711736Z", "phase": "t24h", "rows": 13, "sport_key": "soccer_japan_j_league"}
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-18T07:09:25.711736Z", "regions": ["us"], "rows": 130, "sport_key": "soccer_japan_j_league", "stored": 130}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-18T07:09:25.711736Z", "regions": ["au"], "rows": 12, "sport_key": "cricket_test_match", "stored": 10}
+{"commence_utc": "2026-12-18T08:15:00Z", "event_id": "e096ca3be9a431dae112e65d88b56d55", "kind": "phase", "observed_utc": "2026-12-18T08:04:49.634563Z", "phase": "t30m", "rows": 9, "sport_key": "cricket_big_bash"}
+{"call_kind": "pregame", "credits": 1, "events": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-18T08:04:49.634563Z", "regions": ["au"], "rows": 28, "sport_key": "cricket_big_bash", "stored": 18}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-18T08:04:49.634563Z", "regions": ["au"], "rows": 12, "sport_key": "cricket_test_match", "stored": 10}
