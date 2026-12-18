@@ -1185,3 +1185,4 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-17T23:43:15.093219Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-18T00:16:23.884325Z", "phase": "refresh"}
 {"game_id": "2026_15_SF_LAC", "observed_utc": "2026-12-18T00:45:30.093410Z", "phase": "t30m"}
+{"game_id": "2026_15_DET_MIN", "observed_utc": "2026-12-18T01:31:54.091344Z", "phase": "t72h"}
