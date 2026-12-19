@@ -1205,3 +1205,4 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-19T19:06:15.944996Z", "phase": "refresh"}
 {"game_id": "2026_15_CHI_BUF", "observed_utc": "2026-12-19T19:24:32.806406Z", "phase": "t6h"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-19T19:53:52.556247Z", "phase": "refresh"}
+{"game_id": "2026_15_SEA_PHI", "observed_utc": "2026-12-19T20:05:01.079762Z", "phase": "t2h"}
