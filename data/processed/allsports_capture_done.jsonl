@@ -62038,3 +62038,8 @@
 {"commence_utc": "2026-12-20T00:10:00Z", "event_id": "8cd25497e7db938f5eb7557c5a4bcb10", "kind": "phase", "observed_utc": "2026-12-19T22:37:09.556731Z", "phase": "lock60", "rows": 36, "sport_key": "icehockey_nhl"}
 {"commence_utc": "2026-12-20T00:10:00Z", "event_id": "ba7995c240b676a7ac8ac4db60d3b397", "kind": "phase", "observed_utc": "2026-12-19T22:37:09.556731Z", "phase": "lock60", "rows": 36, "sport_key": "icehockey_nhl"}
 {"call_kind": "pregame", "credits": 3, "events": 16, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-19T22:37:09.556731Z", "regions": ["us"], "rows": 465, "sport_key": "icehockey_nhl", "stored": 465}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-20T05:23:58.173563Z", "observed_utc": "2026-12-19T23:23:58.173563Z", "sport_key": "soccer_efl_champ"}
+{"events": 13, "kind": "peek", "next_check_utc": "2026-12-20T05:23:58.173563Z", "observed_utc": "2026-12-19T23:23:58.173563Z", "sport_key": "soccer_england_league1"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-20T05:23:58.173563Z", "observed_utc": "2026-12-19T23:23:58.173563Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-20T05:23:58.173563Z", "observed_utc": "2026-12-19T23:23:58.173563Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-20T05:23:58.173563Z", "observed_utc": "2026-12-19T23:23:58.173563Z", "sport_key": "soccer_uefa_europa_league"}
