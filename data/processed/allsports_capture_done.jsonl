@@ -60654,3 +60654,4 @@
 {"call_kind": "inplay", "credits": 1, "events": 84, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T05:36:07.260892Z", "regions": ["us"], "rows": 669, "sport_key": "basketball_ncaab", "stored": 669}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T05:36:07.260892Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
 {"call_kind": "inplay", "credits": 1, "events": 11, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T05:36:07.260892Z", "regions": ["us"], "rows": 107, "sport_key": "icehockey_nhl", "stored": 106}
+{"call_kind": "inplay", "credits": 1, "events": 16, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T05:49:39.087853Z", "regions": ["us"], "rows": 14, "sport_key": "icehockey_ahl", "stored": 14}
