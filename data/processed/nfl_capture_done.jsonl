@@ -1193,3 +1193,11 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-19T16:34:42.790317Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-19T17:02:07.290194Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-19T17:36:15.307209Z", "phase": "refresh"}
+{"game_id": "2026_15_CIN_CAR", "observed_utc": "2026-12-19T18:05:27.261070Z", "phase": "t24h"}
+{"game_id": "2026_15_MIA_GB", "observed_utc": "2026-12-19T18:05:27.261070Z", "phase": "t24h"}
+{"game_id": "2026_15_JAX_HOU", "observed_utc": "2026-12-19T18:05:27.261070Z", "phase": "t24h"}
+{"game_id": "2026_15_CLE_NYG", "observed_utc": "2026-12-19T18:05:27.261070Z", "phase": "t24h"}
+{"game_id": "2026_15_BAL_PIT", "observed_utc": "2026-12-19T18:05:27.261070Z", "phase": "t24h"}
+{"game_id": "2026_15_NO_TB", "observed_utc": "2026-12-19T18:05:27.261070Z", "phase": "t24h"}
+{"game_id": "2026_15_IND_TEN", "observed_utc": "2026-12-19T18:05:27.261070Z", "phase": "t24h"}
+{"game_id": "2026_15_ATL_WAS", "observed_utc": "2026-12-19T18:05:27.261070Z", "phase": "t24h"}
