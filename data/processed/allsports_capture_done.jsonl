@@ -60642,3 +60642,7 @@
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-19T05:06:14.078455Z", "regions": ["us"], "rows": 114, "sport_key": "soccer_japan_j_league", "stored": 114}
 {"commence_utc": "2026-12-19T11:00:00Z", "event_id": "fc69f71c9ead49b9906d5f78c5f893e7", "kind": "phase", "observed_utc": "2026-12-19T05:06:14.078455Z", "phase": "t6h", "rows": 14, "sport_key": "soccer_germany_bundesliga_women"}
 {"call_kind": "pregame", "credits": 2, "events": 6, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-19T05:06:14.078455Z", "regions": ["eu"], "rows": 76, "sport_key": "soccer_germany_bundesliga_women", "stored": 52}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-19T11:17:00.691785Z", "observed_utc": "2026-12-19T05:17:00.691785Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-19T11:17:00.691785Z", "observed_utc": "2026-12-19T05:17:00.691785Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-19T11:17:00.691785Z", "observed_utc": "2026-12-19T05:17:00.691785Z", "sport_key": "soccer_uefa_europa_league"}
+{"call_kind": "inplay", "credits": 1, "events": 16, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T05:17:00.691785Z", "regions": ["us"], "rows": 14, "sport_key": "icehockey_ahl", "stored": 14}
