@@ -564,3 +564,5 @@
 {"key":"mma_mixed_martial_arts","event_id":"a21aaebba9633ac4bf1bdd1c8d5ca4cb","phase":"prefight","observed_utc":"2026-12-19T16:05:27.136674+00:00"}
 {"key":"mma_mixed_martial_arts","event_id":"2544f485a1daec304300f03286b5c1fc","phase":"prefight","observed_utc":"2026-12-19T16:05:27.136674+00:00"}
 {"key":"mma_mixed_martial_arts","event_id":"6f9a65e9f2ee3d14c581df8219ffff11","phase":"prefight","observed_utc":"2026-12-19T17:02:10.648267+00:00"}
+{"key":"mma_mixed_martial_arts","event_id":"0da7456f9ea7eeb2bfda051d083571a4","phase":"prefight","observed_utc":"2026-12-19T17:20:11.188174+00:00"}
+{"key":"mma_mixed_martial_arts","event_id":"__card__","phase":"general","observed_utc":"2026-12-19T17:20:11.188174+00:00"}
