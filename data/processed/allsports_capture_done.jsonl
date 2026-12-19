@@ -60595,3 +60595,6 @@
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-19T03:37:00.554205Z", "regions": ["us"], "rows": 130, "sport_key": "soccer_japan_j_league", "stored": 130}
 {"commence_utc": "2026-12-19T05:30:00Z", "event_id": "8002a229bb9d0cb9344803ae56fc5d9f", "kind": "phase", "observed_utc": "2026-12-19T03:37:00.554205Z", "phase": "t2h", "rows": 0, "sport_key": "basketball_wncaab"}
 {"call_kind": "pregame", "credits": 3, "events": 3, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-19T03:37:00.554205Z", "regions": ["us"], "rows": 5, "sport_key": "basketball_wncaab", "stored": 5}
+{"call_kind": "inplay", "credits": 1, "events": 40, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T03:54:42.209995Z", "regions": ["us"], "rows": 322, "sport_key": "americanfootball_ncaaf", "stored": 39}
+{"call_kind": "inplay", "credits": 1, "events": 15, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T03:54:42.209995Z", "regions": ["us"], "rows": 14, "sport_key": "icehockey_ahl", "stored": 14}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T03:54:42.209995Z", "regions": ["us"], "rows": 5, "sport_key": "soccer_usa_mls", "stored": 5}
