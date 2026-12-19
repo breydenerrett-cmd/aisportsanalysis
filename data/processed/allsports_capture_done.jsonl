@@ -60824,3 +60824,8 @@
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T09:11:19.957448Z", "regions": ["us"], "rows": 2, "sport_key": "basketball_nbl", "stored": 2}
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T09:11:19.957448Z", "regions": ["au"], "rows": 25, "sport_key": "cricket_big_bash", "stored": 13}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T09:11:19.957448Z", "regions": ["us"], "rows": 0, "sport_key": "soccer_japan_j_league", "stored": 0}
+{"events": 0, "kind": "peek", "next_check_utc": "2026-12-19T15:26:28.296113Z", "observed_utc": "2026-12-19T09:26:28.296113Z", "sport_key": "soccer_japan_j_league"}
+{"commence_utc": "2026-12-19T15:15:00Z", "event_id": "3e1b08cd98612c721defb58a375b1920", "kind": "phase", "observed_utc": "2026-12-19T09:26:28.296113Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_spain_la_liga"}
+{"call_kind": "pregame", "credits": 2, "events": 20, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-19T09:26:28.296113Z", "regions": ["us"], "rows": 209, "sport_key": "soccer_spain_la_liga", "stored": 135}
+{"commence_utc": "2026-12-19T15:15:00Z", "event_id": "bc3e193ba924a678657051f4d6dbf258", "kind": "phase", "observed_utc": "2026-12-19T09:26:28.296113Z", "phase": "t6h", "rows": 11, "sport_key": "soccer_spain_segunda_division"}
+{"call_kind": "pregame", "credits": 2, "events": 11, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-19T09:26:28.296113Z", "regions": ["us"], "rows": 117, "sport_key": "soccer_spain_segunda_division", "stored": 108}
