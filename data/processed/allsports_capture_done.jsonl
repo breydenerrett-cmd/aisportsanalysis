@@ -60714,3 +60714,11 @@
 {"call_kind": "inplay", "credits": 1, "events": 6, "events_live": 6, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T07:15:39.061899Z", "regions": ["us"], "rows": 25, "sport_key": "soccer_japan_j_league", "stored": 25}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T07:15:39.061899Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
 {"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T07:15:39.061899Z", "regions": ["us"], "rows": 24, "sport_key": "soccer_australia_aleague", "stored": 17}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-19T13:33:25.302194Z", "observed_utc": "2026-12-19T07:33:25.302194Z", "sport_key": "aussierules_afl"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-19T13:33:25.302194Z", "observed_utc": "2026-12-19T07:33:25.302194Z", "sport_key": "rugbyleague_nrl"}
+{"events": 3, "kind": "peek", "next_check_utc": "2026-12-19T13:33:25.302194Z", "observed_utc": "2026-12-19T07:33:25.302194Z", "sport_key": "rugbyunion_six_nations"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-19T13:33:25.302194Z", "observed_utc": "2026-12-19T07:33:25.302194Z", "sport_key": "soccer_england_efl_cup"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-19T13:33:25.302194Z", "observed_utc": "2026-12-19T07:33:25.302194Z", "sport_key": "soccer_germany_dfb_pokal"}
+{"events": 8, "kind": "peek", "next_check_utc": "2026-12-19T13:33:25.302194Z", "observed_utc": "2026-12-19T07:33:25.302194Z", "sport_key": "soccer_uefa_nations_league"}
+{"commence_utc": "2026-12-19T08:00:00Z", "event_id": "248a05c22ef2897b65446e6ab7fc2b9c", "kind": "phase", "observed_utc": "2026-12-19T07:33:25.302194Z", "phase": "t30m", "rows": 8, "sport_key": "cricket_test_match"}
+{"call_kind": "pregame", "credits": 1, "events": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-19T07:33:25.302194Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
