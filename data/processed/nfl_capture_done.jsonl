@@ -1187,3 +1187,5 @@
 {"game_id": "2026_15_SF_LAC", "observed_utc": "2026-12-18T00:45:30.093410Z", "phase": "t30m"}
 {"game_id": "2026_15_DET_MIN", "observed_utc": "2026-12-18T01:31:54.091344Z", "phase": "t72h"}
 {"game_id": "2026_15_SEA_PHI", "observed_utc": "2026-12-18T22:02:39.786963Z", "phase": "t24h"}
+{"game_id": "2026_15_CHI_BUF", "observed_utc": "2026-12-19T01:32:21.320693Z", "phase": "t24h"}
+{"game_id": "2026_15_NE_KC", "observed_utc": "2026-12-19T01:32:21.320693Z", "phase": "t72h"}
