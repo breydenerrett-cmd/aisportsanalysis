@@ -1203,3 +1203,4 @@
 {"game_id": "2026_15_ATL_WAS", "observed_utc": "2026-12-19T18:05:27.261070Z", "phase": "t24h"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-19T18:38:23.235384Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-19T19:06:15.944996Z", "phase": "refresh"}
+{"game_id": "2026_15_CHI_BUF", "observed_utc": "2026-12-19T19:24:32.806406Z", "phase": "t6h"}
