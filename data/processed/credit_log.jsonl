@@ -59608,3 +59608,13 @@
 {"budget_band": "live_capture", "caller": "mma_capture.run", "credits_remaining": 79707, "credits_used_last": 0, "utc": "2026-12-19T23:23:56.133506Z"}
 {"budget_band": "allsports_props", "caller": "allsports_props.t2h", "credits_remaining": 79702, "credits_used_last": 5, "utc": "2026-12-19T23:24:19.691582Z"}
 {"budget_band": "allsports_props", "caller": "allsports_props.t2h", "credits_remaining": 79696, "credits_used_last": 6, "utc": "2026-12-19T23:24:19.691582Z"}
+{"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 79696, "credits_used_last": 0, "utc": "2026-12-19T23:43:14.992338Z"}
+{"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 79696, "credits_used_last": 0, "utc": "2026-12-19T23:43:18.032682Z"}
+{"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 79696, "credits_used_last": 0, "utc": "2026-12-19T23:43:18.434216Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 79693, "credits_used_last": 3, "utc": "2026-12-19T23:44:50.773572Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 79688, "credits_used_last": 5, "utc": "2026-12-19T23:45:10.182064Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 79683, "credits_used_last": 5, "utc": "2026-12-19T23:45:10.182064Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 79678, "credits_used_last": 5, "utc": "2026-12-19T23:45:10.182064Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 79673, "credits_used_last": 5, "utc": "2026-12-19T23:45:10.182064Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 79668, "credits_used_last": 5, "utc": "2026-12-19T23:45:10.182064Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 79663, "credits_used_last": 5, "utc": "2026-12-19T23:45:10.182064Z"}
