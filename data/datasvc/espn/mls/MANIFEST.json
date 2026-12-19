@@ -2,10 +2,10 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2026.jsonl": {
-   "bytes": 337745,
-   "newest": "2026-12-19T01:33:45Z",
-   "records": 573,
-   "sha256": "4e04a24bd05d2937d65b9262298a0b26b2d5fe7ff928708b86b2242e109867ce"
+   "bytes": 338315,
+   "newest": "2026-12-19T04:41:12Z",
+   "records": 574,
+   "sha256": "7c005944a3069cf3e41a0924e553993821bc70f3cc7ada3e64bd60cb3e45ebf1"
   },
   "standings_2026.jsonl": {
    "bytes": 80175,
@@ -14,10 +14,10 @@
    "sha256": "8829b7222f61e6ccf8cc9356f7d6a55ffa6b86890eaf0205772851a2c350c8fd"
   },
   "team_games_2026.jsonl": {
-   "bytes": 154040,
-   "newest": "2026-12-13T05:43:14Z",
-   "records": 181,
-   "sha256": "73617c679486116c404345648671a7430c7d1a620a65d0651bc4f99130e976d2"
+   "bytes": 155747,
+   "newest": "2026-12-19T04:41:14Z",
+   "records": 183,
+   "sha256": "79bd428638bdcc97e238187dddd882a59053fc1f28b93bda247fefbbc6918c25"
   },
   "teams.jsonl": {
    "bytes": 10853,
@@ -26,8 +26,8 @@
    "sha256": "2ec903e1fdfc2aecd52f1f32e461c9762dcd5d1f4de66a27d7d31c222e617b0e"
   }
  },
- "generated_utc": "2026-12-19T01:33:47Z",
+ "generated_utc": "2026-12-19T04:41:14Z",
  "league": "mls",
- "refreshed_utc": "2026-12-19T01:33:47Z",
+ "refreshed_utc": "2026-12-19T04:41:14Z",
  "title": "MLS"
 }
