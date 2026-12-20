@@ -63353,3 +63353,17 @@
 {"commence_utc": "2026-12-21T01:30:00Z", "event_id": "fe839e37ff75935303f5ad8069d4ff49", "kind": "phase", "observed_utc": "2026-12-20T23:32:58.040356Z", "phase": "t2h", "rows": 18, "sport_key": "basketball_wncaab"}
 {"call_kind": "pregame", "credits": 3, "events": 10, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-20T23:32:58.040356Z", "regions": ["us"], "rows": 126, "sport_key": "basketball_wncaab", "stored": 126}
 {"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-20T23:32:58.040356Z", "regions": ["us"], "rows": 4, "sport_key": "icehockey_ahl", "stored": 4}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-21T05:48:26.949255Z", "observed_utc": "2026-12-20T23:48:26.949255Z", "sport_key": "soccer_efl_champ"}
+{"events": 13, "kind": "peek", "next_check_utc": "2026-12-21T05:48:26.949255Z", "observed_utc": "2026-12-20T23:48:26.949255Z", "sport_key": "soccer_england_league1"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-21T05:48:26.949255Z", "observed_utc": "2026-12-20T23:48:26.949255Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-21T05:48:26.949255Z", "observed_utc": "2026-12-20T23:48:26.949255Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-21T05:48:26.949255Z", "observed_utc": "2026-12-20T23:48:26.949255Z", "sport_key": "soccer_uefa_europa_league"}
+{"commence_utc": "2026-12-21T00:10:00Z", "event_id": "f619028bc3348673fa24593a827e1b4f", "kind": "phase", "observed_utc": "2026-12-20T23:48:26.949255Z", "phase": "t30m", "rows": 34, "sport_key": "basketball_nba"}
+{"commence_utc": "2026-12-21T00:10:00Z", "event_id": "7368856be3f6d4491e4926d982f05ff8", "kind": "phase", "observed_utc": "2026-12-20T23:48:26.949255Z", "phase": "t30m", "rows": 36, "sport_key": "basketball_nba"}
+{"call_kind": "pregame", "credits": 3, "events": 7, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-20T23:48:26.949255Z", "regions": ["us"], "rows": 226, "sport_key": "basketball_nba", "stored": 226}
+{"commence_utc": "2026-12-21T00:10:00Z", "event_id": "06068cec02adbdc76deb0ffdaf3ed39c", "kind": "phase", "observed_utc": "2026-12-20T23:48:26.949255Z", "phase": "t30m", "rows": 36, "sport_key": "icehockey_nhl"}
+{"commence_utc": "2026-12-21T00:10:00Z", "event_id": "124c32e5f826762c85287a696d138fc0", "kind": "phase", "observed_utc": "2026-12-20T23:48:26.949255Z", "phase": "t30m", "rows": 36, "sport_key": "icehockey_nhl"}
+{"commence_utc": "2026-12-21T00:10:00Z", "event_id": "27a2d6685eb0375f9360e0172336885a", "kind": "phase", "observed_utc": "2026-12-20T23:48:26.949255Z", "phase": "t30m", "rows": 36, "sport_key": "icehockey_nhl"}
+{"call_kind": "pregame", "credits": 3, "events": 12, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-20T23:48:26.949255Z", "regions": ["us"], "rows": 341, "sport_key": "icehockey_nhl", "stored": 341}
+{"commence_utc": "2026-12-21T01:35:00Z", "event_id": "e8e5aaca4c1c71fe56db491d4520f4fe", "kind": "phase", "observed_utc": "2026-12-20T23:48:26.949255Z", "phase": "t2h", "rows": 6, "sport_key": "basketball_wncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 10, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-20T23:48:26.949255Z", "regions": ["us"], "rows": 121, "sport_key": "basketball_wncaab", "stored": 121}
