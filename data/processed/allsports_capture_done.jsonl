@@ -62277,3 +62277,4 @@
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-20T05:44:20.793948Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
 {"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-20T05:44:20.793948Z", "regions": ["us"], "rows": 8, "sport_key": "icehockey_ahl", "stored": 8}
 {"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-20T05:44:20.793948Z", "regions": ["us"], "rows": 114, "sport_key": "icehockey_nhl", "stored": 114}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-20T05:58:49.018989Z", "regions": ["us"], "rows": 4, "sport_key": "basketball_wncaab", "stored": 4}
