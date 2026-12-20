@@ -60634,3 +60634,13 @@
 {"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 77938, "credits_used_last": 1, "utc": "2026-12-20T21:03:34.978116Z"}
 {"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 77932, "credits_used_last": 6, "utc": "2026-12-20T21:03:49.134331Z"}
 {"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 77926, "credits_used_last": 6, "utc": "2026-12-20T21:03:49.134331Z"}
+{"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 77923, "credits_used_last": 0, "utc": "2026-12-20T21:16:08.656241Z"}
+{"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 77923, "credits_used_last": 0, "utc": "2026-12-20T21:16:11.118820Z"}
+{"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 77923, "credits_used_last": 0, "utc": "2026-12-20T21:16:11.488574Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 77920, "credits_used_last": 3, "utc": "2026-12-20T21:17:13.234724Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 77917, "credits_used_last": 3, "utc": "2026-12-20T21:17:13.234724Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 77914, "credits_used_last": 3, "utc": "2026-12-20T21:17:13.234724Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t2h", "credits_remaining": 77909, "credits_used_last": 5, "utc": "2026-12-20T21:17:26.262468Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t2h", "credits_remaining": 77904, "credits_used_last": 5, "utc": "2026-12-20T21:17:26.262468Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t2h", "credits_remaining": 77899, "credits_used_last": 5, "utc": "2026-12-20T21:17:26.262468Z"}
+{"budget_band": "allsports_props", "caller": "allsports_props.t6h", "credits_remaining": 77894, "credits_used_last": 5, "utc": "2026-12-20T21:17:26.262468Z"}
