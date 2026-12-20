@@ -62237,3 +62237,6 @@
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-20T03:51:52.640275Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
 {"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-20T03:51:52.640275Z", "regions": ["us"], "rows": 9, "sport_key": "icehockey_ahl", "stored": 9}
 {"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-20T03:51:52.640275Z", "regions": ["us"], "rows": 113, "sport_key": "icehockey_nhl", "stored": 113}
+{"commence_utc": "2026-12-20T06:00:00Z", "event_id": "2e3d8e58f378a02597904ecadcf3758a", "kind": "phase", "observed_utc": "2026-12-20T04:06:05.319334Z", "phase": "t2h", "rows": 3, "sport_key": "basketball_nbl"}
+{"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-20T04:06:05.319334Z", "regions": ["us"], "rows": 9, "sport_key": "basketball_nbl", "stored": 6}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-20T04:06:05.319334Z", "regions": ["us"], "rows": 8, "sport_key": "basketball_wncaab", "stored": 8}
