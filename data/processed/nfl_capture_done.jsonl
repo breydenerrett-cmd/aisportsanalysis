@@ -1218,3 +1218,4 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-20T00:03:41.661042Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-20T00:36:27.620037Z", "phase": "refresh"}
 {"game_id": "2026_15_CHI_BUF", "observed_utc": "2026-12-20T00:54:56.335474Z", "phase": "t30m"}
+{"game_id": "2026_15_DET_MIN", "observed_utc": "2026-12-20T01:27:00.127603Z", "phase": "t24h"}
