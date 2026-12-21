@@ -22,10 +22,10 @@
  },
  "files": {
   "games.jsonl": {
-   "bytes": 1790484,
-   "newest": "2026-12-20T01:20:00Z",
+   "bytes": 1790352,
+   "newest": "2026-12-21T01:20:00Z",
    "records": 1696,
-   "sha256": "b6b471e19febd59c16e20aa0be616f9aad9dbe496fc627b3de19e1617ebde406"
+   "sha256": "46c8fcf9287257d677d5c136cd2eba4aaad7f261c904eaedbd5fdec218e5ea17"
   },
   "injuries.jsonl": {
    "bytes": 9751235,
@@ -34,23 +34,23 @@
    "sha256": "f5b3505cacef793440c3d8e7c774e9a0a811643294a6ba51401f867ff920d417"
   },
   "player_games.jsonl": {
-   "bytes": 10818124,
-   "newest": "2026-12-20T01:20:00Z",
-   "records": 17511,
-   "sha256": "ddf64a1e08353a00c08fe32c1b37ec87b3dcaaf7249b339c4b5f568bccdebb83"
+   "bytes": 10986858,
+   "newest": "2026-12-21T01:20:00Z",
+   "records": 17784,
+   "sha256": "c57dfe73f14f4f6d0271fee50ae6ea984aea92c36760942ce022468b0a859237"
   },
   "team_games.jsonl": {
-   "bytes": 3342501,
-   "newest": "2026-12-20T01:20:00Z",
+   "bytes": 3341560,
+   "newest": "2026-12-21T01:20:00Z",
    "records": 3392,
-   "sha256": "412003939c4af6f4ae0622f24390f3a336beaf73b4d2c475e761d19186c4fb2a"
+   "sha256": "df6367ce2bc5fb499628058bb1b494b22ad36af216cb65ba06f96026aa283d0a"
   }
  },
- "generated_utc": "2026-12-20T15:56:55Z",
+ "generated_utc": "2026-12-21T19:56:41Z",
  "last_run": {
-  "finished_utc": "2026-12-20T15:56:55Z",
-  "games": 25,
-  "injuries": 11,
+  "finished_utc": "2026-12-21T19:56:41Z",
+  "games": 29,
+  "injuries": 0,
   "kind": "update",
   "missing_files": [],
   "per_season": {
@@ -61,22 +61,22 @@
      "rows": 4865
     },
     "player_stats": {
-     "dropped_not_offense": 9790,
-     "kept": 4822,
-     "rows": 14612
+     "dropped_not_offense": 10341,
+     "kept": 5095,
+     "rows": 15436
     },
     "team_games": 544,
-    "team_stats_rows": 422,
+    "team_stats_rows": 446,
     "team_stats_unmatched": []
    }
   },
-  "player_games": 47,
+  "player_games": 273,
   "seasons": [
    2026
   ],
-  "started_utc": "2026-12-20T15:56:52Z",
+  "started_utc": "2026-12-21T19:56:38Z",
   "stopped": null,
-  "team_games": 4
+  "team_games": 24
  },
  "last_run_errors": 0,
  "sources": {
