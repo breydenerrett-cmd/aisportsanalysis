@@ -63781,3 +63781,5 @@
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T17:40:51.468239Z", "regions": ["us"], "rows": 2, "sport_key": "soccer_norway_eliteserien", "stored": 2}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T17:40:51.468239Z", "regions": ["eu"], "rows": 13, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 12}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T17:40:51.468239Z", "regions": ["us"], "rows": 4, "sport_key": "soccer_turkey_super_league", "stored": 4}
+{"commence_utc": "2026-12-21T18:15:00Z", "event_id": "6e1ff6b53947dac7046d6f1518d24486", "kind": "phase", "observed_utc": "2026-12-21T17:56:00.634574Z", "phase": "t30m", "rows": 9, "sport_key": "basketball_wncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 11, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T17:56:00.634574Z", "regions": ["us"], "rows": 89, "sport_key": "basketball_wncaab", "stored": 89}
