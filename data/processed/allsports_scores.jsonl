@@ -33647,3 +33647,15 @@
 {"credits": 2, "days_from": 3, "events": 10, "kind": "poll", "observed_utc": "2026-12-21T09:07:58.939979+00:00", "sport_key": "soccer_australia_aleague"}
 {"away_score": 57.0, "away_team": "Adelaide 36ers", "commence_time": "2026-12-21T08:36:00Z", "completed": false, "event_id": "37cbc2a4fff433b8ec96f03d7431f175", "home_score": 58.0, "home_team": "Tasmania JackJumpers", "kind": "score", "last_update": "2026-12-21T09:40:07Z", "observed_utc": "2026-12-21T09:40:15.638324+00:00", "outcome": "home", "scores": [{"name": "Tasmania JackJumpers", "score": "58"}, {"name": "Adelaide 36ers", "score": "57"}], "sport_key": "basketball_nbl"}
 {"credits": 2, "days_from": 3, "events": 8, "kind": "poll", "observed_utc": "2026-12-21T09:40:15.638324+00:00", "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "icehockey_mestis"}
+{"away_score": null, "away_team": "New Zealand", "commence_time": "2026-12-25T23:30:00Z", "completed": false, "event_id": "19c4de9a2d2b9a310afe2d24abe52423", "home_score": null, "home_team": "Australia", "kind": "score", "last_update": null, "observed_utc": "2026-12-21T10:49:04.455503+00:00", "outcome": null, "scores": null, "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 68, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "basketball_wncaab"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 31, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "soccer_france_coupe_de_france"}
+{"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-21T10:49:04.455503+00:00", "sport_key": "soccer_switzerland_superleague"}
