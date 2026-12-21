@@ -63520,3 +63520,5 @@
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-21T11:55:20.172153Z", "observed_utc": "2026-12-21T05:55:20.172153Z", "sport_key": "soccer_uefa_champs_league"}
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-21T11:55:20.172153Z", "observed_utc": "2026-12-21T05:55:20.172153Z", "sport_key": "soccer_uefa_europa_league"}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T05:55:20.172153Z", "regions": ["au"], "rows": 11, "sport_key": "cricket_test_match", "stored": 4}
+{"commence_utc": "2026-12-21T08:00:00Z", "event_id": "ffb15b17f355aa995e3429023e9f8a4e", "kind": "phase", "observed_utc": "2026-12-21T06:11:35.081384Z", "phase": "t2h", "rows": 12, "sport_key": "soccer_australia_aleague"}
+{"call_kind": "pregame", "credits": 2, "events": 5, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-21T06:11:35.081384Z", "regions": ["us"], "rows": 32, "sport_key": "soccer_australia_aleague", "stored": 12}
