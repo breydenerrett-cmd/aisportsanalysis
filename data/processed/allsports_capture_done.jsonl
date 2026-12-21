@@ -63564,3 +63564,5 @@
 {"events": 12, "kind": "peek", "next_check_utc": "2026-12-21T15:26:16.413722Z", "observed_utc": "2026-12-21T09:26:16.413722Z", "sport_key": "soccer_england_league2"}
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-21T15:26:16.413722Z", "observed_utc": "2026-12-21T09:26:16.413722Z", "sport_key": "soccer_netherlands_eredivisie"}
 {"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T09:26:16.413722Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_nbl", "stored": 1}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T09:40:13.352069Z", "regions": ["au"], "rows": 25, "sport_key": "cricket_big_bash", "stored": 13}
+{"call_kind": "inplay", "credits": 1, "events": 6, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T09:40:13.352069Z", "regions": ["us"], "rows": 22, "sport_key": "soccer_australia_aleague", "stored": 4}
