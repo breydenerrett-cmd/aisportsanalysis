@@ -63592,3 +63592,5 @@
 {"call_kind": "pregame", "credits": 2, "events": 2, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-21T11:08:46.602771Z", "regions": ["eu"], "rows": 40, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 40}
 {"commence_utc": "2026-12-21T17:00:00Z", "event_id": "a05e3e42e31ae8552773d5590ecb1064", "kind": "phase", "observed_utc": "2026-12-21T11:08:46.602771Z", "phase": "t6h", "rows": 13, "sport_key": "soccer_turkey_super_league"}
 {"call_kind": "pregame", "credits": 2, "events": 1, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-21T11:08:46.602771Z", "regions": ["us"], "rows": 13, "sport_key": "soccer_turkey_super_league", "stored": 13}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-21T16:00:00Z", "observed_utc": "2026-12-21T11:23:36.752207Z", "sport_key": "basketball_euroleague"}
+{"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T11:23:36.752207Z", "regions": ["au"], "rows": 25, "sport_key": "cricket_big_bash", "stored": 12}
