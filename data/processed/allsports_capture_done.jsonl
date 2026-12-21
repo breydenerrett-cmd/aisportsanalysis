@@ -63605,3 +63605,7 @@
 {"call_kind": "pregame", "credits": 3, "events": 1, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T12:10:13.680078Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_wncaab", "stored": 3}
 {"commence_utc": "2026-12-21T18:15:00Z", "event_id": "6e1ff6b53947dac7046d6f1518d24486", "kind": "phase", "observed_utc": "2026-12-21T12:25:07.967343Z", "phase": "t6h", "rows": 3, "sport_key": "basketball_wncaab"}
 {"call_kind": "pregame", "credits": 3, "events": 1, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T12:25:07.967343Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_wncaab", "stored": 3}
+{"commence_utc": "2026-12-21T18:00:00Z", "event_id": "06e2a806096dc2752dec18f4b9528e75", "kind": "phase", "observed_utc": "2026-12-21T12:40:00.659747Z", "phase": "t24h", "rows": 1, "sport_key": "basketball_wncaab"}
+{"commence_utc": "2026-12-21T18:00:00Z", "event_id": "06e2a806096dc2752dec18f4b9528e75", "kind": "phase", "observed_utc": "2026-12-21T12:40:00.659747Z", "phase": "t6h", "rows": 1, "sport_key": "basketball_wncaab"}
+{"commence_utc": "2026-12-21T19:00:00Z", "event_id": "0bbf5be4cbf2b8a2c74a479a84d9012e", "kind": "phase", "observed_utc": "2026-12-21T12:40:00.659747Z", "phase": "t24h", "rows": 1, "sport_key": "basketball_wncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 3, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T12:40:00.659747Z", "regions": ["us"], "rows": 5, "sport_key": "basketball_wncaab", "stored": 5}
