@@ -63501,3 +63501,6 @@
 {"call_kind": "pregame", "credits": 3, "events": 10, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T04:33:03.774012Z", "regions": ["us"], "rows": 208, "sport_key": "basketball_nba", "stored": 208}
 {"call_kind": "inplay", "credits": 1, "events": 48, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T04:33:03.774012Z", "regions": ["us"], "rows": 258, "sport_key": "basketball_ncaab", "stored": 258}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T04:33:03.774012Z", "regions": ["us"], "rows": 4, "sport_key": "basketball_wncaab", "stored": 4}
+{"events": 13, "kind": "peek", "next_check_utc": "2026-12-21T10:47:17.437165Z", "observed_utc": "2026-12-21T04:47:17.437165Z", "sport_key": "boxing_boxing"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-21T10:47:17.437165Z", "observed_utc": "2026-12-21T04:47:17.437165Z", "sport_key": "soccer_england_efl_trophy"}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T04:47:17.437165Z", "regions": ["au"], "rows": 11, "sport_key": "cricket_test_match", "stored": 4}
