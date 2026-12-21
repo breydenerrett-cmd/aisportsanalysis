@@ -63555,3 +63555,8 @@
 {"commence_utc": "2026-12-21T14:45:00Z", "event_id": "9fbf405130be6425fe8c14643dcee1bd", "kind": "phase", "observed_utc": "2026-12-21T08:48:22.965972Z", "phase": "t6h", "rows": 20, "sport_key": "soccer_saudi_arabia_pro_league"}
 {"call_kind": "pregame", "credits": 2, "events": 2, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-21T08:48:22.965972Z", "regions": ["eu"], "rows": 40, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 40}
 {"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T08:48:22.965972Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_nbl", "stored": 1}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-21T15:07:54.086659Z", "observed_utc": "2026-12-21T09:07:54.086659Z", "sport_key": "handball_germany_bundesliga"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-21T15:07:54.086659Z", "observed_utc": "2026-12-21T09:07:54.086659Z", "sport_key": "soccer_germany_bundesliga"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-21T15:07:54.086659Z", "observed_utc": "2026-12-21T09:07:54.086659Z", "sport_key": "soccer_germany_liga3"}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T09:07:54.086659Z", "regions": ["au"], "rows": 25, "sport_key": "cricket_big_bash", "stored": 13}
+{"call_kind": "inplay", "credits": 1, "events": 6, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T09:07:54.086659Z", "regions": ["us"], "rows": 22, "sport_key": "soccer_australia_aleague", "stored": 4}
