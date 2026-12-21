@@ -1273,3 +1273,4 @@
 {"game_id": "2026_15_DET_MIN", "observed_utc": "2026-12-21T00:54:05.178907Z", "phase": "t30m"}
 {"game_id": "2026_15_NE_KC", "observed_utc": "2026-12-21T01:33:50.300499Z", "phase": "t24h"}
 {"game_id": "2026_15_NE_KC", "observed_utc": "2026-12-21T19:23:22.848214Z", "phase": "t6h"}
+{"game_id": "_gameday_refresh", "observed_utc": "2026-12-21T20:20:44.326309Z", "phase": "refresh"}
