@@ -14,10 +14,10 @@
    "sha256": "830f758bf32cdcf55bcb9edf7b0884aa73709f0b1780188ba03a60b159017a21"
   },
   "team_games_2026.jsonl": {
-   "bytes": 166734,
-   "newest": "2026-12-21T00:37:44Z",
-   "records": 195,
-   "sha256": "6e326e532adb17c8f4ab7f13484c86c11c83dfccc9bb09c785d137c71d455490"
+   "bytes": 167588,
+   "newest": "2026-12-21T13:21:46Z",
+   "records": 196,
+   "sha256": "8c57cd3d2734b33bc217b17c0a7a54a5cabfcb00a369dd9f877cba25aa598099"
   },
   "teams.jsonl": {
    "bytes": 6440,
@@ -26,8 +26,8 @@
    "sha256": "22183a30ac9a10b2605edf12056f3c4bdbdb4f3f72daf08a0bac3eb8ac3a953f"
   }
  },
- "generated_utc": "2026-12-21T10:15:46Z",
+ "generated_utc": "2026-12-21T13:21:46Z",
  "league": "seriea",
- "refreshed_utc": "2026-12-21T10:15:46Z",
+ "refreshed_utc": "2026-12-21T13:21:46Z",
  "title": "Serie A"
 }

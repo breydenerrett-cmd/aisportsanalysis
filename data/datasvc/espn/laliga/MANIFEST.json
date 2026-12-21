@@ -14,10 +14,10 @@
    "sha256": "1f1e1dd3e67d7ff94a03c333e5914e5c88a81940846a5bb80ce97205845d9142"
   },
   "team_games_2026.jsonl": {
-   "bytes": 152755,
-   "newest": "2026-12-21T00:37:33Z",
-   "records": 179,
-   "sha256": "f4a395952bf3399354c205769cf95db27a6be4fc9e0608a24b4b54638c3e7f18"
+   "bytes": 154464,
+   "newest": "2026-12-21T13:21:36Z",
+   "records": 181,
+   "sha256": "b2aea3deb408d4fb1b630adbf64b1913e0dbc985da8146a08b20da015bbb8122"
   },
   "teams.jsonl": {
    "bytes": 6579,
@@ -26,8 +26,8 @@
    "sha256": "6ab9c94da745cdafcb8857703920a1f4f9330bec177d98ee4180ba29628d8246"
   }
  },
- "generated_utc": "2026-12-21T10:15:38Z",
+ "generated_utc": "2026-12-21T13:21:36Z",
  "league": "laliga",
- "refreshed_utc": "2026-12-21T10:15:38Z",
+ "refreshed_utc": "2026-12-21T13:21:36Z",
  "title": "La Liga"
 }
