@@ -63664,3 +63664,4 @@
 {"call_kind": "pregame", "credits": 2, "events": 2, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-21T14:16:49.551780Z", "regions": ["eu"], "rows": 40, "sport_key": "soccer_saudi_arabia_pro_league", "stored": 40}
 {"commence_utc": "2026-12-21T16:30:00Z", "event_id": "b7de268d19b5e5760e54f806be0340ce", "kind": "phase", "observed_utc": "2026-12-21T14:31:48.611672Z", "phase": "t2h", "rows": 6, "sport_key": "icehockey_liiga"}
 {"call_kind": "pregame", "credits": 3, "events": 2, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T14:31:48.611672Z", "regions": ["us"], "rows": 12, "sport_key": "icehockey_liiga", "stored": 12}
+{"events": 31, "kind": "peek", "next_check_utc": "2026-12-21T20:43:46.365279Z", "observed_utc": "2026-12-21T14:43:46.365279Z", "sport_key": "soccer_fa_cup"}
