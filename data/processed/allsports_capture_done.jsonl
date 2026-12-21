@@ -63690,3 +63690,11 @@
 {"call_kind": "pregame", "credits": 2, "events": 1, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-21T15:05:16.527943Z", "regions": ["us"], "rows": 13, "sport_key": "soccer_turkey_super_league", "stored": 13}
 {"commence_utc": "2026-12-21T20:45:00Z", "event_id": "31348cffd76312794d62f735906f8617", "kind": "phase", "observed_utc": "2026-12-21T15:05:16.527943Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_portugal_primeira_liga"}
 {"call_kind": "pregame", "credits": 2, "events": 6, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-21T15:05:16.527943Z", "regions": ["us"], "rows": 75, "sport_key": "soccer_portugal_primeira_liga", "stored": 58}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-21T17:00:00Z", "observed_utc": "2026-12-21T15:27:33.901464Z", "sport_key": "handball_germany_bundesliga"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-21T21:27:33.901464Z", "observed_utc": "2026-12-21T15:27:33.901464Z", "sport_key": "icehockey_sweden_hockey_league"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-21T21:27:33.901464Z", "observed_utc": "2026-12-21T15:27:33.901464Z", "sport_key": "soccer_england_league2"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-21T21:27:33.901464Z", "observed_utc": "2026-12-21T15:27:33.901464Z", "sport_key": "soccer_germany_bundesliga"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-21T21:27:33.901464Z", "observed_utc": "2026-12-21T15:27:33.901464Z", "sport_key": "soccer_germany_liga3"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-21T21:27:33.901464Z", "observed_utc": "2026-12-21T15:27:33.901464Z", "sport_key": "soccer_netherlands_eredivisie"}
+{"commence_utc": "2026-12-21T19:10:00Z", "event_id": "1aead05b4c098ea15084c4a9e2fd2ba0", "kind": "phase", "observed_utc": "2026-12-21T15:27:33.901464Z", "phase": "lock180", "rows": 36, "sport_key": "icehockey_nhl"}
+{"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T15:27:33.901464Z", "regions": ["us"], "rows": 180, "sport_key": "icehockey_nhl", "stored": 180}
