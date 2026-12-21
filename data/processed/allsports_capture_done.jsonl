@@ -63492,3 +63492,8 @@
 {"call_kind": "inplay", "credits": 1, "events": 49, "events_live": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T03:55:09.870679Z", "regions": ["us"], "rows": 264, "sport_key": "basketball_ncaab", "stored": 264}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T03:55:09.870679Z", "regions": ["us"], "rows": 5, "sport_key": "basketball_wncaab", "stored": 5}
 {"call_kind": "inplay", "credits": 1, "events": 6, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T03:55:09.870679Z", "regions": ["us"], "rows": 64, "sport_key": "icehockey_nhl", "stored": 64}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-21T10:14:36.830019Z", "observed_utc": "2026-12-21T04:14:36.830019Z", "sport_key": "icehockey_pwhl"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-21T10:14:36.830019Z", "observed_utc": "2026-12-21T04:14:36.830019Z", "sport_key": "soccer_italy_serie_a"}
+{"commence_utc": "2026-12-22T00:10:00Z", "event_id": "cb8922b3ac0e004b0dbf29e5bf98509e", "kind": "phase", "observed_utc": "2026-12-21T04:14:36.830019Z", "phase": "t24h", "rows": 18, "sport_key": "basketball_nba"}
+{"call_kind": "pregame", "credits": 3, "events": 9, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T04:14:36.830019Z", "regions": ["us"], "rows": 192, "sport_key": "basketball_nba", "stored": 192}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T04:14:36.830019Z", "regions": ["au"], "rows": 10, "sport_key": "cricket_test_match", "stored": 4}
