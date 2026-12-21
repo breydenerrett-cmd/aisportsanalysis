@@ -63528,3 +63528,4 @@
 {"commence_utc": "2026-12-21T08:30:00Z", "event_id": "37cbc2a4fff433b8ec96f03d7431f175", "kind": "phase", "observed_utc": "2026-12-21T06:41:23.358549Z", "phase": "t2h", "rows": 3, "sport_key": "basketball_nbl"}
 {"commence_utc": "2026-12-22T06:30:00Z", "event_id": "882827db648555bc97e0383ee4d82d24", "kind": "phase", "observed_utc": "2026-12-21T06:41:23.358549Z", "phase": "t24h", "rows": 3, "sport_key": "basketball_nbl"}
 {"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T06:41:23.358549Z", "regions": ["us"], "rows": 12, "sport_key": "basketball_nbl", "stored": 6}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-21T12:56:21.779472Z", "observed_utc": "2026-12-21T06:56:21.779472Z", "sport_key": "soccer_italy_serie_b"}
