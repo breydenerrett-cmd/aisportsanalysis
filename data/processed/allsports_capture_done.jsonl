@@ -63594,3 +63594,12 @@
 {"call_kind": "pregame", "credits": 2, "events": 1, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-21T11:08:46.602771Z", "regions": ["us"], "rows": 13, "sport_key": "soccer_turkey_super_league", "stored": 13}
 {"events": 10, "kind": "peek", "next_check_utc": "2026-12-21T16:00:00Z", "observed_utc": "2026-12-21T11:23:36.752207Z", "sport_key": "basketball_euroleague"}
 {"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-21T11:23:36.752207Z", "regions": ["au"], "rows": 25, "sport_key": "cricket_big_bash", "stored": 12}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-21T18:10:13.680078Z", "observed_utc": "2026-12-21T12:10:13.680078Z", "sport_key": "soccer_efl_champ"}
+{"events": 13, "kind": "peek", "next_check_utc": "2026-12-21T18:10:13.680078Z", "observed_utc": "2026-12-21T12:10:13.680078Z", "sport_key": "soccer_england_league1"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-21T18:10:13.680078Z", "observed_utc": "2026-12-21T12:10:13.680078Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-21T18:10:13.680078Z", "observed_utc": "2026-12-21T12:10:13.680078Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-21T18:10:13.680078Z", "observed_utc": "2026-12-21T12:10:13.680078Z", "sport_key": "soccer_uefa_europa_league"}
+{"commence_utc": "2026-12-21T18:00:00Z", "event_id": "cc75f89143bb8556b49c4a69659182ab", "kind": "phase", "observed_utc": "2026-12-21T12:10:13.680078Z", "phase": "t6h", "rows": 20, "sport_key": "basketball_ncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 46, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T12:10:13.680078Z", "regions": ["us"], "rows": 1247, "sport_key": "basketball_ncaab", "stored": 1247}
+{"commence_utc": "2026-12-21T18:15:00Z", "event_id": "6e1ff6b53947dac7046d6f1518d24486", "kind": "phase", "observed_utc": "2026-12-21T12:10:13.680078Z", "phase": "t24h", "rows": 3, "sport_key": "basketball_wncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 1, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-21T12:10:13.680078Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_wncaab", "stored": 3}
