@@ -33698,3 +33698,5 @@
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-21T15:05:23.433623+00:00", "sport_key": "cricket_odi"}
 {"credits": 2, "days_from": 3, "events": 31, "kind": "poll", "observed_utc": "2026-12-21T15:05:23.433623+00:00", "sport_key": "soccer_france_coupe_de_france"}
 {"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-21T15:05:23.433623+00:00", "sport_key": "soccer_switzerland_superleague"}
+{"away_score": 3.0, "away_team": "Al-Hilal", "commence_time": "2026-12-21T14:46:00Z", "completed": false, "event_id": "9fbf405130be6425fe8c14643dcee1bd", "home_score": 0.0, "home_team": "Al-Riyadh", "kind": "score", "last_update": "2026-12-21T15:46:11Z", "observed_utc": "2026-12-21T15:46:14.172321+00:00", "outcome": "away", "scores": [{"name": "Al-Riyadh", "score": "0"}, {"name": "Al-Hilal", "score": "3"}], "sport_key": "soccer_saudi_arabia_pro_league"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-21T15:46:14.172321+00:00", "sport_key": "soccer_saudi_arabia_pro_league"}
