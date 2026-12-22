@@ -9317,3 +9317,4 @@
 {"events": 41, "kind": "peek", "next_check_utc": "2026-12-22T11:10:40.688488Z", "observed_utc": "2026-12-22T08:10:40.688488Z", "sport_key": "americanfootball_ncaaf"}
 {"events": 8, "kind": "peek", "next_check_utc": "2026-12-22T14:05:42.503474Z", "observed_utc": "2026-12-22T11:05:42.503474Z", "sport_key": "basketball_nba"}
 {"events": 11, "kind": "peek", "next_check_utc": "2026-12-22T14:05:42.503474Z", "observed_utc": "2026-12-22T11:05:42.503474Z", "sport_key": "icehockey_nhl"}
+{"events": 16, "kind": "peek", "next_check_utc": "2026-12-22T15:06:42.306428Z", "observed_utc": "2026-12-22T12:06:42.306428Z", "sport_key": "americanfootball_nfl"}
