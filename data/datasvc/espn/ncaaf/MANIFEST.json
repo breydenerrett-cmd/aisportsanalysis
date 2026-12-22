@@ -14,10 +14,10 @@
    "sha256": "8d020ea926694f49948a7910665c2258a69d1a6a81acbda3dd3ed846ca5ea1cc"
   },
   "standings_2026.jsonl": {
-   "bytes": 667776,
-   "newest": "2026-12-22T01:37:27Z",
-   "records": 1110,
-   "sha256": "7e7ee73d06981157522b4dccf038cfe34ed5e54d1b963514679a390d6c36f3af"
+   "bytes": 668970,
+   "newest": "2026-12-22T05:07:17Z",
+   "records": 1112,
+   "sha256": "7ae2956bdd383b08e27d581a764c3b508e6c705e44586a5a6a033f5ee57d2371"
   },
   "team_games_2026.jsonl": {
    "bytes": 1120099,
@@ -32,8 +32,8 @@
    "sha256": "4ff26152c98c1eabc881b88e8d390aabc3f9053740869234989dea2fb58aa43e"
   }
  },
- "generated_utc": "2026-12-22T01:37:27Z",
+ "generated_utc": "2026-12-22T05:07:18Z",
  "league": "ncaaf",
- "refreshed_utc": "2026-12-22T01:37:27Z",
+ "refreshed_utc": "2026-12-22T05:07:18Z",
  "title": "NCAA football (FBS)"
 }
