@@ -34122,3 +34122,15 @@
 {"away_score": null, "away_team": "Perth Wildcats", "commence_time": "2026-12-24T08:06:00Z", "completed": false, "event_id": "8b5a0f725ec5aba8f3899b14a4b45c54", "home_score": null, "home_team": "Adelaide 36ers", "kind": "score", "last_update": null, "observed_utc": "2026-12-22T07:50:09.674538+00:00", "outcome": null, "scores": null, "sport_key": "basketball_nbl"}
 {"away_score": null, "away_team": "S.E. Melbourne Phoenix", "commence_time": "2026-12-26T08:36:00Z", "completed": false, "event_id": "ea4a1b2959185964e3bf3dfac2c09a8b", "home_score": null, "home_team": "Tasmania JackJumpers", "kind": "score", "last_update": null, "observed_utc": "2026-12-22T07:50:09.674538+00:00", "outcome": null, "scores": null, "sport_key": "basketball_nbl"}
 {"credits": 2, "days_from": 3, "events": 9, "kind": "poll", "observed_utc": "2026-12-22T07:50:09.674538+00:00", "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "boxing_boxing"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 8, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "icehockey_mestis"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 79, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "basketball_wncaab"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "cricket_odi"}
+{"credits": 2, "days_from": 3, "events": 22, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "soccer_france_coupe_de_france"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "soccer_norway_eliteserien"}
+{"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-22T08:10:30.263863+00:00", "sport_key": "soccer_switzerland_superleague"}
