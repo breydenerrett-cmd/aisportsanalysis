@@ -64446,3 +64446,5 @@
 {"commence_utc": "2026-12-22T20:45:00Z", "event_id": "4f1841a9aef77583f8479fb1c91b014b", "kind": "phase", "observed_utc": "2026-12-22T15:10:10.905389Z", "phase": "t6h", "rows": 13, "sport_key": "soccer_portugal_primeira_liga"}
 {"call_kind": "pregame", "credits": 2, "events": 7, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-22T15:10:10.905389Z", "regions": ["us"], "rows": 69, "sport_key": "soccer_portugal_primeira_liga", "stored": 28}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-22T15:10:10.905389Z", "regions": ["us"], "rows": 2, "sport_key": "cricket_international_t20", "stored": 2}
+{"commence_utc": "2026-12-22T16:00:00Z", "event_id": "3f5010444a050af8bf9a1f6bf75988e6", "kind": "phase", "observed_utc": "2026-12-22T15:38:41.381035Z", "phase": "t30m", "rows": 3, "sport_key": "basketball_wncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 11, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-22T15:38:41.381035Z", "regions": ["us"], "rows": 101, "sport_key": "basketball_wncaab", "stored": 101}
