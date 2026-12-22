@@ -2,22 +2,22 @@
  "attribution": "Teams, schedules, scores, box scores, standings, injury reports and rosters: ESPN's public site JSON (site.api.espn.com), observed by LineHound. Not redistributed by ESPN; for internal analysis.",
  "files": {
   "games_2027.jsonl": {
-   "bytes": 2452971,
-   "newest": "2026-12-22T19:05:53Z",
-   "records": 4093,
-   "sha256": "998aae0bb1598fed2199bb24297aae2a729a129e16db02a3de515be3ccecf014"
+   "bytes": 2454208,
+   "newest": "2026-12-22T22:10:25Z",
+   "records": 4095,
+   "sha256": "e184f894b67d1238a246087cb45a6bb776fe19aecad145456f10878ea251e5b9"
   },
   "injuries.jsonl": {
-   "bytes": 1167917,
-   "newest": "2026-12-22T19:06:01Z",
-   "records": 3792,
-   "sha256": "cb35fb6a1c57f2db988ae2ce7a707925962114d8a61a0c648edb99563937f4f7"
+   "bytes": 1168885,
+   "newest": "2026-12-22T22:10:30Z",
+   "records": 3795,
+   "sha256": "b1837f93f2aad8a4ea7e1017c46678fab63d2738f156206e60f710791f9c8444"
   },
   "player_games_2027.jsonl": {
-   "bytes": 15694163,
-   "newest": "2026-12-22T19:05:58Z",
-   "records": 23200,
-   "sha256": "d78d3d7c7709026e72d06607aec8524a9f65161220707d55ecb03c5d4943399d"
+   "bytes": 15696911,
+   "newest": "2026-12-22T22:10:29Z",
+   "records": 23204,
+   "sha256": "c47a7c627a24e226aaa0f0a539791c83116f1c131f286c248d04434c60703901"
   },
   "players.jsonl": {
    "bytes": 416646,
@@ -32,10 +32,10 @@
    "sha256": "1dbc8177664b6586d5d90e170fa83423cc9209f1aa7e39ac4cfb8b3662e88abb"
   },
   "team_games_2027.jsonl": {
-   "bytes": 786031,
-   "newest": "2026-12-22T19:05:58Z",
-   "records": 1446,
-   "sha256": "d5145b04715578c704b63cf1d798e874148d534b16ca368d3ee3a4632951f70a"
+   "bytes": 787665,
+   "newest": "2026-12-22T22:10:29Z",
+   "records": 1449,
+   "sha256": "5f07aa9f091198df6ef1aebe94b346d0a6d1c363d4c4ce0c163579a3b51fc7dc"
   },
   "teams.jsonl": {
    "bytes": 10403,
@@ -44,8 +44,8 @@
    "sha256": "1928b4b55c69e86bf9792f0aed91f29809a2b352a10785add1ef223599ec7cf6"
   }
  },
- "generated_utc": "2026-12-22T19:06:01Z",
+ "generated_utc": "2026-12-22T22:10:30Z",
  "league": "nhl",
- "refreshed_utc": "2026-12-22T19:06:01Z",
+ "refreshed_utc": "2026-12-22T22:10:30Z",
  "title": "NHL"
 }
