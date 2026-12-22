@@ -9323,3 +9323,5 @@
 {"events": 8, "kind": "peek", "next_check_utc": "2026-12-22T17:10:00Z", "observed_utc": "2026-12-22T14:10:19.677675Z", "sport_key": "basketball_nba"}
 {"events": 11, "kind": "peek", "next_check_utc": "2026-12-22T17:07:00Z", "observed_utc": "2026-12-22T14:10:19.677675Z", "sport_key": "icehockey_nhl"}
 {"events": 16, "kind": "peek", "next_check_utc": "2026-12-22T18:10:19.195761Z", "observed_utc": "2026-12-22T15:10:19.195761Z", "sport_key": "americanfootball_nfl"}
+{"commence_utc": "2026-12-22T22:00:00Z", "event_id": "ebb4c46adec63fa370e60207b51e0400", "kind": "phase", "observed_utc": "2026-12-22T16:13:00.760100Z", "phase": "t6h", "rows": 259, "sport_key": "americanfootball_ncaaf", "status": "done"}
+{"books": 8, "credits": 4, "event_id": "ebb4c46adec63fa370e60207b51e0400", "family": "NCAAF", "kind": "call", "markets": ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_anytime_td"], "observed_utc": "2026-12-22T16:13:00.760100Z", "phase": "t6h", "regions": ["us"], "remaining": 76144, "sport_key": "americanfootball_ncaaf", "stored": 259}
