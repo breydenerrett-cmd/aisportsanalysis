@@ -34586,3 +34586,14 @@
 {"credits": 2, "days_from": 3, "events": 89, "kind": "poll", "observed_utc": "2026-12-23T07:03:34.906929+00:00", "sport_key": "basketball_wncaab"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-23T07:03:34.906929+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-23T07:03:34.906929+00:00", "sport_key": "soccer_norway_eliteserien"}
+{"credits": 2, "days_from": 3, "events": 15, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 8, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "cricket_big_bash"}
+{"away_score": 67.0, "away_team": "Alabama St Hornets", "commence_time": "2026-12-23T05:00:00Z", "completed": true, "event_id": "40da404cb0d842f4dd29a81537571748", "home_score": 79.0, "home_team": "Hawai'i Rainbow Warriors", "kind": "score", "last_update": "2026-12-23T09:06:39Z", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "outcome": "home", "scores": [{"name": "Hawai'i Rainbow Warriors", "score": "79"}, {"name": "Alabama St Hornets", "score": "67"}], "sport_key": "basketball_ncaab"}
+{"credits": 2, "days_from": 3, "events": 165, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "basketball_ncaab"}
+{"credits": 2, "days_from": 3, "events": 89, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "basketball_wncaab"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "cricket_test_match"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-23T09:06:47.826816+00:00", "sport_key": "soccer_norway_eliteserien"}
