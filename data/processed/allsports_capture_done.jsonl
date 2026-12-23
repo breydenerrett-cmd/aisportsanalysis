@@ -65009,3 +65009,4 @@
 {"call_kind": "pregame", "credits": 3, "events": 6, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-23T15:06:56.239444Z", "regions": ["us"], "rows": 85, "sport_key": "basketball_wncaab", "stored": 85}
 {"commence_utc": "2026-12-23T20:30:00Z", "event_id": "f90ab791968432700ab792d579fad387", "kind": "phase", "observed_utc": "2026-12-23T15:06:56.239444Z", "phase": "t6h", "rows": 36, "sport_key": "basketball_ncaab"}
 {"call_kind": "pregame", "credits": 3, "events": 9, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-23T15:06:56.239444Z", "regions": ["us"], "rows": 304, "sport_key": "basketball_ncaab", "stored": 304}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-23T21:22:30.050739Z", "observed_utc": "2026-12-23T15:22:30.050739Z", "sport_key": "soccer_switzerland_superleague"}
