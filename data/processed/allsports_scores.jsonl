@@ -34624,3 +34624,12 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-23T14:07:26.398263+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-23T14:07:26.398263+00:00", "sport_key": "cricket_test_match"}
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-23T14:07:26.398263+00:00", "sport_key": "soccer_norway_eliteserien"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 8, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "icehockey_liiga"}
+{"away_score": null, "away_team": "Colorado St Rams", "commence_time": "2026-12-23T18:00:00Z", "completed": false, "event_id": "1d97cabb569f5d14990db29404fc359c", "home_score": null, "home_team": "Loyola (Chi) Ramblers", "kind": "score", "last_update": null, "observed_utc": "2026-12-23T16:10:14.600695+00:00", "outcome": null, "scores": null, "sport_key": "basketball_wncaab"}
+{"credits": 2, "days_from": 3, "events": 92, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "basketball_wncaab"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "cricket_test_match"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "soccer_norway_eliteserien"}
