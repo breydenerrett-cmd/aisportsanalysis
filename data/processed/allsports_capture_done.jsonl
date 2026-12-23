@@ -64893,3 +64893,13 @@
 {"call_kind": "inplay", "credits": 1, "events": 13, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-23T05:10:23.021788Z", "regions": ["us"], "rows": 23, "sport_key": "icehockey_nhl", "stored": 12}
 {"call_kind": "inplay", "credits": 1, "events": 39, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-23T05:10:23.021788Z", "regions": ["us"], "rows": 335, "sport_key": "americanfootball_ncaaf", "stored": 44}
 {"call_kind": "inplay", "credits": 1, "events": 21, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-23T05:10:23.021788Z", "regions": ["us"], "rows": 204, "sport_key": "basketball_nba", "stored": 169}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-23T12:07:47.372386Z", "observed_utc": "2026-12-23T06:07:47.372386Z", "sport_key": "cricket_international_t20"}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-12-23T12:07:47.372386Z", "observed_utc": "2026-12-23T06:07:47.372386Z", "sport_key": "icehockey_nhl"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-23T12:07:47.372386Z", "observed_utc": "2026-12-23T06:07:47.372386Z", "sport_key": "icehockey_sweden_hockey_league"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-23T12:07:47.372386Z", "observed_utc": "2026-12-23T06:07:47.372386Z", "sport_key": "soccer_england_league2"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-23T12:07:47.372386Z", "observed_utc": "2026-12-23T06:07:47.372386Z", "sport_key": "soccer_germany_bundesliga"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-23T12:07:47.372386Z", "observed_utc": "2026-12-23T06:07:47.372386Z", "sport_key": "soccer_germany_liga3"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-23T12:07:47.372386Z", "observed_utc": "2026-12-23T06:07:47.372386Z", "sport_key": "soccer_netherlands_eredivisie"}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-12-23T12:07:47.372386Z", "observed_utc": "2026-12-23T06:07:47.372386Z", "sport_key": "soccer_spain_segunda_division"}
+{"call_kind": "inplay", "credits": 1, "events": 21, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-23T06:07:47.372386Z", "regions": ["us"], "rows": 206, "sport_key": "basketball_nba", "stored": 171}
+{"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-23T06:07:47.372386Z", "regions": ["us"], "rows": 97, "sport_key": "basketball_ncaab", "stored": 97}
