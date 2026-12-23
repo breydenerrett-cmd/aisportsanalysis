@@ -34633,3 +34633,5 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "cricket_test_match"}
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-23T16:10:14.600695+00:00", "sport_key": "soccer_norway_eliteserien"}
+{"away_score": 34.0, "away_team": "Panathinaikos", "commence_time": "2026-12-23T16:01:00Z", "completed": false, "event_id": "e60a9e243e59673a6ae00d21b177e423", "home_score": 39.0, "home_team": "Dubai Basketball", "kind": "score", "last_update": "2026-12-23T17:10:35Z", "observed_utc": "2026-12-23T17:10:43.272189+00:00", "outcome": "home", "scores": [{"name": "Dubai Basketball", "score": "39"}, {"name": "Panathinaikos", "score": "34"}], "sport_key": "basketball_euroleague"}
+{"credits": 2, "days_from": 3, "events": 10, "kind": "poll", "observed_utc": "2026-12-23T17:10:43.272189+00:00", "sport_key": "basketball_euroleague"}
