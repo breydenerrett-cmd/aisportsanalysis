@@ -65472,3 +65472,14 @@
 {"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T20:52:22.185286Z", "regions": ["us"], "rows": 46, "sport_key": "boxing_boxing", "stored": 14}
 {"call_kind": "inplay", "credits": 1, "events": 34, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T21:30:32.749818Z", "regions": ["us"], "rows": 290, "sport_key": "americanfootball_ncaaf", "stored": 16}
 {"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T21:30:32.749818Z", "regions": ["us"], "rows": 40, "sport_key": "boxing_boxing", "stored": 8}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "americanfootball_ncaaf_fcs"}
+{"events": 8, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "icehockey_liiga"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "icehockey_mestis"}
+{"events": 24, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "soccer_efl_champ"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "soccer_italy_serie_b"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "soccer_spl"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "soccer_uefa_europa_league"}
+{"commence_utc": "2026-12-24T22:15:00Z", "event_id": "b9f92763c9ba2ddd9404c647fb25513c", "kind": "phase", "observed_utc": "2026-12-24T21:52:10.098060Z", "phase": "t30m", "rows": 6, "sport_key": "boxing_boxing"}
+{"call_kind": "pregame", "credits": 1, "events": 9, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T21:52:10.098060Z", "regions": ["us"], "rows": 40, "sport_key": "boxing_boxing", "stored": 8}
