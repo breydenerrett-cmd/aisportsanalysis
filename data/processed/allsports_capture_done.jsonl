@@ -65263,3 +65263,4 @@
 {"call_kind": "inplay", "credits": 1, "events": 36, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T04:18:20.138574Z", "regions": ["us"], "rows": 300, "sport_key": "americanfootball_ncaaf", "stored": 28}
 {"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 4, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T04:37:06.083040Z", "regions": ["us"], "rows": 59, "sport_key": "basketball_nba", "stored": 24}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T04:37:06.083040Z", "regions": ["us"], "rows": 0, "sport_key": "icehockey_pwhl", "stored": 0}
+{"call_kind": "inplay", "credits": 1, "events": 35, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T04:52:17.958209Z", "regions": ["us"], "rows": 295, "sport_key": "americanfootball_ncaaf", "stored": 23}
