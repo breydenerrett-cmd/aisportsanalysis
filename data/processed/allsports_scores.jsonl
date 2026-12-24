@@ -34827,3 +34827,10 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-24T12:34:51.780968+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 11, "kind": "poll", "observed_utc": "2026-12-24T12:34:51.780968+00:00", "sport_key": "icehockey_ahl"}
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-24T12:34:51.780968+00:00", "sport_key": "soccer_norway_eliteserien"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-24T14:44:11.511446+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-24T14:44:11.511446+00:00", "sport_key": "cricket_big_bash"}
+{"away_score": null, "away_team": "Sri Lanka", "commence_time": "2026-12-24T13:26:00Z", "completed": false, "event_id": "25382e26fc54a66b3e71a6079a913381", "home_score": null, "home_team": "India", "kind": "score", "last_update": null, "observed_utc": "2026-12-24T14:44:11.511446+00:00", "outcome": null, "scores": null, "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-24T14:44:11.511446+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 8, "kind": "poll", "observed_utc": "2026-12-24T14:44:11.511446+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 11, "kind": "poll", "observed_utc": "2026-12-24T14:44:11.511446+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-24T14:44:11.511446+00:00", "sport_key": "soccer_norway_eliteserien"}
