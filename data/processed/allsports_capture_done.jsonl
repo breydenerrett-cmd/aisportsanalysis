@@ -65385,3 +65385,7 @@
 {"events": 20, "kind": "peek", "next_check_utc": "2026-12-24T20:29:43.671173Z", "observed_utc": "2026-12-24T14:29:43.671173Z", "sport_key": "soccer_italy_serie_a"}
 {"events": 20, "kind": "peek", "next_check_utc": "2026-12-24T20:29:43.671173Z", "observed_utc": "2026-12-24T14:29:43.671173Z", "sport_key": "soccer_spain_la_liga"}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T14:29:43.671173Z", "regions": ["us"], "rows": 2, "sport_key": "cricket_international_t20", "stored": 2}
+{"commence_utc": "2026-12-24T15:45:00Z", "event_id": "e460f741f31840e1c165fe21271207af", "kind": "phase", "observed_utc": "2026-12-24T15:20:01.520821Z", "phase": "t30m", "rows": 6, "sport_key": "boxing_boxing"}
+{"commence_utc": "2026-12-24T17:00:00Z", "event_id": "0c7a5849bfa03ae08969dbfa2891de78", "kind": "phase", "observed_utc": "2026-12-24T15:20:01.520821Z", "phase": "t2h", "rows": 6, "sport_key": "boxing_boxing"}
+{"call_kind": "pregame", "credits": 1, "events": 15, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T15:20:01.520821Z", "regions": ["us"], "rows": 78, "sport_key": "boxing_boxing", "stored": 46}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T15:20:01.520821Z", "regions": ["us"], "rows": 2, "sport_key": "cricket_international_t20", "stored": 2}
