@@ -65488,3 +65488,4 @@
 {"call_kind": "pregame", "credits": 3, "events": 34, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T22:14:14.641379Z", "regions": ["us"], "rows": 874, "sport_key": "americanfootball_ncaaf", "stored": 47}
 {"commence_utc": "2026-12-25T22:00:00Z", "event_id": "dfd908bad3a3bfcae9e08bf128273b18", "kind": "phase", "observed_utc": "2026-12-24T22:14:14.641379Z", "phase": "t24h", "rows": 36, "sport_key": "basketball_nba"}
 {"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T22:14:14.641379Z", "regions": ["us"], "rows": 173, "sport_key": "basketball_nba", "stored": 173}
+{"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T22:25:41.931447Z", "regions": ["us"], "rows": 38, "sport_key": "boxing_boxing", "stored": 6}
