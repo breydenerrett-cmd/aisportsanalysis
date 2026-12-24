@@ -65303,3 +65303,11 @@
 {"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T07:45:29.907689Z", "regions": ["us"], "rows": 9, "sport_key": "basketball_nbl", "stored": 6}
 {"commence_utc": "2026-12-24T08:15:00Z", "event_id": "c5c58eaf39a73e3700c3803c37278bcf", "kind": "phase", "observed_utc": "2026-12-24T07:45:29.907689Z", "phase": "t30m", "rows": 9, "sport_key": "cricket_big_bash"}
 {"call_kind": "pregame", "credits": 1, "events": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T07:45:29.907689Z", "regions": ["au"], "rows": 30, "sport_key": "cricket_big_bash", "stored": 9}
+{"events": 11, "kind": "peek", "next_check_utc": "2026-12-24T14:23:04.843273Z", "observed_utc": "2026-12-24T08:23:04.843273Z", "sport_key": "icehockey_ahl"}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-24T14:23:04.843273Z", "observed_utc": "2026-12-24T08:23:04.843273Z", "sport_key": "soccer_australia_aleague"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-24T14:23:04.843273Z", "observed_utc": "2026-12-24T08:23:04.843273Z", "sport_key": "soccer_austria_bundesliga"}
+{"events": 21, "kind": "peek", "next_check_utc": "2026-12-24T14:23:04.843273Z", "observed_utc": "2026-12-24T08:23:04.843273Z", "sport_key": "soccer_epl"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-24T14:23:04.843273Z", "observed_utc": "2026-12-24T08:23:04.843273Z", "sport_key": "soccer_italy_serie_a"}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-24T14:23:04.843273Z", "observed_utc": "2026-12-24T08:23:04.843273Z", "sport_key": "soccer_spain_la_liga"}
+{"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T08:23:04.843273Z", "regions": ["us"], "rows": 2, "sport_key": "basketball_nbl", "stored": 1}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T08:23:04.843273Z", "regions": ["au"], "rows": 30, "sport_key": "cricket_big_bash", "stored": 9}
