@@ -65344,3 +65344,4 @@
 {"events": 7, "kind": "peek", "next_check_utc": "2026-12-24T18:16:07.688206Z", "observed_utc": "2026-12-24T12:16:07.688206Z", "sport_key": "icehockey_sweden_allsvenskan"}
 {"events": 24, "kind": "peek", "next_check_utc": "2026-12-24T18:16:07.688206Z", "observed_utc": "2026-12-24T12:16:07.688206Z", "sport_key": "soccer_england_league1"}
 {"events": 4, "kind": "peek", "next_check_utc": "2026-12-24T18:34:49.957983Z", "observed_utc": "2026-12-24T12:34:49.957983Z", "sport_key": "basketball_euroleague"}
+{"events": 5, "kind": "peek", "next_check_utc": "2026-12-24T16:00:00Z", "observed_utc": "2026-12-24T12:54:01.098302Z", "sport_key": "basketball_nba"}
