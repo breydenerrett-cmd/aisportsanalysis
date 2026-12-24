@@ -34819,3 +34819,5 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-24T10:32:50.188291+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 11, "kind": "poll", "observed_utc": "2026-12-24T10:32:50.188291+00:00", "sport_key": "icehockey_ahl"}
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-24T10:32:50.188291+00:00", "sport_key": "soccer_norway_eliteserien"}
+{"away_score": 96.0, "away_team": "Perth Wildcats", "commence_time": "2026-12-24T08:00:00Z", "completed": true, "event_id": "8b5a0f725ec5aba8f3899b14a4b45c54", "home_score": 103.0, "home_team": "Adelaide 36ers", "kind": "score", "last_update": "2026-12-24T11:28:38Z", "observed_utc": "2026-12-24T11:28:54.096445+00:00", "outcome": "home", "scores": [{"name": "Adelaide 36ers", "score": "103"}, {"name": "Perth Wildcats", "score": "96"}], "sport_key": "basketball_nbl"}
+{"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-24T11:28:54.096445+00:00", "sport_key": "basketball_nbl"}
