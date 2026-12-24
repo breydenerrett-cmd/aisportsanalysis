@@ -65429,3 +65429,7 @@
 {"call_kind": "pregame", "credits": 1, "events": 12, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T18:38:17.757567Z", "regions": ["us"], "rows": 61, "sport_key": "boxing_boxing", "stored": 29}
 {"commence_utc": "2026-12-24T19:10:00Z", "event_id": "6914e677c9623de5f645ee3a3f7b13b4", "kind": "phase", "observed_utc": "2026-12-24T18:52:01.962753Z", "phase": "t30m", "rows": 5, "sport_key": "boxing_boxing"}
 {"call_kind": "pregame", "credits": 1, "events": 12, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T18:52:01.962753Z", "regions": ["us"], "rows": 61, "sport_key": "boxing_boxing", "stored": 29}
+{"commence_utc": "2026-12-24T19:30:00Z", "event_id": "1d8ed3ff037e6fa3ff36d672ef0468ee", "kind": "phase", "observed_utc": "2026-12-24T19:11:00.388207Z", "phase": "t30m", "rows": 33, "sport_key": "americanfootball_ncaaf"}
+{"call_kind": "pregame", "credits": 3, "events": 34, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T19:11:00.388207Z", "regions": ["us"], "rows": 887, "sport_key": "americanfootball_ncaaf", "stored": 66}
+{"commence_utc": "2026-12-24T21:00:00Z", "event_id": "8e2c8bc9dbc6a4f3e541613cd8826d09", "kind": "phase", "observed_utc": "2026-12-24T19:11:00.388207Z", "phase": "t2h", "rows": 7, "sport_key": "boxing_boxing"}
+{"call_kind": "pregame", "credits": 1, "events": 12, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T19:11:00.388207Z", "regions": ["us"], "rows": 61, "sport_key": "boxing_boxing", "stored": 29}
