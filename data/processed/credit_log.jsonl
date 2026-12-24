@@ -62389,3 +62389,6 @@
 {"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 74924, "credits_used_last": 0, "utc": "2026-12-24T06:36:56.716602Z"}
 {"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 74924, "credits_used_last": 0, "utc": "2026-12-24T06:36:59.446086Z"}
 {"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 74924, "credits_used_last": 0, "utc": "2026-12-24T06:36:59.857074Z"}
+{"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 74924, "credits_used_last": 0, "utc": "2026-12-24T06:52:19.882451Z"}
+{"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 74924, "credits_used_last": 0, "utc": "2026-12-24T06:52:22.587257Z"}
+{"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 74924, "credits_used_last": 0, "utc": "2026-12-24T06:52:23.361923Z"}
