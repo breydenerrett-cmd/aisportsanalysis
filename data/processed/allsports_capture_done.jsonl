@@ -65330,3 +65330,4 @@
 {"events": 1, "kind": "peek", "next_check_utc": "2026-12-24T15:52:31.590113Z", "observed_utc": "2026-12-24T09:52:31.590113Z", "sport_key": "basketball_ncaab"}
 {"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T09:52:31.590113Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_nbl", "stored": 1}
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T10:13:56.659906Z", "regions": ["au"], "rows": 25, "sport_key": "cricket_big_bash", "stored": 4}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-24T16:32:48.251212Z", "observed_utc": "2026-12-24T10:32:48.251212Z", "sport_key": "soccer_switzerland_superleague"}
