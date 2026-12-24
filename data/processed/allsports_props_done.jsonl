@@ -9568,3 +9568,4 @@
 {"books": 8, "credits": 4, "event_id": "1d8ed3ff037e6fa3ff36d672ef0468ee", "family": "NCAAF", "kind": "call", "markets": ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_anytime_td"], "observed_utc": "2026-12-24T13:44:46.513403Z", "phase": "t6h", "regions": ["us"], "remaining": 74860, "sport_key": "americanfootball_ncaaf", "stored": 253}
 {"events": 32, "kind": "peek", "next_check_utc": "2026-12-24T17:59:28.063549Z", "observed_utc": "2026-12-24T14:59:28.063549Z", "sport_key": "americanfootball_nfl"}
 {"events": 11, "kind": "peek", "next_check_utc": "2026-12-24T18:41:45.869779Z", "observed_utc": "2026-12-24T15:41:45.869779Z", "sport_key": "icehockey_nhl"}
+{"events": 5, "kind": "peek", "next_check_utc": "2026-12-24T19:29:20.707373Z", "observed_utc": "2026-12-24T16:29:20.707373Z", "sport_key": "basketball_nba"}
