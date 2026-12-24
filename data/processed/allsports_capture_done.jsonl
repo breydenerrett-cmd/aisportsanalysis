@@ -65491,3 +65491,4 @@
 {"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T22:25:41.931447Z", "regions": ["us"], "rows": 38, "sport_key": "boxing_boxing", "stored": 6}
 {"events": 6, "kind": "peek", "next_check_utc": "2026-12-25T04:44:45.284662Z", "observed_utc": "2026-12-24T22:44:45.284662Z", "sport_key": "soccer_switzerland_superleague"}
 {"call_kind": "inplay", "credits": 1, "events": 34, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T22:44:45.284662Z", "regions": ["us"], "rows": 292, "sport_key": "americanfootball_ncaaf", "stored": 17}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-25T05:01:43.461764Z", "observed_utc": "2026-12-24T23:01:43.461764Z", "sport_key": "boxing_boxing"}
