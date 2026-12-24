@@ -65351,3 +65351,5 @@
 {"commence_utc": "2026-12-24T19:00:00Z", "event_id": "8e2c8bc9dbc6a4f3e541613cd8826d09", "kind": "phase", "observed_utc": "2026-12-24T13:09:58.269281Z", "phase": "t6h", "rows": 7, "sport_key": "boxing_boxing"}
 {"commence_utc": "2026-12-24T19:00:00Z", "event_id": "6914e677c9623de5f645ee3a3f7b13b4", "kind": "phase", "observed_utc": "2026-12-24T13:09:58.269281Z", "phase": "t6h", "rows": 5, "sport_key": "boxing_boxing"}
 {"call_kind": "pregame", "credits": 1, "events": 15, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T13:09:58.269281Z", "regions": ["us"], "rows": 78, "sport_key": "boxing_boxing", "stored": 46}
+{"commence_utc": "2026-12-24T15:10:00Z", "event_id": "e460f741f31840e1c165fe21271207af", "kind": "phase", "observed_utc": "2026-12-24T13:28:52.413650Z", "phase": "t2h", "rows": 3, "sport_key": "boxing_boxing"}
+{"call_kind": "pregame", "credits": 1, "events": 15, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T13:28:52.413650Z", "regions": ["us"], "rows": 75, "sport_key": "boxing_boxing", "stored": 43}
