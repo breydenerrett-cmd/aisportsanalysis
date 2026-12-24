@@ -65470,3 +65470,5 @@
 {"events": 20, "kind": "peek", "next_check_utc": "2026-12-25T02:32:59.146889Z", "observed_utc": "2026-12-24T20:32:59.146889Z", "sport_key": "soccer_spain_la_liga"}
 {"call_kind": "inplay", "credits": 1, "events": 34, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T20:52:22.185286Z", "regions": ["us"], "rows": 291, "sport_key": "americanfootball_ncaaf", "stored": 17}
 {"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T20:52:22.185286Z", "regions": ["us"], "rows": 46, "sport_key": "boxing_boxing", "stored": 14}
+{"call_kind": "inplay", "credits": 1, "events": 34, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T21:30:32.749818Z", "regions": ["us"], "rows": 290, "sport_key": "americanfootball_ncaaf", "stored": 16}
+{"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T21:30:32.749818Z", "regions": ["us"], "rows": 40, "sport_key": "boxing_boxing", "stored": 8}

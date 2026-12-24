@@ -1300,3 +1300,6 @@
 {"game_id": "2026_16_HOU_PHI", "observed_utc": "2026-12-24T19:25:13.573950Z", "phase": "t6h"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-24T20:03:11.234033Z", "phase": "refresh"}
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-24T20:32:54.335649Z", "phase": "refresh"}
+{"game_id": "2026_16_BUF_DEN", "observed_utc": "2026-12-24T21:30:26.201332Z", "phase": "t24h"}
+{"game_id": "2026_16_TEN_LV", "observed_utc": "2026-12-24T21:30:26.201332Z", "phase": "t72h"}
+{"game_id": "2026_16_SF_KC", "observed_utc": "2026-12-24T21:30:26.201332Z", "phase": "t72h"}
