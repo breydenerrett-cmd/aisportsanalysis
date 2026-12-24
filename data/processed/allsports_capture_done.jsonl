@@ -65315,3 +65315,12 @@
 {"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T08:39:23.467496Z", "regions": ["us"], "rows": 9, "sport_key": "basketball_nbl", "stored": 3}
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T08:59:45.569297Z", "regions": ["au"], "rows": 25, "sport_key": "cricket_big_bash", "stored": 4}
 {"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T09:11:32.992028Z", "regions": ["us"], "rows": 3, "sport_key": "basketball_nbl", "stored": 1}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-24T15:26:04.363688Z", "observed_utc": "2026-12-24T09:26:04.363688Z", "sport_key": "americanfootball_ncaaf_fcs"}
+{"events": 8, "kind": "peek", "next_check_utc": "2026-12-24T15:26:04.363688Z", "observed_utc": "2026-12-24T09:26:04.363688Z", "sport_key": "icehockey_liiga"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-24T15:26:04.363688Z", "observed_utc": "2026-12-24T09:26:04.363688Z", "sport_key": "icehockey_mestis"}
+{"events": 24, "kind": "peek", "next_check_utc": "2026-12-24T15:26:04.363688Z", "observed_utc": "2026-12-24T09:26:04.363688Z", "sport_key": "soccer_efl_champ"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-24T15:26:04.363688Z", "observed_utc": "2026-12-24T09:26:04.363688Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-24T15:26:04.363688Z", "observed_utc": "2026-12-24T09:26:04.363688Z", "sport_key": "soccer_italy_serie_b"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-24T15:26:04.363688Z", "observed_utc": "2026-12-24T09:26:04.363688Z", "sport_key": "soccer_spl"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-24T15:26:04.363688Z", "observed_utc": "2026-12-24T09:26:04.363688Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-24T15:26:04.363688Z", "observed_utc": "2026-12-24T09:26:04.363688Z", "sport_key": "soccer_uefa_europa_league"}
