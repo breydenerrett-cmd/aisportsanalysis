@@ -65497,3 +65497,5 @@
 {"call_kind": "pregame", "credits": 3, "events": 33, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T23:45:51.291101Z", "regions": ["us"], "rows": 860, "sport_key": "americanfootball_ncaaf", "stored": 33}
 {"commence_utc": "2026-12-25T23:30:00Z", "event_id": "19c4de9a2d2b9a310afe2d24abe52423", "kind": "phase", "observed_utc": "2026-12-24T23:45:51.291101Z", "phase": "t24h", "rows": 8, "sport_key": "cricket_test_match"}
 {"call_kind": "pregame", "credits": 1, "events": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T23:45:51.291101Z", "regions": ["au"], "rows": 18, "sport_key": "cricket_test_match", "stored": 16}
+{"events": 3, "kind": "peek", "next_check_utc": "2026-12-25T05:58:04.503233Z", "observed_utc": "2026-12-24T23:58:04.503233Z", "sport_key": "cricket_big_bash"}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-25T05:58:04.503233Z", "observed_utc": "2026-12-24T23:58:04.503233Z", "sport_key": "cricket_international_t20"}
