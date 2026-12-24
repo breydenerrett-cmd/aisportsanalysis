@@ -65483,3 +65483,8 @@
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T03:52:10.098060Z", "observed_utc": "2026-12-24T21:52:10.098060Z", "sport_key": "soccer_uefa_europa_league"}
 {"commence_utc": "2026-12-24T22:15:00Z", "event_id": "b9f92763c9ba2ddd9404c647fb25513c", "kind": "phase", "observed_utc": "2026-12-24T21:52:10.098060Z", "phase": "t30m", "rows": 6, "sport_key": "boxing_boxing"}
 {"call_kind": "pregame", "credits": 1, "events": 9, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T21:52:10.098060Z", "regions": ["us"], "rows": 40, "sport_key": "boxing_boxing", "stored": 8}
+{"events": 5, "kind": "peek", "next_check_utc": "2026-12-25T04:14:14.641379Z", "observed_utc": "2026-12-24T22:14:14.641379Z", "sport_key": "basketball_ncaab"}
+{"commence_utc": "2026-12-25T00:00:00Z", "event_id": "6fd97de30fbff4a569670f4fd117c34f", "kind": "phase", "observed_utc": "2026-12-24T22:14:14.641379Z", "phase": "t2h", "rows": 33, "sport_key": "americanfootball_ncaaf"}
+{"call_kind": "pregame", "credits": 3, "events": 34, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T22:14:14.641379Z", "regions": ["us"], "rows": 874, "sport_key": "americanfootball_ncaaf", "stored": 47}
+{"commence_utc": "2026-12-25T22:00:00Z", "event_id": "dfd908bad3a3bfcae9e08bf128273b18", "kind": "phase", "observed_utc": "2026-12-24T22:14:14.641379Z", "phase": "t24h", "rows": 36, "sport_key": "basketball_nba"}
+{"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T22:14:14.641379Z", "regions": ["us"], "rows": 173, "sport_key": "basketball_nba", "stored": 173}
