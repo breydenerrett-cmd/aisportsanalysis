@@ -65343,3 +65343,4 @@
 {"call_kind": "pregame", "credits": 1, "events": 15, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T12:00:47.630785Z", "regions": ["us"], "rows": 78, "sport_key": "boxing_boxing", "stored": 46}
 {"events": 7, "kind": "peek", "next_check_utc": "2026-12-24T18:16:07.688206Z", "observed_utc": "2026-12-24T12:16:07.688206Z", "sport_key": "icehockey_sweden_allsvenskan"}
 {"events": 24, "kind": "peek", "next_check_utc": "2026-12-24T18:16:07.688206Z", "observed_utc": "2026-12-24T12:16:07.688206Z", "sport_key": "soccer_england_league1"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-24T18:34:49.957983Z", "observed_utc": "2026-12-24T12:34:49.957983Z", "sport_key": "basketball_euroleague"}
