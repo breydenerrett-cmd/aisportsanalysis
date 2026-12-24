@@ -65257,3 +65257,5 @@
 {"events": 4, "kind": "peek", "next_check_utc": "2026-12-24T09:25:22.327830Z", "observed_utc": "2026-12-24T03:25:22.327830Z", "sport_key": "icehockey_mestis"}
 {"events": 1, "kind": "peek", "next_check_utc": "2026-12-24T09:39:40.835481Z", "observed_utc": "2026-12-24T03:39:40.835481Z", "sport_key": "basketball_ncaab"}
 {"call_kind": "inplay", "credits": 1, "events": 36, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T03:39:40.835481Z", "regions": ["us"], "rows": 300, "sport_key": "americanfootball_ncaaf", "stored": 28}
+{"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 4, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T03:52:31.789853Z", "regions": ["us"], "rows": 65, "sport_key": "basketball_nba", "stored": 30}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T03:52:31.789853Z", "regions": ["us"], "rows": 1, "sport_key": "icehockey_pwhl", "stored": 1}
