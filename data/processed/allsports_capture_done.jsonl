@@ -65416,3 +65416,7 @@
 {"call_kind": "pregame", "credits": 3, "events": 34, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T17:30:14.214711Z", "regions": ["us"], "rows": 882, "sport_key": "americanfootball_ncaaf", "stored": 64}
 {"commence_utc": "2026-12-25T17:00:00Z", "event_id": "a6555e8b7252dfb32f1817fc8c59ad83", "kind": "phase", "observed_utc": "2026-12-24T17:30:14.214711Z", "phase": "t24h", "rows": 35, "sport_key": "basketball_nba"}
 {"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T17:30:14.214711Z", "regions": ["us"], "rows": 164, "sport_key": "basketball_nba", "stored": 164}
+{"events": 2, "kind": "peek", "next_check_utc": "2026-12-24T23:49:06.431950Z", "observed_utc": "2026-12-24T17:49:06.431950Z", "sport_key": "cricket_big_bash"}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-24T23:49:06.431950Z", "observed_utc": "2026-12-24T17:49:06.431950Z", "sport_key": "cricket_international_t20"}
+{"commence_utc": "2026-12-24T19:45:00Z", "event_id": "ed773ca48cdaf5eb9fbc569c4e2ed647", "kind": "phase", "observed_utc": "2026-12-24T17:49:06.431950Z", "phase": "t2h", "rows": 6, "sport_key": "boxing_boxing"}
+{"call_kind": "pregame", "credits": 1, "events": 13, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T17:49:06.431950Z", "regions": ["us"], "rows": 66, "sport_key": "boxing_boxing", "stored": 34}
