@@ -65254,3 +65254,4 @@
 {"call_kind": "pregame", "credits": 3, "events": 16, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-24T03:14:12.505839Z", "regions": ["us"], "rows": 363, "sport_key": "basketball_nba", "stored": 235}
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T03:14:12.505839Z", "regions": ["us"], "rows": 4, "sport_key": "basketball_ncaab", "stored": 4}
 {"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T03:14:12.505839Z", "regions": ["us"], "rows": 5, "sport_key": "icehockey_pwhl", "stored": 5}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-24T09:25:22.327830Z", "observed_utc": "2026-12-24T03:25:22.327830Z", "sport_key": "icehockey_mestis"}
