@@ -34912,3 +34912,9 @@
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-25T16:00:44.972191+00:00", "sport_key": "icehockey_pwhl"}
 {"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-25T16:00:44.972191+00:00", "sport_key": "cricket_big_bash"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-25T16:00:44.972191+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-25T18:09:48.530122+00:00", "sport_key": "boxing_boxing"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-25T18:09:48.530122+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-25T18:09:48.530122+00:00", "sport_key": "cricket_big_bash"}
+{"away_score": 47.0, "away_team": "San Antonio Spurs", "commence_time": "2026-12-25T17:11:00Z", "completed": false, "event_id": "a6555e8b7252dfb32f1817fc8c59ad83", "home_score": 35.0, "home_team": "New York Knicks", "kind": "score", "last_update": "2026-12-25T18:09:34Z", "observed_utc": "2026-12-25T18:09:48.530122+00:00", "outcome": "away", "scores": [{"name": "New York Knicks", "score": "35"}, {"name": "San Antonio Spurs", "score": "47"}], "sport_key": "basketball_nba"}
+{"credits": 2, "days_from": 3, "events": 23, "kind": "poll", "observed_utc": "2026-12-25T18:09:48.530122+00:00", "sport_key": "basketball_nba"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-25T18:09:48.530122+00:00", "sport_key": "cricket_international_t20"}
