@@ -65715,3 +65715,11 @@
 {"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-25T16:00:41.548445Z", "regions": ["us"], "rows": 176, "sport_key": "basketball_nba", "stored": 176}
 {"commence_utc": "2026-12-26T16:15:00Z", "event_id": "31bb32c2a600456b95235768d44f8abf", "kind": "phase", "observed_utc": "2026-12-25T16:24:09.140764Z", "phase": "t24h", "rows": 15, "sport_key": "soccer_italy_serie_b"}
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-25T16:24:09.140764Z", "regions": ["us"], "rows": 128, "sport_key": "soccer_italy_serie_b", "stored": 15}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-25T22:38:28.912277Z", "observed_utc": "2026-12-25T16:38:28.912277Z", "sport_key": "americanfootball_ncaaf_fcs"}
+{"events": 5, "kind": "peek", "next_check_utc": "2026-12-25T22:38:28.912277Z", "observed_utc": "2026-12-25T16:38:28.912277Z", "sport_key": "basketball_ncaab"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-25T22:38:28.912277Z", "observed_utc": "2026-12-25T16:38:28.912277Z", "sport_key": "icehockey_mestis"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T22:38:28.912277Z", "observed_utc": "2026-12-25T16:38:28.912277Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T22:38:28.912277Z", "observed_utc": "2026-12-25T16:38:28.912277Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T22:38:28.912277Z", "observed_utc": "2026-12-25T16:38:28.912277Z", "sport_key": "soccer_uefa_europa_league"}
+{"commence_utc": "2026-12-25T17:00:00Z", "event_id": "a6555e8b7252dfb32f1817fc8c59ad83", "kind": "phase", "observed_utc": "2026-12-25T16:38:28.912277Z", "phase": "t30m", "rows": 36, "sport_key": "basketball_nba"}
+{"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-25T16:38:28.912277Z", "regions": ["us"], "rows": 176, "sport_key": "basketball_nba", "stored": 176}
