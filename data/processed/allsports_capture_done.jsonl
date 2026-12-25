@@ -65806,3 +65806,7 @@
 {"call_kind": "pregame", "credits": 3, "events": 11, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-25T23:03:54.039505Z", "regions": ["us"], "rows": 396, "sport_key": "icehockey_nhl", "stored": 396}
 {"commence_utc": "2026-12-26T01:10:00Z", "event_id": "2b7218aa25cf98318a40e6f2469a5c5d", "kind": "phase", "observed_utc": "2026-12-25T23:17:11.048775Z", "phase": "t2h", "rows": 36, "sport_key": "basketball_nba"}
 {"call_kind": "pregame", "credits": 3, "events": 3, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-25T23:17:11.048775Z", "regions": ["us"], "rows": 96, "sport_key": "basketball_nba", "stored": 96}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-26T05:48:27.407907Z", "observed_utc": "2026-12-25T23:48:27.407907Z", "sport_key": "boxing_boxing"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-26T05:48:27.407907Z", "observed_utc": "2026-12-25T23:48:27.407907Z", "sport_key": "soccer_switzerland_superleague"}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-25T23:48:27.407907Z", "regions": ["us"], "rows": 32, "sport_key": "basketball_nba", "stored": 32}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-25T23:48:27.407907Z", "regions": ["au"], "rows": 15, "sport_key": "cricket_test_match", "stored": 13}
