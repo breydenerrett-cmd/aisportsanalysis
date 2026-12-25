@@ -65750,3 +65750,5 @@
 {"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-25T19:14:29.192635Z", "regions": ["us"], "rows": 167, "sport_key": "basketball_nba", "stored": 167}
 {"commence_utc": "2026-12-26T19:00:00Z", "event_id": "59f9bd5bf7d7825ad41dc7ac9d7a331d", "kind": "phase", "observed_utc": "2026-12-25T19:14:29.192635Z", "phase": "t24h", "rows": 33, "sport_key": "americanfootball_ncaaf"}
 {"call_kind": "pregame", "credits": 3, "events": 32, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-25T19:14:29.192635Z", "regions": ["us"], "rows": 830, "sport_key": "americanfootball_ncaaf", "stored": 165}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-26T01:33:36.738935Z", "observed_utc": "2026-12-25T19:33:36.738935Z", "sport_key": "basketball_euroleague"}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-26T01:33:36.738935Z", "observed_utc": "2026-12-25T19:33:36.738935Z", "sport_key": "icehockey_sweden_allsvenskan"}
