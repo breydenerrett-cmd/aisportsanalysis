@@ -37,17 +37,17 @@
    "sha256": "f9d7f7ec8aa1bf8e6c6f556c4a324c4546537888cfff4654f15de97323098267"
   }
  },
- "generated_utc": "2026-12-24T17:09:30Z",
+ "generated_utc": "2026-12-25T17:20:05Z",
  "last_run": {
   "bouts": 0,
   "events": 0,
   "fight_stats": 0,
   "fighters": 0,
-  "finished_utc": "2026-12-24T17:09:30Z",
+  "finished_utc": "2026-12-25T17:20:05Z",
   "kind": "update",
   "odds": 0,
   "profiles": 0,
-  "started_utc": "2026-12-24T17:08:57Z",
+  "started_utc": "2026-12-25T17:19:32Z",
   "stopped": null
  },
  "last_run_errors": 0
