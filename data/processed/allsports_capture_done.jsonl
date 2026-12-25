@@ -65536,3 +65536,4 @@
 {"events": 20, "kind": "peek", "next_check_utc": "2026-12-25T08:43:30.562745Z", "observed_utc": "2026-12-25T02:43:30.562745Z", "sport_key": "soccer_spain_la_liga"}
 {"commence_utc": "2026-12-25T08:36:00Z", "event_id": "fefd8263b9839beb77bcb70bc6b628aa", "kind": "phase", "observed_utc": "2026-12-25T02:43:30.562745Z", "phase": "t6h", "rows": 3, "sport_key": "basketball_nbl"}
 {"call_kind": "pregame", "credits": 3, "events": 3, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-25T02:43:30.562745Z", "regions": ["us"], "rows": 9, "sport_key": "basketball_nbl", "stored": 6}
+{"call_kind": "inplay", "credits": 1, "events": 33, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-25T03:02:23.967254Z", "regions": ["us"], "rows": 279, "sport_key": "americanfootball_ncaaf", "stored": 3}
