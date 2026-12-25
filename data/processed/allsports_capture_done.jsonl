@@ -65552,3 +65552,4 @@
 {"events": 5, "kind": "peek", "next_check_utc": "2026-12-25T10:23:28.345043Z", "observed_utc": "2026-12-25T04:23:28.345043Z", "sport_key": "basketball_ncaab"}
 {"events": 6, "kind": "peek", "next_check_utc": "2026-12-25T11:00:43.152427Z", "observed_utc": "2026-12-25T05:00:43.152427Z", "sport_key": "soccer_switzerland_superleague"}
 {"events": 7, "kind": "peek", "next_check_utc": "2026-12-25T11:20:07.523840Z", "observed_utc": "2026-12-25T05:20:07.523840Z", "sport_key": "boxing_boxing"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-25T11:48:04.705415Z", "observed_utc": "2026-12-25T05:48:04.705415Z", "sport_key": "soccer_turkey_super_league"}
