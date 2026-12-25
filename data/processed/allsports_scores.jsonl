@@ -34898,3 +34898,6 @@
 {"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-25T09:40:19.504921+00:00", "sport_key": "boxing_boxing"}
 {"away_score": 56.0, "away_team": "Illawarra Hawks", "commence_time": "2026-12-25T08:30:00Z", "completed": false, "event_id": "fefd8263b9839beb77bcb70bc6b628aa", "home_score": 58.0, "home_team": "Sydney Kings", "kind": "score", "last_update": "2026-12-25T09:40:07Z", "observed_utc": "2026-12-25T09:40:19.504921+00:00", "outcome": "home", "scores": [{"name": "Sydney Kings", "score": "58"}, {"name": "Illawarra Hawks", "score": "56"}], "sport_key": "basketball_nbl"}
 {"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-25T09:40:19.504921+00:00", "sport_key": "basketball_nbl"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-25T11:33:40.173346+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-25T11:33:40.173346+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-25T11:33:40.173346+00:00", "sport_key": "cricket_international_t20"}
