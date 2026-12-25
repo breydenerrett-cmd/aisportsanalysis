@@ -9592,3 +9592,4 @@
 {"commence_utc": "2026-12-25T01:15:00Z", "event_id": "3f226ec5402c6ec4d84a59be80c2fa67", "kind": "phase", "observed_utc": "2026-12-25T00:51:34.669652Z", "phase": "t30m", "rows": 810, "sport_key": "americanfootball_nfl", "status": "done"}
 {"books": 9, "credits": 6, "event_id": "3f226ec5402c6ec4d84a59be80c2fa67", "family": "NFL", "kind": "call", "markets": ["player_pass_yds", "player_pass_tds", "player_rush_yds", "player_receptions", "player_reception_yds", "player_anytime_td"], "observed_utc": "2026-12-25T00:51:34.669652Z", "phase": "t30m", "regions": ["us"], "remaining": 74689, "sport_key": "americanfootball_nfl", "stored": 810}
 {"events": 11, "kind": "peek", "next_check_utc": "2026-12-25T04:10:39.737849Z", "observed_utc": "2026-12-25T01:10:39.737849Z", "sport_key": "icehockey_nhl"}
+{"events": 32, "kind": "peek", "next_check_utc": "2026-12-25T04:25:02.797408Z", "observed_utc": "2026-12-25T01:25:02.797408Z", "sport_key": "americanfootball_nfl"}
