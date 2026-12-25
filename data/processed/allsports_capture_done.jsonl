@@ -65540,3 +65540,12 @@
 {"events": 32, "kind": "peek", "next_check_utc": "2026-12-25T09:51:21.208734Z", "observed_utc": "2026-12-25T03:51:21.208734Z", "sport_key": "americanfootball_ncaaf"}
 {"commence_utc": "2026-12-26T03:30:00Z", "event_id": "85a2379bc49135f2759709e55af0c4c6", "kind": "phase", "observed_utc": "2026-12-25T03:51:21.208734Z", "phase": "t24h", "rows": 36, "sport_key": "basketball_nba"}
 {"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-25T03:51:21.208734Z", "regions": ["us"], "rows": 175, "sport_key": "basketball_nba", "stored": 175}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-25T10:11:21.631446Z", "observed_utc": "2026-12-25T04:11:21.631446Z", "sport_key": "americanfootball_ncaaf_fcs"}
+{"events": 8, "kind": "peek", "next_check_utc": "2026-12-25T10:11:21.631446Z", "observed_utc": "2026-12-25T04:11:21.631446Z", "sport_key": "icehockey_liiga"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-25T10:11:21.631446Z", "observed_utc": "2026-12-25T04:11:21.631446Z", "sport_key": "icehockey_mestis"}
+{"events": 24, "kind": "peek", "next_check_utc": "2026-12-25T10:11:21.631446Z", "observed_utc": "2026-12-25T04:11:21.631446Z", "sport_key": "soccer_efl_champ"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T10:11:21.631446Z", "observed_utc": "2026-12-25T04:11:21.631446Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-25T10:11:21.631446Z", "observed_utc": "2026-12-25T04:11:21.631446Z", "sport_key": "soccer_italy_serie_b"}
+{"events": 12, "kind": "peek", "next_check_utc": "2026-12-25T10:11:21.631446Z", "observed_utc": "2026-12-25T04:11:21.631446Z", "sport_key": "soccer_spl"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T10:11:21.631446Z", "observed_utc": "2026-12-25T04:11:21.631446Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-25T10:11:21.631446Z", "observed_utc": "2026-12-25T04:11:21.631446Z", "sport_key": "soccer_uefa_europa_league"}

@@ -34882,3 +34882,6 @@
 {"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-25T03:02:26.254648+00:00", "sport_key": "boxing_boxing"}
 {"away_score": 25.0, "away_team": "San Diego State Aztecs", "commence_time": "2026-12-25T00:02:33Z", "completed": false, "event_id": "6fd97de30fbff4a569670f4fd117c34f", "home_score": 40.0, "home_team": "UNLV Rebels", "kind": "score", "last_update": "2026-12-25T03:02:14Z", "observed_utc": "2026-12-25T03:02:26.254648+00:00", "outcome": "home", "scores": [{"name": "UNLV Rebels", "score": "40"}, {"name": "San Diego State Aztecs", "score": "25"}], "sport_key": "americanfootball_ncaaf"}
 {"credits": 2, "days_from": 3, "events": 41, "kind": "poll", "observed_utc": "2026-12-25T03:02:26.254648+00:00", "sport_key": "americanfootball_ncaaf"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-25T04:11:24.085353+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-25T04:11:24.085353+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-25T04:11:24.085353+00:00", "sport_key": "cricket_international_t20"}
