@@ -65594,3 +65594,4 @@
 {"call_kind": "pregame", "credits": 3, "events": 3, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-25T08:50:29.444937Z", "regions": ["us"], "rows": 6, "sport_key": "basketball_nbl", "stored": 3}
 {"commence_utc": "2026-12-26T08:40:00Z", "event_id": "00a26024510b60969c1f884fe304715a", "kind": "phase", "observed_utc": "2026-12-25T08:50:29.444937Z", "phase": "t24h", "rows": 12, "sport_key": "soccer_australia_aleague"}
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-25T08:50:29.444937Z", "regions": ["us"], "rows": 64, "sport_key": "soccer_australia_aleague", "stored": 12}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-25T09:25:43.003836Z", "regions": ["us"], "rows": 2, "sport_key": "basketball_nbl", "stored": 1}
