@@ -65499,3 +65499,4 @@
 {"call_kind": "pregame", "credits": 1, "events": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-24T23:45:51.291101Z", "regions": ["au"], "rows": 18, "sport_key": "cricket_test_match", "stored": 16}
 {"events": 3, "kind": "peek", "next_check_utc": "2026-12-25T05:58:04.503233Z", "observed_utc": "2026-12-24T23:58:04.503233Z", "sport_key": "cricket_big_bash"}
 {"events": 1, "kind": "peek", "next_check_utc": "2026-12-25T05:58:04.503233Z", "observed_utc": "2026-12-24T23:58:04.503233Z", "sport_key": "cricket_international_t20"}
+{"call_kind": "inplay", "credits": 1, "events": 33, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-25T00:16:47.476898Z", "regions": ["us"], "rows": 285, "sport_key": "americanfootball_ncaaf", "stored": 10}
