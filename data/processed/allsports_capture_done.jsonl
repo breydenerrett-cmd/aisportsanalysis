@@ -65744,3 +65744,4 @@
 {"events": 1, "kind": "peek", "next_check_utc": "2026-12-26T00:09:45.073026Z", "observed_utc": "2026-12-25T18:09:45.073026Z", "sport_key": "cricket_international_t20"}
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-26T00:09:45.073026Z", "observed_utc": "2026-12-25T18:09:45.073026Z", "sport_key": "soccer_turkey_super_league"}
 {"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-25T18:09:45.073026Z", "regions": ["us"], "rows": 53, "sport_key": "basketball_nba", "stored": 53}
+{"call_kind": "inplay", "credits": 1, "events": 5, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-25T18:43:57.312197Z", "regions": ["us"], "rows": 53, "sport_key": "basketball_nba", "stored": 53}
