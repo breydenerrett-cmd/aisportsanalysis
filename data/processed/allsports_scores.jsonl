@@ -34978,3 +34978,7 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-26T06:58:02.352226+00:00", "sport_key": "cricket_international_t20"}
 {"away_score": null, "away_team": "New Zealand", "commence_time": "2026-12-26T23:30:00Z", "completed": false, "event_id": "b7e64f4cc243fa91d9e8aca44e53c0fc", "home_score": null, "home_team": "Australia", "kind": "score", "last_update": null, "observed_utc": "2026-12-26T07:13:54.010433+00:00", "outcome": null, "scores": null, "sport_key": "cricket_test_match"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-26T07:13:54.010433+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-26T09:01:45.309716+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-26T09:01:45.309716+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-26T09:01:45.309716+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-26T09:01:45.309716+00:00", "sport_key": "cricket_international_t20"}
