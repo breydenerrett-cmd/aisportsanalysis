@@ -35283,3 +35283,4 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-26T22:24:33.859809+00:00", "sport_key": "cricket_international_t20"}
 {"away_score": 2.0, "away_team": "Manchester City", "commence_time": "2026-12-26T20:00:00Z", "completed": true, "event_id": "ea74062cacb8d0c5b9267b578f2c63db", "home_score": 1.0, "home_team": "Newcastle United", "kind": "score", "last_update": "2026-12-26T22:24:35Z", "observed_utc": "2026-12-26T22:24:33.859809+00:00", "outcome": "away", "scores": [{"name": "Newcastle United", "score": "1"}, {"name": "Manchester City", "score": "2"}], "sport_key": "soccer_epl"}
 {"credits": 2, "days_from": 3, "events": 21, "kind": "poll", "observed_utc": "2026-12-26T22:24:33.859809+00:00", "sport_key": "soccer_epl"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-26T22:58:54.830887+00:00", "sport_key": "icehockey_liiga"}
