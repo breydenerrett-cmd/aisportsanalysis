@@ -65930,3 +65930,8 @@
 {"commence_utc": "2026-12-27T07:00:00Z", "event_id": "d6960161dbdfe13d4b295d973309d569", "kind": "phase", "observed_utc": "2026-12-26T07:13:50.169333Z", "phase": "t24h", "rows": 12, "sport_key": "soccer_australia_aleague"}
 {"call_kind": "pregame", "credits": 2, "events": 12, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-26T07:13:50.169333Z", "regions": ["us"], "rows": 71, "sport_key": "soccer_australia_aleague", "stored": 36}
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T07:13:50.169333Z", "regions": ["au"], "rows": 30, "sport_key": "cricket_big_bash", "stored": 27}
+{"events": 10, "kind": "peek", "next_check_utc": "2026-12-26T13:44:45.382765Z", "observed_utc": "2026-12-26T07:44:45.382765Z", "sport_key": "basketball_euroleague"}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-26T13:00:00Z", "observed_utc": "2026-12-26T07:44:45.382765Z", "sport_key": "icehockey_sweden_allsvenskan"}
+{"commence_utc": "2026-12-26T08:00:00Z", "event_id": "f54dbbb5487b8c0fba72a8f79b17e0b5", "kind": "phase", "observed_utc": "2026-12-26T07:44:45.382765Z", "phase": "t30m", "rows": 8, "sport_key": "cricket_test_match"}
+{"call_kind": "pregame", "credits": 1, "events": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T07:44:45.382765Z", "regions": ["au"], "rows": 18, "sport_key": "cricket_test_match", "stored": 16}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T07:44:45.382765Z", "regions": ["au"], "rows": 25, "sport_key": "cricket_big_bash", "stored": 22}
