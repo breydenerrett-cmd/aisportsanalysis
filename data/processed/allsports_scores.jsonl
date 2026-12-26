@@ -34970,3 +34970,9 @@
 {"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-26T04:56:34.905879+00:00", "sport_key": "icehockey_pwhl"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-26T04:56:34.905879+00:00", "sport_key": "cricket_international_t20"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-26T05:08:00.564199+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-26T06:58:02.352226+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-26T06:58:02.352226+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-26T06:58:02.352226+00:00", "sport_key": "icehockey_pwhl"}
+{"away_score": 116.0, "away_team": "Denver Nuggets", "commence_time": "2026-12-26T03:44:00Z", "completed": true, "event_id": "85a2379bc49135f2759709e55af0c4c6", "home_score": 108.0, "home_team": "Golden State Warriors", "kind": "score", "last_update": "2026-12-26T06:57:59Z", "observed_utc": "2026-12-26T06:58:02.352226+00:00", "outcome": "away", "scores": [{"name": "Golden State Warriors", "score": "108"}, {"name": "Denver Nuggets", "score": "116"}], "sport_key": "basketball_nba"}
+{"credits": 2, "days_from": 3, "events": 28, "kind": "poll", "observed_utc": "2026-12-26T06:58:02.352226+00:00", "sport_key": "basketball_nba"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-26T06:58:02.352226+00:00", "sport_key": "cricket_international_t20"}
