@@ -65890,3 +65890,4 @@
 {"call_kind": "pregame", "credits": 3, "events": 9, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-26T04:18:06.497326Z", "regions": ["us"], "rows": 278, "sport_key": "basketball_nba", "stored": 278}
 {"commence_utc": "2026-12-27T04:06:00Z", "event_id": "93f2bdac0ce64661e8cdecf0cd2c23ee", "kind": "phase", "observed_utc": "2026-12-26T04:18:06.497326Z", "phase": "t24h", "rows": 0, "sport_key": "basketball_nbl"}
 {"call_kind": "pregame", "credits": 3, "events": 4, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-26T04:18:06.497326Z", "regions": ["us"], "rows": 6, "sport_key": "basketball_nbl", "stored": 6}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T04:41:07.147256Z", "regions": ["au"], "rows": 15, "sport_key": "cricket_test_match", "stored": 13}
