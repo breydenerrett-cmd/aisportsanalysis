@@ -1338,3 +1338,4 @@
 {"game_id": "_gameday_refresh", "observed_utc": "2026-12-26T00:18:23.153421Z", "phase": "refresh"}
 {"game_id": "2026_16_LA_SEA", "observed_utc": "2026-12-26T00:49:26.849951Z", "phase": "t30m"}
 {"game_id": "2026_16_WAS_MIN", "observed_utc": "2026-12-26T01:08:43.591816Z", "phase": "t24h"}
+{"game_id": "2026_16_NYG_DET", "observed_utc": "2026-12-26T01:21:11.031680Z", "phase": "t72h"}
