@@ -65902,3 +65902,6 @@
 {"call_kind": "pregame", "credits": 1, "events": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T05:07:57.591402Z", "regions": ["au"], "rows": 28, "sport_key": "cricket_big_bash", "stored": 26}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T05:20:37.110735Z", "regions": ["au"], "rows": 15, "sport_key": "cricket_test_match", "stored": 13}
 {"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T05:35:59.865935Z", "regions": ["us"], "rows": 90, "sport_key": "basketball_nba", "stored": 90}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-26T11:55:14.597477Z", "observed_utc": "2026-12-26T05:55:14.597477Z", "sport_key": "boxing_boxing"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-26T11:55:14.597477Z", "observed_utc": "2026-12-26T05:55:14.597477Z", "sport_key": "soccer_switzerland_superleague"}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T05:55:14.597477Z", "regions": ["au"], "rows": 15, "sport_key": "cricket_test_match", "stored": 13}
