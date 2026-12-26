@@ -65898,3 +65898,5 @@
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-26T10:56:27.795940Z", "observed_utc": "2026-12-26T04:56:27.795940Z", "sport_key": "soccer_uefa_champs_league"}
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-26T10:56:27.795940Z", "observed_utc": "2026-12-26T04:56:27.795940Z", "sport_key": "soccer_uefa_europa_league"}
 {"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T04:56:27.795940Z", "regions": ["us"], "rows": 90, "sport_key": "basketball_nba", "stored": 90}
+{"commence_utc": "2026-12-26T07:05:00Z", "event_id": "7afee894b819a011c6282f27875fedba", "kind": "phase", "observed_utc": "2026-12-26T05:07:57.591402Z", "phase": "t2h", "rows": 9, "sport_key": "cricket_big_bash"}
+{"call_kind": "pregame", "credits": 1, "events": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T05:07:57.591402Z", "regions": ["au"], "rows": 28, "sport_key": "cricket_big_bash", "stored": 26}
