@@ -63095,3 +63095,13 @@
 {"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 74252, "credits_used_last": 0, "utc": "2026-12-26T00:17:21.822098Z"}
 {"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 74252, "credits_used_last": 0, "utc": "2026-12-26T00:17:22.195823Z"}
 {"budget_band": "live_capture", "caller": "nfl_capture.run", "credits_remaining": 74249, "credits_used_last": 0, "utc": "2026-12-26T00:18:24.793869Z"}
+{"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 74249, "credits_used_last": 0, "utc": "2026-12-26T00:28:57.462641Z"}
+{"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 74249, "credits_used_last": 0, "utc": "2026-12-26T00:28:59.295292Z"}
+{"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 74249, "credits_used_last": 0, "utc": "2026-12-26T00:28:59.554099Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 74248, "credits_used_last": 1, "utc": "2026-12-26T00:29:53.813195Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 74247, "credits_used_last": 1, "utc": "2026-12-26T00:29:53.813195Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 74245, "credits_used_last": 2, "utc": "2026-12-26T00:29:56.843254Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 74243, "credits_used_last": 2, "utc": "2026-12-26T00:29:56.843254Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 74241, "credits_used_last": 2, "utc": "2026-12-26T00:29:56.843254Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 74239, "credits_used_last": 2, "utc": "2026-12-26T00:29:56.843254Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 74237, "credits_used_last": 2, "utc": "2026-12-26T00:29:56.843254Z"}
