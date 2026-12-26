@@ -66048,3 +66048,4 @@
 {"commence_utc": "2026-12-26T16:15:00Z", "event_id": "31bb32c2a600456b95235768d44f8abf", "kind": "phase", "observed_utc": "2026-12-26T10:34:00.031539Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_italy_serie_b"}
 {"call_kind": "pregame", "credits": 2, "events": 10, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-26T10:34:00.031539Z", "regions": ["us"], "rows": 148, "sport_key": "soccer_italy_serie_b", "stored": 148}
 {"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T10:34:00.031539Z", "regions": ["au"], "rows": 24, "sport_key": "cricket_big_bash", "stored": 21}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T10:52:10.685466Z", "regions": ["au"], "rows": 15, "sport_key": "cricket_test_match", "stored": 13}
