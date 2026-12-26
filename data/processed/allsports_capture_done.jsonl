@@ -65820,3 +65820,5 @@
 {"commence_utc": "2026-12-27T00:00:16Z", "event_id": "3436e3952fc86e0e3bfd992bf2ff26fa", "kind": "phase", "observed_utc": "2026-12-26T00:03:52.016470Z", "phase": "t24h", "rows": 6, "sport_key": "icehockey_pwhl"}
 {"commence_utc": "2026-12-27T00:00:52Z", "event_id": "56faeff12adcc847967b7772b862e01e", "kind": "phase", "observed_utc": "2026-12-26T00:03:52.016470Z", "phase": "t24h", "rows": 6, "sport_key": "icehockey_pwhl"}
 {"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-26T00:03:52.016470Z", "regions": ["us"], "rows": 25, "sport_key": "icehockey_pwhl", "stored": 19}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-26T06:18:27.222918Z", "observed_utc": "2026-12-26T00:18:27.222918Z", "sport_key": "cricket_international_t20"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-26T06:18:27.222918Z", "observed_utc": "2026-12-26T00:18:27.222918Z", "sport_key": "soccer_turkey_super_league"}
