@@ -65869,3 +65869,4 @@
 {"commence_utc": "2026-12-26T08:40:00Z", "event_id": "00a26024510b60969c1f884fe304715a", "kind": "phase", "observed_utc": "2026-12-26T02:42:09.026250Z", "phase": "t6h", "rows": 12, "sport_key": "soccer_australia_aleague"}
 {"call_kind": "pregame", "credits": 2, "events": 11, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-26T02:42:09.026250Z", "regions": ["us"], "rows": 70, "sport_key": "soccer_australia_aleague", "stored": 36}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T02:42:09.026250Z", "regions": ["au"], "rows": 15, "sport_key": "cricket_test_match", "stored": 13}
+{"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T02:58:52.175006Z", "regions": ["us"], "rows": 93, "sport_key": "basketball_nba", "stored": 93}
