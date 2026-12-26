@@ -66272,3 +66272,5 @@
 {"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 8, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T16:35:16.211104Z", "regions": ["us"], "rows": 15, "sport_key": "icehockey_liiga", "stored": 15}
 {"call_kind": "inplay", "credits": 1, "events": 16, "events_live": 4, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T16:35:16.211104Z", "regions": ["us"], "rows": 74, "sport_key": "soccer_spl", "stored": 38}
 {"call_kind": "inplay", "credits": 1, "events": 8, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T16:35:16.211104Z", "regions": ["us"], "rows": 52, "sport_key": "soccer_belgium_first_div", "stored": 52}
+{"commence_utc": "2026-12-26T17:15:00Z", "event_id": "7293a091d976ef1067669bffde13cd7a", "kind": "phase", "observed_utc": "2026-12-26T16:53:19.734716Z", "phase": "t30m", "rows": 12, "sport_key": "soccer_belgium_first_div"}
+{"call_kind": "pregame", "credits": 2, "events": 8, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-26T16:53:19.734716Z", "regions": ["us"], "rows": 87, "sport_key": "soccer_belgium_first_div", "stored": 87}
