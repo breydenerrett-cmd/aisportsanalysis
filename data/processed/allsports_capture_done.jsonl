@@ -66161,3 +66161,4 @@
 {"commence_utc": "2026-12-26T19:00:25Z", "event_id": "bbc58053df51b0d1a2c78f1cf243600d", "kind": "phase", "observed_utc": "2026-12-26T13:09:26.595942Z", "phase": "t6h", "rows": 10, "sport_key": "icehockey_pwhl"}
 {"call_kind": "pregame", "credits": 3, "events": 5, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-26T13:09:26.595942Z", "regions": ["us"], "rows": 44, "sport_key": "icehockey_pwhl", "stored": 44}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T13:09:26.595942Z", "regions": ["au"], "rows": 15, "sport_key": "cricket_test_match", "stored": 13}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T13:24:07.550304Z", "regions": ["au"], "rows": 23, "sport_key": "cricket_big_bash", "stored": 13}

@@ -35008,3 +35008,7 @@
 {"credits": 2, "days_from": 3, "events": 6, "kind": "poll", "observed_utc": "2026-12-26T11:46:34.791930+00:00", "sport_key": "basketball_nbl"}
 {"away_score": 2.0, "away_team": "Newcastle Jets FC", "commence_time": "2026-12-26T08:40:00Z", "completed": true, "event_id": "00a26024510b60969c1f884fe304715a", "home_score": 4.0, "home_team": "Western Sydney Wanderers", "kind": "score", "last_update": "2026-12-26T12:01:54Z", "observed_utc": "2026-12-26T12:02:07.095511+00:00", "outcome": "home", "scores": [{"name": "Western Sydney Wanderers", "score": "4"}, {"name": "Newcastle Jets FC", "score": "2"}], "sport_key": "soccer_australia_aleague"}
 {"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-26T12:02:07.095511+00:00", "sport_key": "soccer_australia_aleague"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-26T13:24:11.643285+00:00", "sport_key": "boxing_boxing"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-26T13:24:11.643285+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 2, "days_from": 3, "events": 5, "kind": "poll", "observed_utc": "2026-12-26T13:24:11.643285+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-26T13:24:11.643285+00:00", "sport_key": "cricket_international_t20"}
