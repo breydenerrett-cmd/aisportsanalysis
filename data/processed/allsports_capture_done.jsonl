@@ -66097,3 +66097,4 @@
 {"call_kind": "inplay", "credits": 1, "events": 36, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T12:38:06.311714Z", "regions": ["us"], "rows": 154, "sport_key": "soccer_efl_champ", "stored": 106}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T12:38:06.311714Z", "regions": ["au"], "rows": 15, "sport_key": "cricket_test_match", "stored": 13}
 {"call_kind": "inplay", "credits": 1, "events": 21, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T12:38:06.311714Z", "regions": ["us"], "rows": 212, "sport_key": "soccer_epl", "stored": 109}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T12:52:55.211523Z", "regions": ["au"], "rows": 23, "sport_key": "cricket_big_bash", "stored": 13}
