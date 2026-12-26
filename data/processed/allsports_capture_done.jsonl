@@ -65880,3 +65880,4 @@
 {"commence_utc": "2026-12-27T03:00:00Z", "event_id": "cc30631327306a79d55eefb6e8533254", "kind": "phase", "observed_utc": "2026-12-26T03:10:24.896583Z", "phase": "t24h", "rows": 36, "sport_key": "icehockey_nhl"}
 {"commence_utc": "2026-12-27T03:00:00Z", "event_id": "5f1cdbe314b89155d9de7d41a4d30e41", "kind": "phase", "observed_utc": "2026-12-26T03:10:24.896583Z", "phase": "t24h", "rows": 36, "sport_key": "icehockey_nhl"}
 {"call_kind": "pregame", "credits": 3, "events": 11, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-26T03:10:24.896583Z", "regions": ["us"], "rows": 396, "sport_key": "icehockey_nhl", "stored": 396}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-26T03:25:53.486844Z", "regions": ["au"], "rows": 15, "sport_key": "cricket_test_match", "stored": 13}

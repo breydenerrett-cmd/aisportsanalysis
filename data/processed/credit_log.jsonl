@@ -63163,3 +63163,7 @@
 {"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 74165, "credits_used_last": 3, "utc": "2026-12-26T03:10:24.896583Z"}
 {"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 74162, "credits_used_last": 3, "utc": "2026-12-26T03:10:24.896583Z"}
 {"budget_band": "allsports_props", "caller": "allsports_props.t30m", "credits_remaining": 74157, "credits_used_last": 5, "utc": "2026-12-26T03:10:30.126044Z"}
+{"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 74157, "credits_used_last": 0, "utc": "2026-12-26T03:24:34.895985Z"}
+{"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 74157, "credits_used_last": 0, "utc": "2026-12-26T03:24:37.267696Z"}
+{"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 74157, "credits_used_last": 0, "utc": "2026-12-26T03:24:37.615887Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 74156, "credits_used_last": 1, "utc": "2026-12-26T03:25:53.486844Z"}
