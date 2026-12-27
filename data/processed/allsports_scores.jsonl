@@ -35427,3 +35427,6 @@
 {"credits": 2, "days_from": 3, "events": 4, "kind": "poll", "observed_utc": "2026-12-27T13:25:42.898575+00:00", "sport_key": "cricket_big_bash"}
 {"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-27T13:25:42.898575+00:00", "sport_key": "icehockey_pwhl"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-27T13:25:42.898575+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-27T13:47:36.726859+00:00", "sport_key": "icehockey_liiga"}
+{"away_score": 1.0, "away_team": "Sint Truiden", "commence_time": "2026-12-27T12:31:00Z", "completed": false, "event_id": "006f403d9c9e9fa3b26adeff75ad3051", "home_score": 2.0, "home_team": "Anderlecht", "kind": "score", "last_update": "2026-12-27T13:47:26Z", "observed_utc": "2026-12-27T13:47:36.726859+00:00", "outcome": "home", "scores": [{"name": "Anderlecht", "score": "2"}, {"name": "Sint Truiden", "score": "1"}], "sport_key": "soccer_belgium_first_div"}
+{"credits": 2, "days_from": 3, "events": 9, "kind": "poll", "observed_utc": "2026-12-27T13:47:36.726859+00:00", "sport_key": "soccer_belgium_first_div"}
