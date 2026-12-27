@@ -66992,3 +66992,10 @@
 {"commence_utc": "2026-12-27T22:10:00Z", "event_id": "355849e1e3a022cc75735a884a18499e", "kind": "phase", "observed_utc": "2026-12-27T18:32:25.510286Z", "phase": "lock180", "rows": 36, "sport_key": "icehockey_nhl"}
 {"call_kind": "pregame", "credits": 3, "events": 14, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-27T18:32:25.510286Z", "regions": ["us"], "rows": 392, "sport_key": "icehockey_nhl", "stored": 392}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-27T18:32:25.510286Z", "regions": ["us"], "rows": 6, "sport_key": "soccer_belgium_first_div", "stored": 6}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-28T00:51:49.351371Z", "observed_utc": "2026-12-27T18:51:49.351371Z", "sport_key": "boxing_boxing"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-28T00:51:49.351371Z", "observed_utc": "2026-12-27T18:51:49.351371Z", "sport_key": "soccer_switzerland_superleague"}
+{"commence_utc": "2026-12-27T20:40:00Z", "event_id": "1d08c42d1c7e9e05aa7999caa59e843d", "kind": "phase", "observed_utc": "2026-12-27T18:51:49.351371Z", "phase": "t2h", "rows": 36, "sport_key": "basketball_nba"}
+{"call_kind": "pregame", "credits": 3, "events": 12, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-27T18:51:49.351371Z", "regions": ["us"], "rows": 429, "sport_key": "basketball_nba", "stored": 429}
+{"commence_utc": "2026-12-28T18:45:00Z", "event_id": "c8d41176481689263151f32863984f04", "kind": "phase", "observed_utc": "2026-12-27T18:51:49.351371Z", "phase": "t24h", "rows": 15, "sport_key": "soccer_portugal_primeira_liga"}
+{"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-27T18:51:49.351371Z", "regions": ["us"], "rows": 99, "sport_key": "soccer_portugal_primeira_liga", "stored": 45}
+{"call_kind": "inplay", "credits": 1, "events": 1, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-27T18:51:49.351371Z", "regions": ["us"], "rows": 5, "sport_key": "soccer_italy_serie_b", "stored": 5}
