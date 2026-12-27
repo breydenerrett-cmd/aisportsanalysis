@@ -35316,3 +35316,4 @@
 {"away_score": null, "away_team": "Toronto Sceptres", "commence_time": "2026-12-27T00:05:52Z", "completed": false, "event_id": "56faeff12adcc847967b7772b862e01e", "home_score": null, "home_team": "Hamilton Havoc", "kind": "score", "last_update": null, "observed_utc": "2026-12-27T00:29:03.783565+00:00", "outcome": null, "scores": null, "sport_key": "icehockey_pwhl"}
 {"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-27T00:29:03.783565+00:00", "sport_key": "icehockey_pwhl"}
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-27T00:29:03.783565+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-27T01:01:12.002255+00:00", "sport_key": "icehockey_liiga"}
