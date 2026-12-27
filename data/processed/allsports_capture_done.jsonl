@@ -66789,3 +66789,9 @@
 {"commence_utc": "2026-12-27T14:00:00Z", "event_id": "ef2a18ca2b80e773c4191b515527af5e", "kind": "phase", "observed_utc": "2026-12-27T12:17:13.972640Z", "phase": "t2h", "rows": 15, "sport_key": "soccer_italy_serie_b"}
 {"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-27T12:17:13.972640Z", "regions": ["us"], "rows": 125, "sport_key": "soccer_italy_serie_b", "stored": 125}
 {"call_kind": "inplay", "credits": 1, "events": 13, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-27T12:17:13.972640Z", "regions": ["us"], "rows": 72, "sport_key": "soccer_spl", "stored": 5}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-27T18:38:00.633303Z", "observed_utc": "2026-12-27T12:38:00.633303Z", "sport_key": "boxing_boxing"}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-27T14:30:00Z", "observed_utc": "2026-12-27T12:38:00.633303Z", "sport_key": "icehockey_liiga"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-27T18:38:00.633303Z", "observed_utc": "2026-12-27T12:38:00.633303Z", "sport_key": "soccer_switzerland_superleague"}
+{"commence_utc": "2026-12-27T18:30:00Z", "event_id": "d82b64ce7620886067e5225b534eaf21", "kind": "phase", "observed_utc": "2026-12-27T12:38:00.633303Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_italy_serie_b"}
+{"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-27T12:38:00.633303Z", "regions": ["us"], "rows": 125, "sport_key": "soccer_italy_serie_b", "stored": 125}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-27T12:38:00.633303Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
