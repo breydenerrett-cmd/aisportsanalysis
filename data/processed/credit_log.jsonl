@@ -63946,3 +63946,13 @@
 {"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 72957, "credits_used_last": 0, "utc": "2026-12-27T06:43:23.172636Z"}
 {"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 72957, "credits_used_last": 0, "utc": "2026-12-27T06:43:23.550855Z"}
 {"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 72955, "credits_used_last": 2, "utc": "2026-12-27T06:44:24.807599Z"}
+{"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 72955, "credits_used_last": 0, "utc": "2026-12-27T06:58:30.986555Z"}
+{"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 72955, "credits_used_last": 0, "utc": "2026-12-27T06:58:33.293555Z"}
+{"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 72955, "credits_used_last": 0, "utc": "2026-12-27T06:58:33.562982Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 72954, "credits_used_last": 1, "utc": "2026-12-27T06:59:48.059489Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_capture.inplay", "credits_remaining": 72953, "credits_used_last": 1, "utc": "2026-12-27T06:59:48.059489Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 72951, "credits_used_last": 2, "utc": "2026-12-27T06:59:51.414705Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 72949, "credits_used_last": 2, "utc": "2026-12-27T06:59:51.414705Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 72947, "credits_used_last": 2, "utc": "2026-12-27T06:59:51.414705Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 72945, "credits_used_last": 2, "utc": "2026-12-27T06:59:51.414705Z"}
+{"budget_band": "allsports_capture", "caller": "allsports_scores.poll", "credits_remaining": 72943, "credits_used_last": 2, "utc": "2026-12-27T06:59:51.414705Z"}
