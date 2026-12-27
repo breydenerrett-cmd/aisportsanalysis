@@ -66737,3 +66737,5 @@
 {"events": 6, "kind": "peek", "next_check_utc": "2026-12-27T15:45:13.495809Z", "observed_utc": "2026-12-27T09:45:13.495809Z", "sport_key": "soccer_austria_bundesliga"}
 {"events": 20, "kind": "peek", "next_check_utc": "2026-12-27T15:45:13.495809Z", "observed_utc": "2026-12-27T09:45:13.495809Z", "sport_key": "soccer_italy_serie_a"}
 {"events": 20, "kind": "peek", "next_check_utc": "2026-12-27T15:45:13.495809Z", "observed_utc": "2026-12-27T09:45:13.495809Z", "sport_key": "soccer_spain_la_liga"}
+{"commence_utc": "2026-12-27T12:00:00Z", "event_id": "ad4f1f78f5241039e680fcc2104ac48d", "kind": "phase", "observed_utc": "2026-12-27T10:00:04.885135Z", "phase": "t2h", "rows": 15, "sport_key": "soccer_spl"}
+{"call_kind": "pregame", "credits": 2, "events": 13, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-27T10:00:04.885135Z", "regions": ["us"], "rows": 129, "sport_key": "soccer_spl", "stored": 15}
