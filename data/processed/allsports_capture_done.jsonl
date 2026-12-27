@@ -66739,3 +66739,9 @@
 {"events": 20, "kind": "peek", "next_check_utc": "2026-12-27T15:45:13.495809Z", "observed_utc": "2026-12-27T09:45:13.495809Z", "sport_key": "soccer_spain_la_liga"}
 {"commence_utc": "2026-12-27T12:00:00Z", "event_id": "ad4f1f78f5241039e680fcc2104ac48d", "kind": "phase", "observed_utc": "2026-12-27T10:00:04.885135Z", "phase": "t2h", "rows": 15, "sport_key": "soccer_spl"}
 {"call_kind": "pregame", "credits": 2, "events": 13, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-27T10:00:04.885135Z", "regions": ["us"], "rows": 129, "sport_key": "soccer_spl", "stored": 15}
+{"events": 27, "kind": "peek", "next_check_utc": "2026-12-27T16:19:31.907545Z", "observed_utc": "2026-12-27T10:19:31.907545Z", "sport_key": "americanfootball_ncaaf"}
+{"commence_utc": "2026-12-27T16:15:00Z", "event_id": "72759da6fb4e8aabb71b26a68f4a6dfb", "kind": "phase", "observed_utc": "2026-12-27T10:19:31.907545Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_italy_serie_b"}
+{"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-27T10:19:31.907545Z", "regions": ["us"], "rows": 133, "sport_key": "soccer_italy_serie_b", "stored": 133}
+{"call_kind": "inplay", "credits": 1, "events": 3, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-27T10:19:31.907545Z", "regions": ["au"], "rows": 25, "sport_key": "cricket_big_bash", "stored": 13}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-27T10:19:31.907545Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
+{"call_kind": "inplay", "credits": 1, "events": 10, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-27T10:19:31.907545Z", "regions": ["us"], "rows": 34, "sport_key": "soccer_australia_aleague", "stored": 11}
