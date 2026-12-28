@@ -15464,3 +15464,6 @@ end-to-end confirmation (above).
 - 2026-12-28T00:57Z afternoon_slate: engine slate --date 2026-12-27 exit=2
 - 2026-12-28T00:57Z afternoon_slate: card publish --date 2026-12-27 exit=0
 - 2026-12-28T00:57Z afternoon_slate: engine slip --date 2026-12-27
+- 2026-12-28T01:25Z afternoon_slate: engine slate --date 2026-12-27 exit=2
+- 2026-12-28T01:25Z afternoon_slate: card publish --date 2026-12-27 exit=0
+- 2026-12-28T01:25Z afternoon_slate: engine slip --date 2026-12-27
