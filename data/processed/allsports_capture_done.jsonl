@@ -67273,3 +67273,4 @@
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-28T12:27:16.079127Z", "observed_utc": "2026-12-28T06:27:16.079127Z", "sport_key": "soccer_uefa_europa_league"}
 {"commence_utc": "2026-12-28T08:15:00Z", "event_id": "56f616891933aac76c53f6c15976949e", "kind": "phase", "observed_utc": "2026-12-28T06:27:16.079127Z", "phase": "t2h", "rows": 9, "sport_key": "cricket_big_bash"}
 {"call_kind": "pregame", "credits": 1, "events": 4, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T06:27:16.079127Z", "regions": ["au"], "rows": 38, "sport_key": "cricket_big_bash", "stored": 18}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T06:42:11.946999Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_test_match", "stored": 11}
