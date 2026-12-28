@@ -35665,3 +35665,9 @@
 {"away_score": 1.0, "away_team": "Macarthur FC", "commence_time": "2026-12-28T08:00:00Z", "completed": true, "event_id": "0cf89bc44a5e92c98b186ef3bac0ef10", "home_score": 1.0, "home_team": "Sydney FC", "kind": "score", "last_update": "2026-12-28T11:14:10Z", "observed_utc": "2026-12-28T11:14:13.529272+00:00", "outcome": "draw", "scores": [{"name": "Sydney FC", "score": "1"}, {"name": "Macarthur FC", "score": "1"}], "sport_key": "soccer_australia_aleague"}
 {"credits": 2, "days_from": 3, "events": 12, "kind": "poll", "observed_utc": "2026-12-28T11:14:13.529272+00:00", "sport_key": "soccer_australia_aleague"}
 {"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-28T11:34:23.978296+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-28T13:45:40.546192+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-28T13:45:40.546192+00:00", "sport_key": "icehockey_liiga"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-28T13:45:40.546192+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-28T13:45:40.546192+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-28T13:45:40.546192+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-28T13:45:40.546192+00:00", "sport_key": "cricket_international_t20"}
