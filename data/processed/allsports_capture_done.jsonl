@@ -67369,3 +67369,4 @@
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T13:45:36.247383Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
 {"events": 7, "kind": "peek", "next_check_utc": "2026-12-28T17:00:00Z", "observed_utc": "2026-12-28T14:06:20.285891Z", "sport_key": "icehockey_sweden_allsvenskan"}
 {"events": 5, "kind": "peek", "next_check_utc": "2026-12-28T20:06:20.285891Z", "observed_utc": "2026-12-28T14:06:20.285891Z", "sport_key": "soccer_belgium_first_div"}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T14:23:49.215348Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
