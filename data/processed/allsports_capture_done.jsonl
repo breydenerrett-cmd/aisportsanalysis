@@ -67280,3 +67280,7 @@
 {"events": 9, "kind": "peek", "next_check_utc": "2026-12-28T13:13:57.746519Z", "observed_utc": "2026-12-28T07:13:57.746519Z", "sport_key": "soccer_turkey_super_league"}
 {"commence_utc": "2026-12-28T23:30:00Z", "event_id": "04624b4b7332f83d6f50973139ff45a2", "kind": "phase", "observed_utc": "2026-12-28T07:13:57.746519Z", "phase": "t24h", "rows": 7, "sport_key": "cricket_test_match"}
 {"call_kind": "pregame", "credits": 1, "events": 3, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T07:13:57.746519Z", "regions": ["au"], "rows": 21, "sport_key": "cricket_test_match", "stored": 18}
+{"commence_utc": "2026-12-28T08:00:00Z", "event_id": "b4e9dfb5b0fe61e5f7ac4d6d941473d9", "kind": "phase", "observed_utc": "2026-12-28T07:44:30.813335Z", "phase": "t30m", "rows": 7, "sport_key": "cricket_test_match"}
+{"call_kind": "pregame", "credits": 1, "events": 2, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T07:44:30.813335Z", "regions": ["au"], "rows": 16, "sport_key": "cricket_test_match", "stored": 14}
+{"commence_utc": "2026-12-28T08:00:00Z", "event_id": "0cf89bc44a5e92c98b186ef3bac0ef10", "kind": "phase", "observed_utc": "2026-12-28T07:44:30.813335Z", "phase": "t30m", "rows": 12, "sport_key": "soccer_australia_aleague"}
+{"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-28T07:44:30.813335Z", "regions": ["us"], "rows": 60, "sport_key": "soccer_australia_aleague", "stored": 24}
