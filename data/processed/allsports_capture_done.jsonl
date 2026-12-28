@@ -67346,3 +67346,10 @@
 {"commence_utc": "2026-12-28T18:00:00Z", "event_id": "85f79b3f855635cf843b25a46139b0d8", "kind": "phase", "observed_utc": "2026-12-28T12:01:33.090098Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_portugal_primeira_liga"}
 {"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-28T12:01:33.090098Z", "regions": ["us"], "rows": 110, "sport_key": "soccer_portugal_primeira_liga", "stored": 75}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T12:22:46.282229Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
+{"events": 1, "kind": "peek", "next_check_utc": "2026-12-28T18:38:36.550152Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "americanfootball_ncaaf_fcs"}
+{"events": 4, "kind": "peek", "next_check_utc": "2026-12-28T15:30:00Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "icehockey_mestis"}
+{"events": 24, "kind": "peek", "next_check_utc": "2026-12-28T17:00:00Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "soccer_efl_champ"}
+{"events": 24, "kind": "peek", "next_check_utc": "2026-12-28T18:38:36.550152Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "soccer_england_league1"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-28T18:38:36.550152Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "soccer_france_ligue_one"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-28T18:38:36.550152Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "soccer_uefa_champs_league"}
+{"events": 18, "kind": "peek", "next_check_utc": "2026-12-28T18:38:36.550152Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "soccer_uefa_europa_league"}
