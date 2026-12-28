@@ -1,10 +1,10 @@
 # LineHound survival dashboard
 
-Generated 2026-12-16 21:40Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-28 01:11Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
-| Days until 2026-10-31 | **-46** |
+| Days until 2026-10-31 | **-58** |
 | Current monthly burn (known + estimated infrastructure) | $78.00 |
 | Current monthly burn incl. Claude at the planning assumption | $278.00 (unknown: Claude subscription that operates the business, BALLDONTLIE) |
 | Identified monthly savings (not yet realised) | $29.00: The Odds API (100K tier): $29.00 (downgrade to the $30 20K tier; NOT confirmed, owner decision) |
@@ -151,9 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-16 (1:30 pm PT run): no brief today; MLB offseason, no NFL game Wednesday. Next: Thu 12-17 TNF if in window, Sat 12-19 CHI at BUF and SEA at PHI.
-- Sample brief serves graded PIT at JAX 12-14 in production.
-- CI green (9:16 am PT 12-16 push). deploy-prod green (last three, newest 1:11 pm PT).
-- Production: /health 200; memory peak 711 MB of 850, now 462. One unexplained restart at 1:33 pm PT. Daily-loop still red (MLB offseason freshness check).
+- 2026-12-27 (1:30 pm PT run, started 5:07 pm PT): no brief; MLB offseason, Sunday NFL slate final, JAX at DAL kicked inside 45 minutes. No briefs published 12-15 through 12-27.
+- Sample brief serves graded PIT at JAX 12-14 in production (newest graded brief).
+- CI green (last run 12-16; no code pushed since). deploy-prod green (last two finished).
+- Production: /health 200; memory peak 745 MB of 850, now 693. One unexplained restart at 4:39 pm PT (58 total). Daily-loop red (MLB offseason freshness check).
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
