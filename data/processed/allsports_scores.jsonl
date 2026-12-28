@@ -35589,3 +35589,4 @@
 {"away_score": null, "away_team": "Portland Trail Blazers", "commence_time": "2026-12-28T00:11:00Z", "completed": false, "event_id": "c15b99332759d26013dbcfb249f371cb", "home_score": null, "home_team": "Detroit Pistons", "kind": "score", "last_update": "2026-12-28T00:09:12Z", "observed_utc": "2026-12-28T00:09:29.461876+00:00", "outcome": null, "scores": null, "sport_key": "basketball_nba"}
 {"credits": 2, "days_from": 3, "events": 25, "kind": "poll", "observed_utc": "2026-12-28T00:09:29.461876+00:00", "sport_key": "basketball_nba"}
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-28T00:09:29.461876+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-28T00:45:14.804569+00:00", "sport_key": "icehockey_liiga"}
