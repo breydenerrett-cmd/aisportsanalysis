@@ -67345,3 +67345,4 @@
 {"call_kind": "pregame", "credits": 3, "events": 6, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-28T12:01:33.090098Z", "regions": ["us"], "rows": 18, "sport_key": "icehockey_sweden_hockey_league", "stored": 18}
 {"commence_utc": "2026-12-28T18:00:00Z", "event_id": "85f79b3f855635cf843b25a46139b0d8", "kind": "phase", "observed_utc": "2026-12-28T12:01:33.090098Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_portugal_primeira_liga"}
 {"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-28T12:01:33.090098Z", "regions": ["us"], "rows": 110, "sport_key": "soccer_portugal_primeira_liga", "stored": 75}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T12:22:46.282229Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
