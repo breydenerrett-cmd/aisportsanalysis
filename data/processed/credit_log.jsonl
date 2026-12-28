@@ -64624,3 +64624,6 @@
 {"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 71735, "credits_used_last": 0, "utc": "2026-12-28T07:59:05.685895Z"}
 {"budget_band": "live_capture", "caller": "mma_capture.run", "credits_remaining": 71734, "credits_used_last": 0, "utc": "2026-12-28T08:00:20.068402Z"}
 {"budget_band": "allsports_capture", "caller": "allsports_capture.pregame", "credits_remaining": 71733, "credits_used_last": 1, "utc": "2026-12-28T08:00:21.411266Z"}
+{"budget_band": "live_capture", "caller": "dense.run", "credits_remaining": 71733, "credits_used_last": 0, "utc": "2026-12-28T08:11:57.314881Z"}
+{"budget_band": "live_capture", "caller": "prop_prices.run", "credits_remaining": 71733, "credits_used_last": 0, "utc": "2026-12-28T08:11:59.634762Z"}
+{"budget_band": "live_capture", "caller": "batter_props.run", "credits_remaining": 71733, "credits_used_last": 0, "utc": "2026-12-28T08:11:59.988519Z"}
