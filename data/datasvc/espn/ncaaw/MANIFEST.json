@@ -14,10 +14,10 @@
    "sha256": "2cda4d2cc1055b8d82bcc940221995477c7669eaf5ddb78853f9585074beee67"
   },
   "standings_2027.jsonl": {
-   "bytes": 3336043,
-   "newest": "2026-12-28T08:48:27Z",
-   "records": 5675,
-   "sha256": "a39eb444a3cb33a711848adce3d1e9309bac9397622609ea3ff25d5226a408f1"
+   "bytes": 3336621,
+   "newest": "2026-12-28T12:02:20Z",
+   "records": 5676,
+   "sha256": "05414d509c0b0a760d808e97d957a4c5c21abbe38dbf94eca3b0ad7b7f6234ea"
   },
   "team_games_2027.jsonl": {
    "bytes": 4668544,
@@ -32,8 +32,8 @@
    "sha256": "9fc64db3b51ad8a0892d5ac1c32dbe1289d9c88cf9e49a3ee1c5508b79f9f5e8"
   }
  },
- "generated_utc": "2026-12-28T08:48:27Z",
+ "generated_utc": "2026-12-28T12:02:20Z",
  "league": "ncaaw",
- "refreshed_utc": "2026-12-28T08:48:27Z",
+ "refreshed_utc": "2026-12-28T12:02:20Z",
  "title": "NCAA women's basketball (D1)"
 }
