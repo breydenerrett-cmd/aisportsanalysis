@@ -1,6 +1,6 @@
 # LineHound survival dashboard
 
-Generated 2026-12-28 01:11Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
+Generated 2026-12-28 16:54Z by `scripts/survival_dashboard.py`. Edit `config/business.json` and log outreach with `scripts/outreach_batch.py`, not this file.
 
 | | |
 |---|---|
@@ -151,9 +151,9 @@ Contribution per paying subscriber: $18.97 a month ($19.99 less Stripe's fees). 
 
 ## Today's execution
 
-- 2026-12-27 (1:30 pm PT run, started 5:07 pm PT): no brief; MLB offseason, Sunday NFL slate final, JAX at DAL kicked inside 45 minutes. No briefs published 12-15 through 12-27.
-- Sample brief serves graded PIT at JAX 12-14 in production (newest graded brief).
-- CI green (last run 12-16; no code pushed since). deploy-prod green (last two finished).
-- Production: /health 200; memory peak 745 MB of 850, now 693. One unexplained restart at 4:39 pm PT (58 total). Daily-loop red (MLB offseason freshness check).
+- 2026-12-28 (8:40 am PT run): no brief; MLB offseason, NYG at DET kicks 5:15 pm PT (outside the 4-hour window at run time).
+- Production returned 503 on /health, / and /sample/brief from about 8:42 am PT; still down at 8:53 am PT. Last deploy finished green at 8:23 am PT.
+- CI green (52200877211, 12-28). deploy-prod green (last three). Daily-loop red (MLB offseason freshness check).
+- Grading 12-27: MLB and NFL 0 published, 0 graded. Sample brief config still points at PIT at JAX 12-14.
 - Sends 0, replies 0, testers 0, paid 0. Nothing in the outreach queue has a sent_at.
 
