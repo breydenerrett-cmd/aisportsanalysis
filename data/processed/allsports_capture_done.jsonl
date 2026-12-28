@@ -67334,3 +67334,5 @@
 {"call_kind": "pregame", "credits": 3, "events": 7, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-28T10:58:14.178534Z", "regions": ["us"], "rows": 42, "sport_key": "icehockey_liiga", "stored": 42}
 {"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T10:58:14.178534Z", "regions": ["au"], "rows": 33, "sport_key": "cricket_big_bash", "stored": 13}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T10:58:14.178534Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
+{"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T11:34:19.753004Z", "regions": ["au"], "rows": 33, "sport_key": "cricket_big_bash", "stored": 13}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T11:34:19.753004Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
