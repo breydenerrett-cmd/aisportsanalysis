@@ -35671,3 +35671,10 @@
 {"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-28T13:45:40.546192+00:00", "sport_key": "icehockey_pwhl"}
 {"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-28T13:45:40.546192+00:00", "sport_key": "cricket_big_bash"}
 {"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-28T13:45:40.546192+00:00", "sport_key": "cricket_international_t20"}
+{"credits": 2, "days_from": 3, "events": 13, "kind": "poll", "observed_utc": "2026-12-28T16:12:25.111036+00:00", "sport_key": "icehockey_ahl"}
+{"credits": 2, "days_from": 3, "events": 7, "kind": "poll", "observed_utc": "2026-12-28T16:12:25.111036+00:00", "sport_key": "icehockey_liiga"}
+{"away_score": null, "away_team": "England", "commence_time": "2026-12-29T08:00:00Z", "completed": false, "event_id": "b86c5cb57eebafea86276aa9b3760a78", "home_score": null, "home_team": "South Africa", "kind": "score", "last_update": null, "observed_utc": "2026-12-28T16:12:25.111036+00:00", "outcome": null, "scores": null, "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 2, "kind": "poll", "observed_utc": "2026-12-28T16:12:25.111036+00:00", "sport_key": "cricket_test_match"}
+{"credits": 2, "days_from": 3, "events": 1, "kind": "poll", "observed_utc": "2026-12-28T16:12:25.111036+00:00", "sport_key": "icehockey_pwhl"}
+{"credits": 2, "days_from": 3, "events": 3, "kind": "poll", "observed_utc": "2026-12-28T16:12:25.111036+00:00", "sport_key": "cricket_big_bash"}
+{"credits": 0, "days_from": 3, "events": 0, "kind": "poll", "observed_utc": "2026-12-28T16:12:25.111036+00:00", "sport_key": "cricket_international_t20"}
