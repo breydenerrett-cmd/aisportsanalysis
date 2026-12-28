@@ -1,0 +1,85 @@
+# LineHound shutdown (Brey asked 2026-12-28: "shut down all line hound services").
+# workflow_dispatch only. mode=backup copies each Fly app's data volume
+# (sqlite copied with VACUUM INTO while running), encrypts it to the backup
+# public key in .github/linehound-backup/, and pushes the encrypted files to
+# branch backup/linehound-shutdown-2026-12-28. mode=stop scales both apps to
+# zero machines. Volumes, images, config and secrets are kept, so the apps
+# can be revived with `fly scale count 1` or a redeploy.
+name: linehound-shutdown
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "backup or stop"
+        required: true
+        default: backup
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: superfly/flyctl-actions/setup-flyctl@master
+      - name: Backup
+        if: inputs.mode == 'backup'
+        env:
+          STAGING_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+          PROD_TOKEN: ${{ secrets.FLY_PROD_API_TOKEN || secrets.FLY_ORG_TOKEN || secrets.FLY_API_TOKEN }}
+        run: |
+          set -uo pipefail
+          gpg --batch --import .github/linehound-backup/backup-public-key.asc
+          FPR=7808875047ABDC3606446C728BC4D9384CC18712
+          mkdir -p out
+          PY='import sqlite3,tarfile,os
+          src="/app/data/app"
+          if os.path.exists(src+"/app.db"):
+              sqlite3.connect(src+"/app.db").execute("VACUUM INTO ?",("/tmp/app.db",))
+          with tarfile.open("/tmp/appdata.tgz","w:gz") as t:
+              for n in os.listdir(src):
+                  if n.startswith("app.db"): continue
+                  t.add(os.path.join(src,n),arcname="app/"+n)
+              if os.path.exists("/tmp/app.db"): t.add("/tmp/app.db",arcname="app/app.db")
+          print("ok",os.path.getsize("/tmp/appdata.tgz"))'
+          for pair in "linehound-prod:PROD_TOKEN" "linehound-staging:STAGING_TOKEN"; do
+            APP=${pair%%:*}; VAR=${pair#*:}; export FLY_API_TOKEN="${!VAR}"
+            [ -n "$FLY_API_TOKEN" ] || { echo "$APP: no token"; continue; }
+            echo "===== $APP"
+            { echo "# $APP"; flyctl status -a $APP; flyctl machines list -a $APP; flyctl volumes list -a $APP; echo "secret names:"; flyctl secrets list -a $APP --json | jq -r '.[] | (.Name // .name)'; } > out/$APP-status.txt 2>&1
+            cat out/$APP-status.txt
+            for m in $(flyctl machines list -a $APP --json | jq -r '.[].id'); do flyctl machine start $m -a $APP || true; done
+            sleep 20
+            B64=$(printf '%s' "$PY" | base64 -w0)
+            flyctl ssh console -a $APP -C "python3 -c \"import base64;exec(base64.b64decode('$B64'))\"" || { echo "$APP: backup command failed"; continue; }
+            rm -f /tmp/appdata.tgz
+            flyctl ssh sftp get /tmp/appdata.tgz /tmp/appdata.tgz -a $APP || { echo "$APP: download failed"; continue; }
+            ls -l /tmp/appdata.tgz; tar tzvf /tmp/appdata.tgz | tee out/$APP-contents.txt
+            sha256sum /tmp/appdata.tgz | tee out/$APP-sha256.txt
+            gpg --batch --trust-model always -r $FPR -o out/$APP-appdata.tgz.gpg --encrypt /tmp/appdata.tgz
+            flyctl ssh console -a $APP -C "rm -f /tmp/app.db /tmp/appdata.tgz" || true
+          done
+          ls -l out
+          git config user.name linehound-shutdown-bot
+          git config user.email linehound-shutdown-bot@users.noreply.github.com
+          git checkout --orphan backup/linehound-shutdown-2026-12-28
+          git rm -rq --cached . && git clean -fdq -e out
+          mv out/* . && rmdir out
+          git add -A . && git commit -qm "LineHound data backup before shutdown (encrypted)" && git push -f origin HEAD
+      - name: Stop
+        if: inputs.mode == 'stop'
+        env:
+          STAGING_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+          PROD_TOKEN: ${{ secrets.FLY_PROD_API_TOKEN || secrets.FLY_ORG_TOKEN || secrets.FLY_API_TOKEN }}
+        run: |
+          set -uo pipefail
+          for pair in "linehound-prod:PROD_TOKEN" "linehound-staging:STAGING_TOKEN"; do
+            APP=${pair%%:*}; VAR=${pair#*:}; export FLY_API_TOKEN="${!VAR}"
+            echo "===== $APP"
+            flyctl scale count 0 -a $APP --yes
+            flyctl machines list -a $APP
+            flyctl volumes list -a $APP
+          done
