@@ -67193,3 +67193,10 @@
 {"commence_utc": "2026-12-29T00:30:00Z", "event_id": "8bd1b32adc46d36cd86f9811570feed0", "kind": "phase", "observed_utc": "2026-12-28T00:45:10.804652Z", "phase": "t24h", "rows": 19, "sport_key": "basketball_ncaab"}
 {"call_kind": "pregame", "credits": 3, "events": 16, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-28T00:45:10.804652Z", "regions": ["us"], "rows": 326, "sport_key": "basketball_ncaab", "stored": 266}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T00:45:10.804652Z", "regions": ["au"], "rows": 13, "sport_key": "cricket_test_match", "stored": 11}
+{"events": 7, "kind": "peek", "next_check_utc": "2026-12-28T07:09:46.689729Z", "observed_utc": "2026-12-28T01:09:46.689729Z", "sport_key": "boxing_boxing"}
+{"events": 6, "kind": "peek", "next_check_utc": "2026-12-28T07:09:46.689729Z", "observed_utc": "2026-12-28T01:09:46.689729Z", "sport_key": "soccer_switzerland_superleague"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-28T07:09:46.689729Z", "observed_utc": "2026-12-28T01:09:46.689729Z", "sport_key": "soccer_turkey_super_league"}
+{"commence_utc": "2026-12-29T01:00:00Z", "event_id": "5842eba937740ae02ed257b67881dc26", "kind": "phase", "observed_utc": "2026-12-28T01:09:46.689729Z", "phase": "t24h", "rows": 31, "sport_key": "basketball_ncaab"}
+{"commence_utc": "2026-12-29T01:00:00Z", "event_id": "7fefbb55e86ca0d1c686e91830da7017", "kind": "phase", "observed_utc": "2026-12-28T01:09:46.689729Z", "phase": "t24h", "rows": 25, "sport_key": "basketball_ncaab"}
+{"commence_utc": "2026-12-29T01:00:00Z", "event_id": "187caecaf091f8458d10647c13cb7c38", "kind": "phase", "observed_utc": "2026-12-28T01:09:46.689729Z", "phase": "t24h", "rows": 20, "sport_key": "basketball_ncaab"}
+{"call_kind": "pregame", "credits": 3, "events": 16, "kind": "call", "markets": ["h2h", "spreads", "totals"], "observed_utc": "2026-12-28T01:09:46.689729Z", "regions": ["us"], "rows": 327, "sport_key": "basketball_ncaab", "stored": 267}
