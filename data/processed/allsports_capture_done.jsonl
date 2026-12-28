@@ -67353,3 +67353,6 @@
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-28T18:38:36.550152Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "soccer_france_ligue_one"}
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-28T18:38:36.550152Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "soccer_uefa_champs_league"}
 {"events": 18, "kind": "peek", "next_check_utc": "2026-12-28T18:38:36.550152Z", "observed_utc": "2026-12-28T12:38:36.550152Z", "sport_key": "soccer_uefa_europa_league"}
+{"commence_utc": "2026-12-28T18:45:00Z", "event_id": "c8d41176481689263151f32863984f04", "kind": "phase", "observed_utc": "2026-12-28T12:58:08.649855Z", "phase": "t6h", "rows": 15, "sport_key": "soccer_portugal_primeira_liga"}
+{"call_kind": "pregame", "credits": 2, "events": 9, "kind": "call", "markets": ["h2h", "totals"], "observed_utc": "2026-12-28T12:58:08.649855Z", "regions": ["us"], "rows": 110, "sport_key": "soccer_portugal_primeira_liga", "stored": 75}
+{"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T12:58:08.649855Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
