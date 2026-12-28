@@ -67305,3 +67305,5 @@
 {"call_kind": "inplay", "credits": 1, "events": 9, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T09:32:33.621068Z", "regions": ["us"], "rows": 36, "sport_key": "soccer_australia_aleague", "stored": 11}
 {"call_kind": "inplay", "credits": 1, "events": 4, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T09:44:57.686406Z", "regions": ["au"], "rows": 33, "sport_key": "cricket_big_bash", "stored": 13}
 {"call_kind": "inplay", "credits": 1, "events": 2, "events_live": 1, "kind": "call", "markets": ["h2h"], "observed_utc": "2026-12-28T09:44:57.686406Z", "regions": ["au"], "rows": 14, "sport_key": "cricket_test_match", "stored": 12}
+{"events": 20, "kind": "peek", "next_check_utc": "2026-12-28T16:04:55.818278Z", "observed_utc": "2026-12-28T10:04:55.818278Z", "sport_key": "soccer_epl"}
+{"events": 9, "kind": "peek", "next_check_utc": "2026-12-28T16:04:55.818278Z", "observed_utc": "2026-12-28T10:04:55.818278Z", "sport_key": "soccer_italy_serie_b"}
